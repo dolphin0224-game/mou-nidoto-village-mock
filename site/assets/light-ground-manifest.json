@@ -1,0 +1,258 @@
+{
+  "maxDimension": 512,
+  "scope": "Optional light profile copies; source files untouched",
+  "images": [
+    {
+      "source": "public/assets/terrain/cobblestone-color.jpg",
+      "path": "public/assets/terrain/low/cobblestone-color.jpg",
+      "sourceSHA256": "1cad4662445b6c3699c96c0e4e61efd1f287b441b44ca7047989ae57b281f4d1",
+      "sourceSize": [
+        2048,
+        2048
+      ],
+      "size": [
+        512,
+        512
+      ],
+      "bytes": 52572
+    },
+    {
+      "source": "public/assets/terrain/cobblestone-normal.jpg",
+      "path": "public/assets/terrain/low/cobblestone-normal.jpg",
+      "sourceSHA256": "8f427ebe3a45e54c4c5ae7d470380c26cad9a5467c09d6bbec1a657209a0289d",
+      "sourceSize": [
+        2048,
+        2048
+      ],
+      "size": [
+        512,
+        512
+      ],
+      "bytes": 34781
+    },
+    {
+      "source": "public/assets/terrain/cobblestone-rough.jpg",
+      "path": "public/assets/terrain/low/cobblestone-rough.jpg",
+      "sourceSHA256": "ba74fe719559b39698899bd3a5d294b460627550796fed4732d43dd6bf2c2e62",
+      "sourceSize": [
+        2048,
+        2048
+      ],
+      "size": [
+        512,
+        512
+      ],
+      "bytes": 34863
+    },
+    {
+      "source": "public/assets/terrain/grass-normal.png",
+      "path": "public/assets/terrain/low/grass-normal.png",
+      "sourceSHA256": "c85e8165d728ebfff74fb150aff0f3c73010faa22f0dd2875639750034ced12c",
+      "sourceSize": [
+        1024,
+        1024
+      ],
+      "size": [
+        512,
+        512
+      ],
+      "bytes": 724364
+    },
+    {
+      "source": "public/assets/terrain/grass.png",
+      "path": "public/assets/terrain/low/grass.png",
+      "sourceSHA256": "2db0773252d936f77fb437d06749577c1186746496b5b59c1dcb8d9f113e2b86",
+      "sourceSize": [
+        1024,
+        1024
+      ],
+      "size": [
+        512,
+        512
+      ],
+      "bytes": 781909
+    },
+    {
+      "source": "public/assets/terrain/gravelly-sand-color.jpg",
+      "path": "public/assets/terrain/low/gravelly-sand-color.jpg",
+      "sourceSHA256": "bc1624594ce807f04eaa023f6f9df93ffefd20904570cd46ca302b954ef80eec",
+      "sourceSize": [
+        1024,
+        1024
+      ],
+      "size": [
+        512,
+        512
+      ],
+      "bytes": 58279
+    },
+    {
+      "source": "public/assets/terrain/gravelly-sand-normal.jpg",
+      "path": "public/assets/terrain/low/gravelly-sand-normal.jpg",
+      "sourceSHA256": "7ccb08525d46520a6d00262f4f73483b3569cc6cbc2908da069f033290d1c2f8",
+      "sourceSize": [
+        1024,
+        1024
+      ],
+      "size": [
+        512,
+        512
+      ],
+      "bytes": 71133
+    },
+    {
+      "source": "public/assets/terrain/leaves-normal.png",
+      "path": "public/assets/terrain/low/leaves-normal.png",
+      "sourceSHA256": "e52f4777c26227f7bdc8eacc5b6238ea7a5d2814fa63ad7410c53a12dd9b95cc",
+      "sourceSize": [
+        1024,
+        1024
+      ],
+      "size": [
+        512,
+        512
+      ],
+      "bytes": 746022
+    },
+    {
+      "source": "public/assets/terrain/leaves.png",
+      "path": "public/assets/terrain/low/leaves.png",
+      "sourceSHA256": "0a82d500aa770c17b1327f1ca9d30dcb632d9918684c90f03de86d27767592ce",
+      "sourceSize": [
+        1024,
+        1024
+      ],
+      "size": [
+        512,
+        512
+      ],
+      "bytes": 756764
+    },
+    {
+      "source": "public/assets/terrain/retaining-stone-color.jpg",
+      "path": "public/assets/terrain/low/retaining-stone-color.jpg",
+      "sourceSHA256": "4f1d2f80c07e502f5a5ecb4e58388cbf7f4cb33f507e39d024a17ea6d24539b5",
+      "sourceSize": [
+        1024,
+        1024
+      ],
+      "size": [
+        512,
+        512
+      ],
+      "bytes": 57172
+    },
+    {
+      "source": "public/assets/terrain/retaining-stone-normal.jpg",
+      "path": "public/assets/terrain/low/retaining-stone-normal.jpg",
+      "sourceSHA256": "81888d4950cb395cfba7e47691299470034a9e0d97e553957d21531e8720bb71",
+      "sourceSize": [
+        1024,
+        1024
+      ],
+      "size": [
+        512,
+        512
+      ],
+      "bytes": 39382
+    },
+    {
+      "source": "public/assets/terrain/rocks-normal.png",
+      "path": "public/assets/terrain/low/rocks-normal.png",
+      "sourceSHA256": "5988f90eadbd0ef035be4c1741289cd04dfdeed4b37a345049459740916726b1",
+      "sourceSize": [
+        1024,
+        1024
+      ],
+      "size": [
+        512,
+        512
+      ],
+      "bytes": 776069
+    },
+    {
+      "source": "public/assets/terrain/rocks.png",
+      "path": "public/assets/terrain/low/rocks.png",
+      "sourceSHA256": "dad6ed5d34bd803e898a415d8c04e1680e814ebf006f228361a251e70484aa11",
+      "sourceSize": [
+        1024,
+        1024
+      ],
+      "size": [
+        512,
+        512
+      ],
+      "bytes": 692704
+    },
+    {
+      "source": "public/assets/terrain/soil-normal.png",
+      "path": "public/assets/terrain/low/soil-normal.png",
+      "sourceSHA256": "d888efaa34fdbceb0fc21cb92e37092f3dc69582327f8b8d80d7d9985d2ece62",
+      "sourceSize": [
+        1024,
+        1024
+      ],
+      "size": [
+        512,
+        512
+      ],
+      "bytes": 705331
+    },
+    {
+      "source": "public/assets/terrain/soil.png",
+      "path": "public/assets/terrain/low/soil.png",
+      "sourceSHA256": "452ddc00abcf19465c8cb24e1d648915f7aeec60c347009517e886a9c7839933",
+      "sourceSize": [
+        1024,
+        1024
+      ],
+      "size": [
+        512,
+        512
+      ],
+      "bytes": 562955
+    },
+    {
+      "source": "public/assets/house-surfaces/grey-plaster-color.jpg",
+      "path": "public/assets/house-surfaces/low/grey-plaster-color.jpg",
+      "sourceSHA256": "dcf34c5f3801cc43189f0edae3c430b602c827956e9d6ce4b89a85e53e952da9",
+      "sourceSize": [
+        1024,
+        1024
+      ],
+      "size": [
+        512,
+        512
+      ],
+      "bytes": 59997
+    },
+    {
+      "source": "public/assets/house-surfaces/grey-plaster-normal.jpg",
+      "path": "public/assets/house-surfaces/low/grey-plaster-normal.jpg",
+      "sourceSHA256": "85fe18209cb354b582003892898ee0cd6fe6b853644e01983718fc011140c0c2",
+      "sourceSize": [
+        1024,
+        1024
+      ],
+      "size": [
+        512,
+        512
+      ],
+      "bytes": 10759
+    },
+    {
+      "source": "public/assets/house-surfaces/grey-plaster-rough.jpg",
+      "path": "public/assets/house-surfaces/low/grey-plaster-rough.jpg",
+      "sourceSHA256": "67566b1b5ee25502596916303c246b08d47725b8a697283cfdc1494e6f659aa2",
+      "sourceSize": [
+        1024,
+        1024
+      ],
+      "size": [
+        512,
+        512
+      ],
+      "bytes": 80908
+    }
+  ]
+}

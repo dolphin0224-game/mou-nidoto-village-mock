@@ -1,0 +1,31 @@
+{
+  "files": {
+    "cicadas": {
+      "file": "cicadas.mp3"
+    },
+    "stream": {
+      "file": "stream.wav"
+    },
+    "night": {
+      "file": "night.mp3"
+    },
+    "wood1": {
+      "file": "wood1.ogg"
+    },
+    "wood2": {
+      "file": "wood2.ogg"
+    },
+    "stone": {
+      "file": "stone.ogg"
+    },
+    "grass": {
+      "file": "grass.wav"
+    },
+    "flute": {
+      "file": "flute.wav"
+    },
+    "bell": {
+      "file": "bell.wav"
+    }
+  }
+}

@@ -1,12 +1,15 @@
-# もう二度と 村探索モック
-共同確認用・陽菜の目のちらつき修正版（2026年10月31日）。
-https://dolphin0224-game.github.io/mou-nidoto-village-mock/?review=eyes&v=eye-depth-20261031
+# もう二度と — 村の共同確認版
 
-前回の裏面除外に加え、カメラの深度精度を調整。引きのカットで瞳に白目が割り込む問題に対応。
-モデル形状・表情・Timelineの構図と尺・背景ぼかしを維持。
-上のURLは約14秒の接近カットから開始します。review=eyes-wideでは約90秒の引きのカットから確認できます。
+公開: https://dolphin0224-game.github.io/mou-nidoto-village-mock/
 
-PCの新しいChrome/Edgeを使用。初回ダウンロードは約900MB。ログイン不要。
-WASD移動、マウスドラッグで視点、E調べる、M地図、Pスマホ、Enter/Space会話。
-未執筆台詞は○○表示。事件・救出・全室内などは未完成です。
-ゲーム本体のソース、編集可能なモデル、未公開の筋書きは含みません。
+2026.11.27版。PCのChrome/Edge、キーボードとマウスを使用。初回は背景と人物素材の読み込みに時間がかかります。
+
+- 村全域の探索、会話と調査、5つのアソビ、仮台詞による序盤ADV。
+- WASD移動、Shift走る、ドラッグ視点、E調べる、M地図、J手帳。
+- 地図で任意の場所へ移動。設定から時間帯・描画品質を変更。
+- 事件・台詞は仮設定、時間進行は試遊用に圧縮。
+- 背景の変更前後: https://dolphin0224-game.github.io/mou-nidoto-village-mock/day-review/
+
+本リポジトリは配信用成果物です。Unity原本・制作資料は含みません。素材の権利は各権利者に帰属します。素材単体の再配布・転用を許諾するものではありません。詳細はsite/CREDITS.md。
+
+GitHub Actionsがsite/をGitHub Pagesへ配信します。旧版はコミット05fd4e0e25f0be57c51eccd63a778189e5bb15b7に保持されています。

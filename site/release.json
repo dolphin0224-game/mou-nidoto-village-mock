@@ -1,0 +1,12 @@
+{
+  "id": "village-day-bu-20261127",
+  "builtAt": "2026-11-27T12:16:57.689Z",
+  "runtimeBundle": {
+    "file": "assets/index-Bidg6z4u.js",
+    "bytes": 3599813,
+    "sha256": "880a6d6dcb7a6a69972b829bb0c292efc44128c239cff8fe20ded80e5fc1973f"
+  },
+  "comparison": "day-review/",
+  "platform": "PC keyboard and mouse",
+  "source": "Existing local validated build; runtime unchanged; release-only metadata filtered"
+}
