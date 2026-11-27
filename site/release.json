@@ -1,29 +1,29 @@
 {
-  "id": "village-quality39-20261128",
-  "builtAt": "2026-11-27T17:58:54.490Z",
+  "id": "village-quality42-20261128",
+  "builtAt": "2026-11-27T18:51:52.826Z",
   "runtimeSchemaVersion": 2,
   "runtimeBundle": {
-    "file": "assets/index-B9a6WSIV.js",
+    "file": "assets/index-Cc_iFubD.js",
     "bytes": 17096,
-    "sha256": "f31b91e5643ae4620db63b7a516ab2b34c6926d17c32298b9aa35a57f09ffe47"
+    "sha256": "8556ed2e02756483ab7640228fc1894e089fd973817cbcf1ee26e0ac5dcdc9c9"
   },
   "runtimeBundles": [
     {
-      "file": "assets/index-B9a6WSIV.js",
+      "file": "assets/index-Cc_iFubD.js",
       "bytes": 17096,
-      "sha256": "f31b91e5643ae4620db63b7a516ab2b34c6926d17c32298b9aa35a57f09ffe47"
+      "sha256": "8556ed2e02756483ab7640228fc1894e089fd973817cbcf1ee26e0ac5dcdc9c9"
     },
     {
-      "file": "assets/main-zodV_FYK.js",
-      "bytes": 3688436,
-      "sha256": "101c4e934a815d1b190b25f2812de74617bce32c3ebcd38f4b1b78f8c477655c"
+      "file": "assets/main-CbLAakJI.js",
+      "bytes": 3708407,
+      "sha256": "54e228c9c46a5593bce0553684f527fcab627a26fc026d14b97a60d7f3e22ee6"
     }
   ],
   "runtimeAssets": [
     {
-      "file": "assets/index-B9a6WSIV.js",
+      "file": "assets/index-Cc_iFubD.js",
       "bytes": 17096,
-      "sha256": "f31b91e5643ae4620db63b7a516ab2b34c6926d17c32298b9aa35a57f09ffe47"
+      "sha256": "8556ed2e02756483ab7640228fc1894e089fd973817cbcf1ee26e0ac5dcdc9c9"
     },
     {
       "file": "assets/index-RhpxDri7.css",
@@ -31,15 +31,15 @@
       "sha256": "aad9707adfd889c3bc160b6b52f27dd71e4c9cb19626abd24b07ea98ea139d40"
     },
     {
-      "file": "assets/main-zodV_FYK.js",
-      "bytes": 3688436,
-      "sha256": "101c4e934a815d1b190b25f2812de74617bce32c3ebcd38f4b1b78f8c477655c"
+      "file": "assets/main-CbLAakJI.js",
+      "bytes": 3708407,
+      "sha256": "54e228c9c46a5593bce0553684f527fcab627a26fc026d14b97a60d7f3e22ee6"
     }
   ],
   "runtimeEntryPoints": [
     {
       "kind": "script",
-      "file": "assets/index-B9a6WSIV.js"
+      "file": "assets/index-Cc_iFubD.js"
     },
     {
       "kind": "stylesheet",
