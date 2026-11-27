@@ -1,10 +1,10 @@
 {
-  "id": "village-day-bu-20261127",
-  "builtAt": "2026-11-27T12:16:57.689Z",
+  "id": "village-time-of-day-20261127",
+  "builtAt": "2026-11-27T12:34:20.625Z",
   "runtimeBundle": {
-    "file": "assets/index-Bidg6z4u.js",
-    "bytes": 3599813,
-    "sha256": "880a6d6dcb7a6a69972b829bb0c292efc44128c239cff8fe20ded80e5fc1973f"
+    "file": "assets/index-DKQ8PbGy.js",
+    "bytes": 3601152,
+    "sha256": "409a47ee1449a71d2494fdc3df14dcc4f646a337c3e5b4ad65b0fe8644a403bc"
   },
   "comparison": "day-review/",
   "platform": "PC keyboard and mouse",
