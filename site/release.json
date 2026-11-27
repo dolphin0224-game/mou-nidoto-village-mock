@@ -1,12 +1,52 @@
 {
-  "id": "village-time-of-day-20261127",
-  "builtAt": "2026-11-27T12:34:20.625Z",
+  "id": "village-quality39-20261128",
+  "builtAt": "2026-11-27T17:58:54.490Z",
+  "runtimeSchemaVersion": 2,
   "runtimeBundle": {
-    "file": "assets/index-DKQ8PbGy.js",
-    "bytes": 3601152,
-    "sha256": "409a47ee1449a71d2494fdc3df14dcc4f646a337c3e5b4ad65b0fe8644a403bc"
+    "file": "assets/index-B9a6WSIV.js",
+    "bytes": 17096,
+    "sha256": "f31b91e5643ae4620db63b7a516ab2b34c6926d17c32298b9aa35a57f09ffe47"
   },
-  "comparison": "day-review/",
+  "runtimeBundles": [
+    {
+      "file": "assets/index-B9a6WSIV.js",
+      "bytes": 17096,
+      "sha256": "f31b91e5643ae4620db63b7a516ab2b34c6926d17c32298b9aa35a57f09ffe47"
+    },
+    {
+      "file": "assets/main-zodV_FYK.js",
+      "bytes": 3688436,
+      "sha256": "101c4e934a815d1b190b25f2812de74617bce32c3ebcd38f4b1b78f8c477655c"
+    }
+  ],
+  "runtimeAssets": [
+    {
+      "file": "assets/index-B9a6WSIV.js",
+      "bytes": 17096,
+      "sha256": "f31b91e5643ae4620db63b7a516ab2b34c6926d17c32298b9aa35a57f09ffe47"
+    },
+    {
+      "file": "assets/index-RhpxDri7.css",
+      "bytes": 9163,
+      "sha256": "aad9707adfd889c3bc160b6b52f27dd71e4c9cb19626abd24b07ea98ea139d40"
+    },
+    {
+      "file": "assets/main-zodV_FYK.js",
+      "bytes": 3688436,
+      "sha256": "101c4e934a815d1b190b25f2812de74617bce32c3ebcd38f4b1b78f8c477655c"
+    }
+  ],
+  "runtimeEntryPoints": [
+    {
+      "kind": "script",
+      "file": "assets/index-B9a6WSIV.js"
+    },
+    {
+      "kind": "stylesheet",
+      "file": "assets/index-RhpxDri7.css"
+    }
+  ],
+  "comparison": "quality-review/",
   "platform": "PC keyboard and mouse",
-  "source": "Existing local validated build; runtime unchanged; release-only metadata filtered"
+  "source": "Existing local validated build; all runtime files validated; release-only metadata filtered"
 }
