@@ -1,0 +1,455 @@
+{
+  "generatedAt": "2026-11-27T10:28:20.723Z",
+  "contentRetouch": false,
+  "conditions": {
+    "width": 1280,
+    "height": 720,
+    "views": [
+      {
+        "id": "shared-lane",
+        "camera": {
+          "id": "shared-lane",
+          "label": "34 二軒の間・共同の小路",
+          "zone": "entry",
+          "hero": [
+            5.5,
+            46.6
+          ],
+          "camera": [
+            8.2,
+            9.85,
+            48.9
+          ],
+          "target": [
+            -3,
+            8.5,
+            46.6
+          ],
+          "fov": 55,
+          "heading": [
+            -1,
+            0
+          ]
+        },
+        "pairs": [
+          {
+            "hour": "day",
+            "before": "shared-lane-day-before.png",
+            "after": "final-shared-lane-day.png",
+            "baseline": "朝 08:10〜08:12",
+            "beforeUrl": "images/shared-lane-day-before.jpg",
+            "afterUrl": "images/final-shared-lane-day.jpg"
+          },
+          {
+            "hour": "late",
+            "before": "shared-lane-late-before.png",
+            "after": "final-shared-lane-late.png",
+            "baseline": "朝 08:10〜08:12",
+            "beforeUrl": "images/shared-lane-late-before.jpg",
+            "afterUrl": "images/final-shared-lane-late.jpg"
+          },
+          {
+            "hour": "night",
+            "before": "shared-lane-night-before.png",
+            "after": "final-shared-lane-night.png",
+            "baseline": "朝 08:10〜08:12",
+            "beforeUrl": "images/shared-lane-night-before.jpg",
+            "afterUrl": "images/final-shared-lane-night.jpg"
+          }
+        ]
+      },
+      {
+        "id": "corner",
+        "camera": {
+          "id": "west-corner",
+          "label": "35 西の二軒・敷地と通り",
+          "zone": "entry",
+          "hero": [
+            7,
+            57
+          ],
+          "camera": [
+            10.4,
+            10.5,
+            60
+          ],
+          "target": [
+            -1,
+            9,
+            45
+          ],
+          "fov": 55,
+          "heading": [
+            0,
+            -1
+          ]
+        },
+        "pairs": [
+          {
+            "hour": "day",
+            "before": "west-corner-day-before.png",
+            "after": "final-west-corner-day.png",
+            "baseline": "朝 08:12",
+            "beforeUrl": "images/west-corner-day-before.jpg",
+            "afterUrl": "images/final-west-corner-day.jpg"
+          }
+        ]
+      },
+      {
+        "id": "street",
+        "camera": {
+          "id": "street",
+          "label": "04 主街路・時計台への見通し",
+          "zone": "entry",
+          "hero": [
+            8,
+            49
+          ],
+          "camera": [
+            8.65,
+            9.9,
+            53.2
+          ],
+          "target": [
+            5,
+            8.7,
+            36
+          ],
+          "fov": 50
+        },
+        "pairs": [
+          {
+            "hour": "day",
+            "before": "street-day-before.png",
+            "after": "final-street-day.png",
+            "baseline": "朝 08:08",
+            "beforeUrl": "images/street-day-before.jpg",
+            "afterUrl": "images/final-street-day.jpg"
+          }
+        ]
+      },
+      {
+        "id": "bridge",
+        "camera": {
+          "id": "bridge-deck",
+          "label": "25 橋の床と欄干",
+          "zone": "north",
+          "hero": [
+            0,
+            -40
+          ],
+          "camera": [
+            0.65,
+            11.9,
+            -35.8
+          ],
+          "target": [
+            0,
+            10.6,
+            -45
+          ],
+          "fov": 50
+        },
+        "pairs": [
+          {
+            "hour": "day",
+            "before": "bridge-box-planks-before-day.png",
+            "after": "final-bridge-deck-day.png",
+            "baseline": "途中工程 12:02",
+            "beforeUrl": "images/bridge-box-planks-before-day.jpg",
+            "afterUrl": "images/final-bridge-deck-day.jpg"
+          },
+          {
+            "hour": "night",
+            "before": "bridge-box-planks-before-night.png",
+            "after": "final-bridge-deck-night.png",
+            "baseline": "途中工程 12:02",
+            "beforeUrl": "images/bridge-box-planks-before-night.jpg",
+            "afterUrl": "images/final-bridge-deck-night.jpg"
+          }
+        ]
+      },
+      {
+        "id": "farm",
+        "camera": {
+          "id": "farm-workyard",
+          "label": "37 畑・畦と作業小屋",
+          "zone": "farm",
+          "hero": [
+            56,
+            75
+          ],
+          "camera": [
+            54,
+            15.1,
+            80
+          ],
+          "target": [
+            76,
+            9.3,
+            62
+          ],
+          "fov": 55,
+          "heading": [
+            0,
+            -1
+          ]
+        },
+        "pairs": [
+          {
+            "hour": "day",
+            "before": "farm-day-before.png",
+            "after": "final-farm-workyard-day.png",
+            "baseline": "途中工程 09:03",
+            "beforeUrl": "images/farm-day-before.jpg",
+            "afterUrl": "images/final-farm-workyard-day.jpg"
+          }
+        ]
+      },
+      {
+        "id": "high",
+        "camera": {
+          "id": "high-precinct",
+          "label": "38 高台・祭事の空間",
+          "zone": "high",
+          "hero": [
+            3,
+            -143
+          ],
+          "camera": [
+            5,
+            43.5,
+            -137
+          ],
+          "target": [
+            0,
+            42.5,
+            -153
+          ],
+          "fov": 55,
+          "heading": [
+            0,
+            -1
+          ]
+        },
+        "pairs": [
+          {
+            "hour": "day",
+            "before": "high-day-before.png",
+            "after": "final-high-precinct-day.png",
+            "baseline": "途中工程 09:05",
+            "beforeUrl": "images/high-day-before.jpg",
+            "afterUrl": "images/final-high-precinct-day.jpg"
+          }
+        ]
+      },
+      {
+        "id": "inn",
+        "camera": {
+          "id": "inn-approach",
+          "label": "27 宿へ向かう坂道",
+          "zone": "inn",
+          "hero": [
+            -38.6,
+            76.51
+          ],
+          "camera": [
+            -34.416,
+            14.618,
+            75.765
+          ],
+          "target": [
+            -44.016,
+            12.148,
+            77.115
+          ],
+          "fov": 50,
+          "heading": [
+            -1,
+            0
+          ]
+        },
+        "pairs": [
+          {
+            "hour": "day",
+            "before": "inn-hillside-before-terraces.png",
+            "after": "final-inn-approach-day.png",
+            "baseline": "途中工程 11:11",
+            "beforeUrl": "images/inn-hillside-before-terraces.jpg",
+            "afterUrl": "images/final-inn-approach-day.jpg"
+          }
+        ]
+      }
+    ]
+  },
+  "images": [
+    {
+      "source": "shared-lane-day-before.png",
+      "image": "images/shared-lane-day-before.jpg",
+      "bytes": 121336,
+      "sha256": "b3e19086fdc898f574ff7f577176265febf307d743ca8367afd0b442ca7b4bef",
+      "fileModifiedAt": "2026-11-26T23:10:25.640Z"
+    },
+    {
+      "source": "final-shared-lane-day.png",
+      "image": "images/final-shared-lane-day.jpg",
+      "bytes": 138678,
+      "sha256": "56224114c8f17bb1ba77706b02c555fb6949f8d6c73c2a9d299841ca776005c9",
+      "fileModifiedAt": "2026-11-27T10:26:35.587Z"
+    },
+    {
+      "source": "shared-lane-late-before.png",
+      "image": "images/shared-lane-late-before.jpg",
+      "bytes": 94979,
+      "sha256": "780e111d38500dbf275c0680f9a02e4bac2c3bded1817fea0154d0ac14f0f7ae",
+      "fileModifiedAt": "2026-11-26T23:10:56.093Z"
+    },
+    {
+      "source": "final-shared-lane-late.png",
+      "image": "images/final-shared-lane-late.jpg",
+      "bytes": 111414,
+      "sha256": "d82f78713625a9da1cb827ec6777ec52c25d40f3f128f70802aa6c6b022d893b",
+      "fileModifiedAt": "2026-11-27T10:26:41.968Z"
+    },
+    {
+      "source": "shared-lane-night-before.png",
+      "image": "images/shared-lane-night-before.jpg",
+      "bytes": 75313,
+      "sha256": "b5e22af6df651c88de4dcc47a7bc1e58e907b28ad9f888efa65b92dbcc64cffd",
+      "fileModifiedAt": "2026-11-26T23:11:44.295Z"
+    },
+    {
+      "source": "final-shared-lane-night.png",
+      "image": "images/final-shared-lane-night.jpg",
+      "bytes": 88628,
+      "sha256": "b3f70a26b49c5590a4cf927384483521164f3d6568cde5a0cee90860a23fb082",
+      "fileModifiedAt": "2026-11-27T10:26:48.360Z"
+    },
+    {
+      "source": "west-corner-day-before.png",
+      "image": "images/west-corner-day-before.jpg",
+      "bytes": 124394,
+      "sha256": "e647773ad73ddd2bfd8a8478760f9fe098885423509028ff3c6d2a851f2fb16f",
+      "fileModifiedAt": "2026-11-26T23:12:02.951Z"
+    },
+    {
+      "source": "final-west-corner-day.png",
+      "image": "images/final-west-corner-day.jpg",
+      "bytes": 134484,
+      "sha256": "a9d86449b791e1d12de15145ab6cb847a9a64209af3bf537114f15861fb04210",
+      "fileModifiedAt": "2026-11-27T10:26:54.758Z"
+    },
+    {
+      "source": "street-day-before.png",
+      "image": "images/street-day-before.jpg",
+      "bytes": 122593,
+      "sha256": "d01204151fe671f0ae062e930e733b849caf80bf9018224095e29a42c03b7f51",
+      "fileModifiedAt": "2026-11-26T23:08:14.119Z"
+    },
+    {
+      "source": "final-street-day.png",
+      "image": "images/final-street-day.jpg",
+      "bytes": 130792,
+      "sha256": "5181faf9dc940e50671d66f645295a8177ade2f457ead836c62241f149b08927",
+      "fileModifiedAt": "2026-11-27T10:27:01.131Z"
+    },
+    {
+      "source": "bridge-box-planks-before-day.png",
+      "image": "images/bridge-box-planks-before-day.jpg",
+      "bytes": 138729,
+      "sha256": "508a13ac28ee91343adf2f720be13b471dd964bffd384e10fdab4663f5a19480",
+      "fileModifiedAt": "2026-11-27T03:02:46.662Z"
+    },
+    {
+      "source": "final-bridge-deck-day.png",
+      "image": "images/final-bridge-deck-day.jpg",
+      "bytes": 158125,
+      "sha256": "0d76eab55172cda6bd18c0850f9eafcba79ded33a969fbf4694d38c459a42837",
+      "fileModifiedAt": "2026-11-27T09:15:59.215Z"
+    },
+    {
+      "source": "bridge-box-planks-before-night.png",
+      "image": "images/bridge-box-planks-before-night.jpg",
+      "bytes": 66382,
+      "sha256": "006f35a6b26bb119ecda120397944aa21d4e0e2dd0b0e4212475e8e575dcc582",
+      "fileModifiedAt": "2026-11-27T03:02:52.446Z"
+    },
+    {
+      "source": "final-bridge-deck-night.png",
+      "image": "images/final-bridge-deck-night.jpg",
+      "bytes": 75285,
+      "sha256": "04a2d200b77e964c08703f485b9bdf7c70bd2a3407d6616575af5b16fa6af343",
+      "fileModifiedAt": "2026-11-27T09:17:03.379Z"
+    },
+    {
+      "source": "farm-day-before.png",
+      "image": "images/farm-day-before.jpg",
+      "bytes": 128618,
+      "sha256": "0f161675aeb892165674ca538053bf34ebf0fc627c5b6af6ded349d659decd3c",
+      "fileModifiedAt": "2026-11-27T00:03:06.567Z"
+    },
+    {
+      "source": "final-farm-workyard-day.png",
+      "image": "images/final-farm-workyard-day.jpg",
+      "bytes": 128940,
+      "sha256": "7f7db8561a335c5765faad79d88d4b9da53f49d492fc2a594dea80292645537c",
+      "fileModifiedAt": "2026-11-27T09:15:59.881Z"
+    },
+    {
+      "source": "high-day-before.png",
+      "image": "images/high-day-before.jpg",
+      "bytes": 173872,
+      "sha256": "3f9b779610068f89077077bab7eaefe1cff07812b1217bfaf7f433f497e63cd9",
+      "fileModifiedAt": "2026-11-27T00:05:08.884Z"
+    },
+    {
+      "source": "final-high-precinct-day.png",
+      "image": "images/final-high-precinct-day.jpg",
+      "bytes": 185183,
+      "sha256": "c8c6eb0de05e88ca3532f1cc8801836d6559a42ee937bee64dce2d5c30353af1",
+      "fileModifiedAt": "2026-11-27T09:16:00.478Z"
+    },
+    {
+      "source": "inn-hillside-before-terraces.png",
+      "image": "images/inn-hillside-before-terraces.jpg",
+      "bytes": 139017,
+      "sha256": "d723fa5685ea34c985f562edbd207f99615e5b99f42e15355923ccd8a3a47b2c",
+      "fileModifiedAt": "2026-11-27T02:11:54.874Z"
+    },
+    {
+      "source": "final-inn-approach-day.png",
+      "image": "images/final-inn-approach-day.jpg",
+      "bytes": 143680,
+      "sha256": "c8b41b8e635628b21afdd6e6fd4a09f4fd466e694054b93bf2649114e2d100c2",
+      "fileModifiedAt": "2026-11-27T09:16:01.170Z"
+    },
+    {
+      "source": "final-shared-lane-back-late.png",
+      "image": "images/final-shared-lane-back-late.jpg",
+      "bytes": 108798,
+      "sha256": "fd04f34af08a55b3c5b57eebe6793216e66d0a24c000724b0e816284763506b7",
+      "fileModifiedAt": "2026-11-27T10:27:07.515Z"
+    },
+    {
+      "source": "final-school-window-late.png",
+      "image": "images/final-school-window-late.jpg",
+      "bytes": 79159,
+      "sha256": "6318f4d89d955ebe3fda51763d187965f03188a0069298f7cd697061cfe24a3a",
+      "fileModifiedAt": "2026-11-27T09:17:23.674Z"
+    },
+    {
+      "source": "final-shrine-understorey-day.png",
+      "image": "images/final-shrine-understorey-day.jpg",
+      "bytes": 200437,
+      "sha256": "672ceda61ad0b959304aa083e293ee796483d7101eba62777ea38fe5fa30922d",
+      "fileModifiedAt": "2026-11-27T09:16:37.860Z"
+    },
+    {
+      "source": "final-arrival-late.png",
+      "image": "images/final-arrival-late.jpg",
+      "bytes": 90236,
+      "sha256": "d0fb697ca9757818375f1c21b180f501377df857b1edb7c54104f44069946976",
+      "fileModifiedAt": "2026-11-27T10:27:13.900Z"
+    }
+  ]
+}

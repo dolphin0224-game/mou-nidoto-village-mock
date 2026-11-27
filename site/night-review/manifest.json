@@ -1,0 +1,367 @@
+{
+  "generatedAt": "2026-11-26T20:45:38.888Z",
+  "conditions": {
+    "width": 1280,
+    "height": 720,
+    "fov": 50,
+    "views": 6,
+    "hours": [
+      12,
+      17.5,
+      21
+    ],
+    "contentRetouch": false
+  },
+  "images": [
+    {
+      "source": "before/arrival-day.png",
+      "image": "images/arrival-day-before.jpg",
+      "format": "jpeg",
+      "bytes": 148169,
+      "sha256": "a272c2541c1d6baf247ab7142ba67e3ca57c12a210315d372de620e80109a537"
+    },
+    {
+      "source": "after/arrival-day.png",
+      "image": "images/arrival-day-after.jpg",
+      "format": "jpeg",
+      "bytes": 122070,
+      "sha256": "f7192770a970f9c2084dd69661abde9147817fcb9a8522f88b4ae46c7126e205"
+    },
+    {
+      "source": "before/arrival-late.png",
+      "image": "images/arrival-late-before.jpg",
+      "format": "jpeg",
+      "bytes": 107042,
+      "sha256": "5946da3070a924df9a6b02150d13152b5c21991d659ad6d1b4014bd657fdc6b9"
+    },
+    {
+      "source": "after/arrival-late.png",
+      "image": "images/arrival-late-after.jpg",
+      "format": "jpeg",
+      "bytes": 97270,
+      "sha256": "426f5dc12711b41da61a25760c9307f03116e28d7c3d1cd279deebf0367b081c"
+    },
+    {
+      "source": "before/arrival-night.png",
+      "image": "images/arrival-night-before.jpg",
+      "format": "jpeg",
+      "bytes": 87935,
+      "sha256": "9705a9925202ad4dd8ce0c6fb95954c11b0ffec5e475db4ef9b31ba7053848d6"
+    },
+    {
+      "source": "after/arrival-night.png",
+      "image": "images/arrival-night-after.jpg",
+      "format": "jpeg",
+      "bytes": 73851,
+      "sha256": "6c91885ab776e8014fb05c58c4e06c80e87337b1247ea1582f340c5c0da0bc7d"
+    },
+    {
+      "source": "before/descent-day.png",
+      "image": "images/descent-day-before.jpg",
+      "format": "jpeg",
+      "bytes": 151706,
+      "sha256": "4ac593c860d70a06d669238b2fdf2ccce25b38f94c526070b953b8ef0e6ccdce"
+    },
+    {
+      "source": "after/descent-day.png",
+      "image": "images/descent-day-after.jpg",
+      "format": "jpeg",
+      "bytes": 152839,
+      "sha256": "479c67fbd4dcbacc5e7e42bab1804b2bfb6f98a2da53827aa8c897a240447601"
+    },
+    {
+      "source": "before/descent-late.png",
+      "image": "images/descent-late-before.jpg",
+      "format": "jpeg",
+      "bytes": 104671,
+      "sha256": "ef693d2634b4986f423d2a7932b87cb4eaa3bf98c6fb6028c7b41a509500842e"
+    },
+    {
+      "source": "after/descent-late.png",
+      "image": "images/descent-late-after.jpg",
+      "format": "jpeg",
+      "bytes": 112895,
+      "sha256": "7f1446c54ea531f6b0f8099304733570131e798fc5e3935748d21dd9288c5f82"
+    },
+    {
+      "source": "before/descent-night.png",
+      "image": "images/descent-night-before.jpg",
+      "format": "jpeg",
+      "bytes": 84014,
+      "sha256": "9b69d4762104b66d58354979ce1e8cc0e5e47cfa803ad38ebd6c39dacec7b2e3"
+    },
+    {
+      "source": "after/descent-night.png",
+      "image": "images/descent-night-after.jpg",
+      "format": "jpeg",
+      "bytes": 84016,
+      "sha256": "45670b3ced2064350b3f0d549e31f108988b1190e81f68e7553911021d9d6d72"
+    },
+    {
+      "source": "before/threshold-day.png",
+      "image": "images/threshold-day-before.jpg",
+      "format": "jpeg",
+      "bytes": 154267,
+      "sha256": "92eb28f7fe177b65eca15a22074dbfbf50c988c1308597e3887d9442620e9c3e"
+    },
+    {
+      "source": "after/threshold-day.png",
+      "image": "images/threshold-day-after.jpg",
+      "format": "jpeg",
+      "bytes": 150006,
+      "sha256": "5a32714535d087af6f0129874d6a1774f175325ab88d2be62dc95d291156b0e7"
+    },
+    {
+      "source": "before/threshold-late.png",
+      "image": "images/threshold-late-before.jpg",
+      "format": "jpeg",
+      "bytes": 113296,
+      "sha256": "aa6606e2d66064f3c0dd397ae78e08d4796985c67f3cf68e071245039046bdf4"
+    },
+    {
+      "source": "after/threshold-late.png",
+      "image": "images/threshold-late-after.jpg",
+      "format": "jpeg",
+      "bytes": 123782,
+      "sha256": "120464ba7e6694cc7d32bbc2b0299f488eca34f9cd4329ce7132d89b6bee40d4"
+    },
+    {
+      "source": "before/threshold-night.png",
+      "image": "images/threshold-night-before.jpg",
+      "format": "jpeg",
+      "bytes": 90923,
+      "sha256": "114d5f62ea7065e32014860b55eee68fbbb925ebf6a23f88ced2bc427d5d703f"
+    },
+    {
+      "source": "after/threshold-night.png",
+      "image": "images/threshold-night-after.jpg",
+      "format": "jpeg",
+      "bytes": 89352,
+      "sha256": "0da0fd7b6b35cff5da32ab228c41f3337c94125f5ae1b092b13930991579d413"
+    },
+    {
+      "source": "before/street-day.png",
+      "image": "images/street-day-before.jpg",
+      "format": "jpeg",
+      "bytes": 130485,
+      "sha256": "532dbaa7ba66376ea7ceebe6bce4a7e5a5beccad6a5c2a61c848e1c1586e9f53"
+    },
+    {
+      "source": "after/street-day.png",
+      "image": "images/street-day-after.jpg",
+      "format": "jpeg",
+      "bytes": 123049,
+      "sha256": "f79736e59d762ece8f5297414fb32ca3b86e04f0dd373be544425ea3a2153fea"
+    },
+    {
+      "source": "before/street-late.png",
+      "image": "images/street-late-before.jpg",
+      "format": "jpeg",
+      "bytes": 87046,
+      "sha256": "3940b6ca478c4e0244566042b4d9b9ffe7459194155ae43e828b09b3d89c9ff0"
+    },
+    {
+      "source": "after/street-late.png",
+      "image": "images/street-late-after.jpg",
+      "format": "jpeg",
+      "bytes": 99946,
+      "sha256": "90b692aada33291501289631a518d41c5a3d5f2d3f06586a3bbc07c5ddd975a0"
+    },
+    {
+      "source": "before/street-night.png",
+      "image": "images/street-night-before.jpg",
+      "format": "jpeg",
+      "bytes": 84526,
+      "sha256": "c3e129ae36fda5324f90608e218f3aa9ede498b410a363a4b5f831393e378157"
+    },
+    {
+      "source": "after/street-night.png",
+      "image": "images/street-night-after.jpg",
+      "format": "jpeg",
+      "bytes": 77459,
+      "sha256": "a146967cadd0ebea562b445eb415d0d3e1f3ec91fa6223c12be676a80740ae7c"
+    },
+    {
+      "source": "before/square-day.png",
+      "image": "images/square-day-before.jpg",
+      "format": "jpeg",
+      "bytes": 149953,
+      "sha256": "14dc38d0653e0b36a087081045ee95688fdedea700c3c779a7fefa746ed36953"
+    },
+    {
+      "source": "after/square-day.png",
+      "image": "images/square-day-after.jpg",
+      "format": "jpeg",
+      "bytes": 149102,
+      "sha256": "390585313daa260e03fc323533b49ac0254a2916bf09ca980b2c576e5d9c82bb"
+    },
+    {
+      "source": "before/square-late.png",
+      "image": "images/square-late-before.jpg",
+      "format": "jpeg",
+      "bytes": 108065,
+      "sha256": "c9287030060c24b90b8ba6ea05da4e31ecb8e5f9d8b23a86c4540322e2dde942"
+    },
+    {
+      "source": "after/square-late.png",
+      "image": "images/square-late-after.jpg",
+      "format": "jpeg",
+      "bytes": 128593,
+      "sha256": "cf81d78c3ee7bf26927e61e6e1a6f501299aed722f786cd03c73b3221682402e"
+    },
+    {
+      "source": "before/square-night.png",
+      "image": "images/square-night-before.jpg",
+      "format": "jpeg",
+      "bytes": 100516,
+      "sha256": "cd6d4ee47ad7ac0d99762f638ede010d625a8ecdb4f8f6cff409a7e162d4e852"
+    },
+    {
+      "source": "after/square-night.png",
+      "image": "images/square-night-after.jpg",
+      "format": "jpeg",
+      "bytes": 108354,
+      "sha256": "618c3a4f71c91340d1e91e33014b4dd8dc1828e43f253d0bc5a37ec25fa94df5"
+    },
+    {
+      "source": "before/return-day.png",
+      "image": "images/return-day-before.jpg",
+      "format": "jpeg",
+      "bytes": 133471,
+      "sha256": "736e9cb654b4a52b3e8a345ec63ba3f4ea1f1b31f490cd8f860f97c23babc1c8"
+    },
+    {
+      "source": "after/return-day.png",
+      "image": "images/return-day-after.jpg",
+      "format": "jpeg",
+      "bytes": 134308,
+      "sha256": "b9a4565e8ed7895cce38ec113cf00bcd047f3087b01bd58cf5e1d3f66ed22005"
+    },
+    {
+      "source": "before/return-late.png",
+      "image": "images/return-late-before.jpg",
+      "format": "jpeg",
+      "bytes": 94526,
+      "sha256": "2534b22481cdc592946f0d6bc7da2cc67925a1c7f03b53ab879c0523757f9fa1"
+    },
+    {
+      "source": "after/return-late.png",
+      "image": "images/return-late-after.jpg",
+      "format": "jpeg",
+      "bytes": 106616,
+      "sha256": "255d399f3df431e124b34a83e5c6f8eea6462b17639f46f51a59a590426f21fe"
+    },
+    {
+      "source": "before/return-night.png",
+      "image": "images/return-night-before.jpg",
+      "format": "jpeg",
+      "bytes": 78479,
+      "sha256": "4d50a3282f05538e058a315ca62d0833f65ffd4c1b25c57847299e4cda2b5357"
+    },
+    {
+      "source": "after/return-night.png",
+      "image": "images/return-night-after.jpg",
+      "format": "jpeg",
+      "bytes": 76542,
+      "sha256": "22610259c9a652ad8065b38fbed0bbb5fd5d50221ff8477e23c6d709c632dbab"
+    },
+    {
+      "source": "bus-scale/before.jpg",
+      "image": "images/bus-before.jpg",
+      "format": "jpeg",
+      "bytes": 146348,
+      "sha256": "7bffff2b3a3ac07838cd9f5f636b605439531584783563e3615387c24152e5d3"
+    },
+    {
+      "source": "bus-scale/after.jpg",
+      "image": "images/bus-after.jpg",
+      "format": "jpeg",
+      "bytes": 149720,
+      "sha256": "790e5e85286a06a74a49df61b5a96f62f2d9b0e0a9b641051bda274308b46d8e"
+    },
+    {
+      "source": "bridge/deck-before.png",
+      "image": "images/bridge-before.jpg",
+      "format": "jpeg",
+      "bytes": 154926,
+      "sha256": "8ccc3b35d6455fcf916dc0dbf3499449c4b46185d61d8352f4c60fa147d5e672"
+    },
+    {
+      "source": "bridge/deck-wood-day.png",
+      "image": "images/bridge-after.jpg",
+      "format": "jpeg",
+      "bytes": 163019,
+      "sha256": "a00cc9c74685fd99dcf2a819ece4648ae0cd27f8317efb61c7d2c2877343730b"
+    },
+    {
+      "source": "north-route/stairs-before-day.png",
+      "image": "images/north-before.jpg",
+      "format": "jpeg",
+      "bytes": 172511,
+      "sha256": "69a02a5c464f9d07478fcd775cefc36f9b87b64f6e4d1f026de15e9a03dad208"
+    },
+    {
+      "source": "north-route/stairs-after-day.png",
+      "image": "images/north-after.jpg",
+      "format": "jpeg",
+      "bytes": 174866,
+      "sha256": "125fd4664105a079dfe0016a94291fb25bb27fc9654655fed98ffd207f00af92"
+    },
+    {
+      "source": "assembly-exterior/before-frontal.png",
+      "image": "images/assembly-before.jpg",
+      "format": "jpeg",
+      "bytes": 128765,
+      "sha256": "06aafdf14b1539b8f2e066e16e676585b5930b9ad334ad9e519c08852fb6e78d"
+    },
+    {
+      "source": "assembly-exterior/after-frontal.png",
+      "image": "images/assembly-after.jpg",
+      "format": "jpeg",
+      "bytes": 170285,
+      "sha256": "e7e520890ac47cd6ea6e6b50af1b18d44b77c54d8af106e0ba0a5be072ef6371"
+    },
+    {
+      "source": "path-corner-before.png",
+      "image": "images/bend-before.jpg",
+      "format": "jpeg",
+      "bytes": 146282,
+      "sha256": "49ce76308046d4e2da1bb06f2e1b8aa5c91263b35b203b2a6f36f42370f1606e"
+    },
+    {
+      "source": "path-corner-after.png",
+      "image": "images/bend-after.jpg",
+      "format": "jpeg",
+      "bytes": 146064,
+      "sha256": "0bb63851ddbdaf9778bbe31814584c8ee1e425b71433099fc0da4bf9416eb928"
+    },
+    {
+      "source": "forest-root-before.png",
+      "image": "images/root-before.jpg",
+      "format": "jpeg",
+      "bytes": 109539,
+      "sha256": "dd106fcdcb9717754efd9d42bd1ebb14f20c2115970639daa752e6d1691bd4f8"
+    },
+    {
+      "source": "forest-root-after.png",
+      "image": "images/root-after.jpg",
+      "format": "jpeg",
+      "bytes": 109822,
+      "sha256": "3cf5584c7646828e053e47cfcab49250dceaef88be5619aa39c43d5ad616faa2"
+    },
+    {
+      "source": "private-light/fatherRoom-before.png",
+      "image": "images/room-before.jpg",
+      "format": "jpeg",
+      "bytes": 79907,
+      "sha256": "f21f0bba2f527a44cedd757e466351f5d7ca520dcbd78eb03271ce5daa3e3b05"
+    },
+    {
+      "source": "private-light/fatherRoom-after.png",
+      "image": "images/room-after.jpg",
+      "format": "jpeg",
+      "bytes": 73877,
+      "sha256": "9cb907f4e712ef0dc23f740ca5e35235dd013dc85e190447fde15e40482bb958"
+    }
+  ]
+}
