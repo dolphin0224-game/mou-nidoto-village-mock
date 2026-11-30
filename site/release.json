@@ -1,29 +1,29 @@
 {
-  "id": "village-quality109-20261201",
-  "builtAt": "2026-11-30T21:47:17.822Z",
+  "id": "village-quality110-20261201",
+  "builtAt": "2026-11-30T22:19:36.939Z",
   "runtimeSchemaVersion": 2,
   "runtimeBundle": {
-    "file": "assets/index-BDKpz2iu.js",
+    "file": "assets/index-BaOTKaOD.js",
     "bytes": 17394,
-    "sha256": "74737786b1a3fed76092679a95ff0dc78fd60c99025f9edd3e1687e50dcee7f2"
+    "sha256": "dffc93a07a7404debc2c0fee8b0a622ea50dec732e786e0cf420ae3abbbfdf00"
   },
   "runtimeBundles": [
     {
-      "file": "assets/index-BDKpz2iu.js",
+      "file": "assets/index-BaOTKaOD.js",
       "bytes": 17394,
-      "sha256": "74737786b1a3fed76092679a95ff0dc78fd60c99025f9edd3e1687e50dcee7f2"
+      "sha256": "dffc93a07a7404debc2c0fee8b0a622ea50dec732e786e0cf420ae3abbbfdf00"
     },
     {
-      "file": "assets/main-BbDm-e3_.js",
-      "bytes": 3807164,
-      "sha256": "9649745a61e8f5a2e83fd6653d8fbdd7e79a812729516966779a396129acd266"
+      "file": "assets/main-BKTFMqHX.js",
+      "bytes": 3810805,
+      "sha256": "2ad4b2124d21922eb3f1d30f962fa439304bfa6775c29f4d1ad4f3ee5c3804f2"
     }
   ],
   "runtimeAssets": [
     {
-      "file": "assets/index-BDKpz2iu.js",
+      "file": "assets/index-BaOTKaOD.js",
       "bytes": 17394,
-      "sha256": "74737786b1a3fed76092679a95ff0dc78fd60c99025f9edd3e1687e50dcee7f2"
+      "sha256": "dffc93a07a7404debc2c0fee8b0a622ea50dec732e786e0cf420ae3abbbfdf00"
     },
     {
       "file": "assets/index-RhpxDri7.css",
@@ -31,15 +31,15 @@
       "sha256": "aad9707adfd889c3bc160b6b52f27dd71e4c9cb19626abd24b07ea98ea139d40"
     },
     {
-      "file": "assets/main-BbDm-e3_.js",
-      "bytes": 3807164,
-      "sha256": "9649745a61e8f5a2e83fd6653d8fbdd7e79a812729516966779a396129acd266"
+      "file": "assets/main-BKTFMqHX.js",
+      "bytes": 3810805,
+      "sha256": "2ad4b2124d21922eb3f1d30f962fa439304bfa6775c29f4d1ad4f3ee5c3804f2"
     }
   ],
   "runtimeEntryPoints": [
     {
       "kind": "script",
-      "file": "assets/index-BDKpz2iu.js"
+      "file": "assets/index-BaOTKaOD.js"
     },
     {
       "kind": "stylesheet",
