@@ -1,0 +1,94 @@
+{
+  "pageRevision": "pass107",
+  "runtimeRevision": "pass107",
+  "visualScoreEvidence": "pass94",
+  "published": false,
+  "assets": [
+    {
+      "name": "pass64-baseline-normal-day.png",
+      "bytes": 151919,
+      "sha256": "a61c70249ded0947f652776817c3cd253070040ddf6251b8df2d9d6d4041a8b5"
+    },
+    {
+      "name": "pass64-final-normal-day.png",
+      "bytes": 146869,
+      "sha256": "c8b9461efc24347a0e2d6d31fc9bd1ad38fd8c4cb343aa85e6d62c742e62840b"
+    },
+    {
+      "name": "pass64-baseline-entry-day.png",
+      "bytes": 152060,
+      "sha256": "fde403ea7e1fec550df16e13ba88193273bb28965b98dfa5807f3f125d02e677"
+    },
+    {
+      "name": "pass64-final-entry-day.png",
+      "bytes": 152520,
+      "sha256": "9a7d45a5906f20899c20b404a41bf0fa4d6bae0230741f9593b70fbf89539a9d"
+    },
+    {
+      "name": "pass64-baseline-reverse-day.png",
+      "bytes": 142493,
+      "sha256": "a4152aadb14e568ebf86f6f83d7b481658c74312575c730e644de0e89a9e95af"
+    },
+    {
+      "name": "pass64-final-reverse-day.png",
+      "bytes": 134439,
+      "sha256": "0e5cde99d4b8b49f2b5f33ea6b1ca0f782e9ee6d4430f6da6f6a95e1b50ab751"
+    },
+    {
+      "name": "pass79-court-before.png",
+      "bytes": 142636,
+      "sha256": "ec6f0ad4096ab74c1015eba81c6025157abd73464919e1671f38f34fe0165dad"
+    },
+    {
+      "name": "pass79-court-after.png",
+      "bytes": 135430,
+      "sha256": "d8c2b29f4b76e70ddf1a1bfad79882bf51b1226f9d6241a436c1a2518c4412da"
+    },
+    {
+      "name": "pass79-stage-walk.webm",
+      "bytes": 18031774,
+      "sha256": "7f59ee1e5c8034debe4069ca9e7c8aade36f71c51dd6bbe3c825fa23be4e3fed"
+    },
+    {
+      "name": "pass94-inn-day.png",
+      "bytes": 158732,
+      "sha256": "5285b72e05676069eec44e59cd146b9c6d8d4d551e4e071f1527261171f8aee9"
+    },
+    {
+      "name": "pass94-school-day.png",
+      "bytes": 133412,
+      "sha256": "e93edcfd3a051c40301cc6554d1ab10a63369a36296a70f28a9eace19e823187"
+    },
+    {
+      "name": "pass94-farm-dusk.png",
+      "bytes": 116610,
+      "sha256": "05a33bec233912aa71e595da5e349139dbb7f9fc1673f3ae9281c9fbb1a5657f"
+    },
+    {
+      "name": "pass94-high-dusk.png",
+      "bytes": 113959,
+      "sha256": "b21bcd681224e8c521d96b66f99d7ee3dd078a2013e44618d14b48cd8b6e83b3"
+    },
+    {
+      "name": "pass94-street-night.png",
+      "bytes": 105030,
+      "sha256": "f8588e43fdcd5a65b105711101334347156790bfb2704a284fab9ad20efff279"
+    },
+    {
+      "name": "pass94-school-night.png",
+      "bytes": 73096,
+      "sha256": "27bf5cd27bbd661c58f8d0b0e13935c4f6341291da7703d276be266930de7d00"
+    },
+    {
+      "name": "pass103-exploration-return.png",
+      "bytes": 150994,
+      "sha256": "7ca966fbd3a2d6db4c18b47f55f89f7cc90c9dd00e93260fb3eff64e9c8f8acf"
+    },
+    {
+      "name": "pass104-child-idle-after-return.png",
+      "bytes": 150906,
+      "sha256": "97cb57fec3228ec3a89e5d48c73afffedfc08837cdf70700df36cf7d3d587d58"
+    }
+  ],
+  "publicationStatus": "prepared"
+}

@@ -1,29 +1,29 @@
 {
-  "id": "village-quality53-20261128",
-  "builtAt": "2026-11-27T20:26:54.257Z",
+  "id": "village-quality107-20261201",
+  "builtAt": "2026-11-30T21:17:25.922Z",
   "runtimeSchemaVersion": 2,
   "runtimeBundle": {
-    "file": "assets/index-Dw3tGEWX.js",
-    "bytes": 17096,
-    "sha256": "cdb152fb23f87668ba118ae618ac01b666e7a8e41e711a4402c349a78f43aac1"
+    "file": "assets/index-DFjTU2Mu.js",
+    "bytes": 17394,
+    "sha256": "3bea36e181bb242cc8b2062aea09a4513b9be006cd59188e13f5c1731b2fbe2f"
   },
   "runtimeBundles": [
     {
-      "file": "assets/index-Dw3tGEWX.js",
-      "bytes": 17096,
-      "sha256": "cdb152fb23f87668ba118ae618ac01b666e7a8e41e711a4402c349a78f43aac1"
+      "file": "assets/index-DFjTU2Mu.js",
+      "bytes": 17394,
+      "sha256": "3bea36e181bb242cc8b2062aea09a4513b9be006cd59188e13f5c1731b2fbe2f"
     },
     {
-      "file": "assets/main-CSw2a-zZ.js",
-      "bytes": 3742970,
-      "sha256": "8174c0d9fcae4744ca6d6bf43972c032e7b9a02ae37e258880ed9b343ff0be2b"
+      "file": "assets/main-Cewpe46B.js",
+      "bytes": 3798399,
+      "sha256": "8811b153471f6b69b840207a89544ad05892278deac720f338806ddba03142f6"
     }
   ],
   "runtimeAssets": [
     {
-      "file": "assets/index-Dw3tGEWX.js",
-      "bytes": 17096,
-      "sha256": "cdb152fb23f87668ba118ae618ac01b666e7a8e41e711a4402c349a78f43aac1"
+      "file": "assets/index-DFjTU2Mu.js",
+      "bytes": 17394,
+      "sha256": "3bea36e181bb242cc8b2062aea09a4513b9be006cd59188e13f5c1731b2fbe2f"
     },
     {
       "file": "assets/index-RhpxDri7.css",
@@ -31,15 +31,15 @@
       "sha256": "aad9707adfd889c3bc160b6b52f27dd71e4c9cb19626abd24b07ea98ea139d40"
     },
     {
-      "file": "assets/main-CSw2a-zZ.js",
-      "bytes": 3742970,
-      "sha256": "8174c0d9fcae4744ca6d6bf43972c032e7b9a02ae37e258880ed9b343ff0be2b"
+      "file": "assets/main-Cewpe46B.js",
+      "bytes": 3798399,
+      "sha256": "8811b153471f6b69b840207a89544ad05892278deac720f338806ddba03142f6"
     }
   ],
   "runtimeEntryPoints": [
     {
       "kind": "script",
-      "file": "assets/index-Dw3tGEWX.js"
+      "file": "assets/index-DFjTU2Mu.js"
     },
     {
       "kind": "stylesheet",

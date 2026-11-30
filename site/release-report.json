@@ -1,0 +1,23 @@
+{
+  "id": "village-quality107-20261201",
+  "prepared_at": "2026-11-30T21:18:03.767Z",
+  "deployment_status": "prepared",
+  "game_url": "https://dolphin0224-game.github.io/mou-nidoto-village-mock/",
+  "comparison_url": "https://dolphin0224-game.github.io/mou-nidoto-village-mock/quality-review/rural-homes/",
+  "changes": [
+    "住宅区の局所寒色昼光、非イベント家1棟の間隔調整、玄関石敷き・庭土・既存草・木立を統合。",
+    "前回公開pass53以降の採用済み街路区画、宿坂支持地盤、承認済み舞台移設、子供の姿勢復帰を含む。",
+    "既存の修復・物語・役割を維持。採用しなかった素材/地形/配置試験は通常版へ入れず、分割準備も通常OFF。"
+  ],
+  "verification": [
+    "pass107全597tests PASS、production build PASS。",
+    "住宅区の実玄関階段往復、街路横断、管理人宅入退室。昼夕夜画像・未編集動画保存。",
+    "公開パッケージのモデル参照・全runtime hash検査、公開後UI確認は別publication.jsonへ記録。"
+  ],
+  "unresolved": [
+    "全8項目70未達。全域視覚60/62/64/61/61/62、探索68暫定、負荷保留。",
+    "初回人物表示の停止、全アソビ/物語の最新一括回帰、低性能機の性能は未完了。",
+    "白壁/屋根の反復や広い芝は残り、旧スクリーンショットの完全再現ではない。"
+  ],
+  "notification": "Discord等への送信なし。ユーザー指定の公開サイトを更新。"
+}
