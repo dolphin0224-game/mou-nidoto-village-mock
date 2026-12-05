@@ -1,10 +1,11 @@
 {
-  "id": "village-low-entry-20261205",
+  "id": "village-low-entry-20261205-r2",
   "deployment_status": "validated-for-publication",
-  "game_url": "https://dolphin0224-game.github.io/mou-nidoto-village-mock/?v=low-entry-20261205",
+  "game_url": "https://dolphin0224-game.github.io/mou-nidoto-village-mock/?v=low-entry-20261205-r2",
   "changes": [
     "谷の停車場と石段を上る入口。埋設トンネルから出てバスが減速・停車。",
-    "Unity Timelineの仮ボイス19クリップ・環境音/BGMから再合成し、音声再生位置をブラウザのカットと字幕の基準にした。"
+    "Unity Timelineの仮ボイス19クリップ・環境音/BGMから再合成し、音声再生位置をブラウザのカットと字幕の基準にした。",
+    "冒頭の道路の平面を車体後端まで延長し、トンネル床と舗装の重複を解消。"
   ],
   "verification": [
     "620 tests PASS、Vite build PASS",
