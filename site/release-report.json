@@ -1,24 +1,23 @@
 {
-  "id": "village-opening-20261205",
-  "prepared_at": "2026-12-05T11:13:28.549Z",
-  "deployment_status": "prepared",
-  "game_url": "https://dolphin0224-game.github.io/mou-nidoto-village-mock/?v=opening-20261205",
+  "id": "village-realtime-arrival-20261205",
+  "deployment_status": "validated-for-publication",
+  "game_url": "https://dolphin0224-game.github.io/mou-nidoto-village-mock/?v=realtime-arrival-20261205",
   "changes": [
-    "ゲームスタートを追加し、既存Awakening_02のバス→トンネル→村OPを動画として接続。",
-    "映像の自然終了/明示的スキップ後、仲間4人のモデル準備を待って現行村のバス横で自由操作へ。",
-    "原映像の最終カードに合わせ初日12:30を表示。仲間4人の通常会話入口を追加（本文未確定は意図プレースホルダー）。",
-    "設定・既存アソビ達成は保持。タイトルへ戻る/失敗では旅を開始しない。"
+    "現行村・採用モデルでリアルタイムのバス会話→トンネル→村→下車。",
+    "前向き2+2座席、45m停車場・斜面・トンネル山肌を再構成。",
+    "初日12:30表示。4人はバス横で待機しEでADV会話、追従しない。"
   ],
   "verification": [
-    "607件full tests PASS、時刻整合変更後の関連11 tests PASS、production build PASS。",
-    "ローカル通常画質で132.4秒自然終了→自由操作→陽菜との会話→W移動を実UI確認。",
-    "修正版で続きから再開、中断→再開始→スキップ、4人/12:30表示を実UI確認。console error0、既存Rapier警告1。",
-    "配布パッケージ584files/183models/474モデル参照・runtimeJS/CSS SHA検証PASS。"
+    "618/618 tests PASS; final UV-only change: related6 tests/build PASS.",
+    "Production preview natural140s -> day1 12:30/free control/4 actors; Hina/Ryo E ADV and return PASS.",
+    "Bus-side uphill defect fixed;5 Rapier roundtrip lanes and real W downhill/S uphill PASS; party remains at bus.",
+    "No QA console error; one pre-existing Rapier warning.",
+    "584files/183models/474 refs/runtime SHA validation PASS."
   ],
   "unresolved": [
-    "冒頭は旧Unity版のモデル/地形/材質を記録した映像。到着後は現行3D。連続空間の下車アニメは今回含まない。",
-    "録画元の描画間隔は可変（暖機後の最大250ms）。完全な30fps原映像とは主張しない。",
-    "新規通常会話の本文は仮。受付以降の既存時刻/演技や全アソビの実UI一括回帰は今回対象外。"
+    "通常会話本文は意図プレースホルダー。",
+    "旧Timelineカメラ/動作の完全移植ではなく現行座席へ再構成。専用下車アニメ/運転手モデル未追加。",
+    "全ゲーム/低性能端末/全域負荷の追加検証なし。"
   ],
   "notification": "Discord等への送信なし。"
 }
