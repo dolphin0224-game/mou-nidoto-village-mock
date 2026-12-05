@@ -1,49 +1,49 @@
 {
-  "id": "village-quality110-20261201",
-  "builtAt": "2026-11-30T22:19:36.939Z",
+  "id": "village-opening-20261205",
+  "builtAt": "2026-12-05T11:12:39.037Z",
   "runtimeSchemaVersion": 2,
   "runtimeBundle": {
-    "file": "assets/index-BaOTKaOD.js",
+    "file": "assets/index-p6ZpvV6F.js",
     "bytes": 17394,
-    "sha256": "dffc93a07a7404debc2c0fee8b0a622ea50dec732e786e0cf420ae3abbbfdf00"
+    "sha256": "cf1cc8a3cb5a6c1e27000a2419ba9ac015c3797ef4c383e7c8f7d30a598ebdf0"
   },
   "runtimeBundles": [
     {
-      "file": "assets/index-BaOTKaOD.js",
+      "file": "assets/index-p6ZpvV6F.js",
       "bytes": 17394,
-      "sha256": "dffc93a07a7404debc2c0fee8b0a622ea50dec732e786e0cf420ae3abbbfdf00"
+      "sha256": "cf1cc8a3cb5a6c1e27000a2419ba9ac015c3797ef4c383e7c8f7d30a598ebdf0"
     },
     {
-      "file": "assets/main-BKTFMqHX.js",
-      "bytes": 3810805,
-      "sha256": "2ad4b2124d21922eb3f1d30f962fa439304bfa6775c29f4d1ad4f3ee5c3804f2"
+      "file": "assets/main-4Ffl_lgn.js",
+      "bytes": 3816797,
+      "sha256": "8769572adc84da686edd20114f05871dbbc45896e12ea8cbde896548f665775c"
     }
   ],
   "runtimeAssets": [
     {
-      "file": "assets/index-BaOTKaOD.js",
+      "file": "assets/index-CLM9J99W.css",
+      "bytes": 10606,
+      "sha256": "c2d9bba5927077062395bd57f4d339ebd609320274244eb15184309059364d8d"
+    },
+    {
+      "file": "assets/index-p6ZpvV6F.js",
       "bytes": 17394,
-      "sha256": "dffc93a07a7404debc2c0fee8b0a622ea50dec732e786e0cf420ae3abbbfdf00"
+      "sha256": "cf1cc8a3cb5a6c1e27000a2419ba9ac015c3797ef4c383e7c8f7d30a598ebdf0"
     },
     {
-      "file": "assets/index-RhpxDri7.css",
-      "bytes": 9163,
-      "sha256": "aad9707adfd889c3bc160b6b52f27dd71e4c9cb19626abd24b07ea98ea139d40"
-    },
-    {
-      "file": "assets/main-BKTFMqHX.js",
-      "bytes": 3810805,
-      "sha256": "2ad4b2124d21922eb3f1d30f962fa439304bfa6775c29f4d1ad4f3ee5c3804f2"
+      "file": "assets/main-4Ffl_lgn.js",
+      "bytes": 3816797,
+      "sha256": "8769572adc84da686edd20114f05871dbbc45896e12ea8cbde896548f665775c"
     }
   ],
   "runtimeEntryPoints": [
     {
       "kind": "script",
-      "file": "assets/index-BaOTKaOD.js"
+      "file": "assets/index-p6ZpvV6F.js"
     },
     {
       "kind": "stylesheet",
-      "file": "assets/index-RhpxDri7.css"
+      "file": "assets/index-CLM9J99W.css"
     }
   ],
   "comparison": "quality-review/",

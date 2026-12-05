@@ -12,3 +12,6 @@
 - 教室のTwilight LUTを使用。RealToonは所有版の設定を参照した部分的なブラウザ向け処理で、Unity版の完全再現ではありません。
 
 未確定の台詞・事件・時間進行は試遊用です。PCのキーボードとマウスで操作してください。進行は各自のブラウザに保存されます。
+
+- 冒頭映像：本作の既存 Awakening_02 Unityカットシーンを録画。到着後は現行3Dモックへ接続。
+- 到着カード：Klee One / Fontworks / SIL Open Font License 1.1 (assets/fonts/KleeOne-OFL.txt)。
