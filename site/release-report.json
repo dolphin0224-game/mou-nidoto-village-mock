@@ -1,22 +1,25 @@
 {
-  "id": "village-coach-tracking-20261205",
+  "id": "village-coach-driver-20261205",
   "deployment_status": "validated-for-publication",
-  "game_url": "https://dolphin0224-game.github.io/mou-nidoto-village-mock/?v=coach-tracking-20261205",
+  "game_url": "https://dolphin0224-game.github.io/mou-nidoto-village-mock/?v=coach-driver-20261205",
   "changes": [
     "谷の停車場と石段を上る入口。埋設トンネルから出てバスが減速・停車。",
     "Unity Timelineの仮ボイス19クリップ・環境音/BGMから再合成し、音声再生位置をブラウザのカットと字幕の基準にした。",
     "冒頭の道路の平面を車体後端まで延長し、トンネル床と舗装の重複を解消。",
-    "冒頭の周期的な上下・回転を削除。旧Timelineと同じ毎秒3mで走り、斜め前のカメラが追従。山道を延長し標示と沿道の木を追加。"
+    "冒頭の周期的な上下・回転を削除。旧Timelineと同じ毎秒3mで走り、斜め前のカメラが追従。山道を延長し標示と沿道の木を追加。",
+    "山道の巡航を5.6m/sに引き上げ、下り坂はバスの座標に固定した車内カメラで連続追従。運転席に旧Unity版と同系統の仮キャストを制帽・紺の上着で配置。座席とカメラの干渉を減らし、舗装と地面を分離。"
   ],
   "verification": [
     "620 tests PASS、Vite build PASS",
     "ブラウザでトンネル内部・出口・停車場へ引き継ぎ・石段の上りを確認。",
     "Unity night-integration の Awakening_02 Timeline を83.75秒で開いた。",
-    "追従版622 tests PASS。最初の12秒で36m、車体の高さ維持、追従、トンネルとスキップ後の操作を確認。"
+    "追従版622 tests PASS。最初の12秒で36m、車体の高さ維持、追従、トンネルとスキップ後の操作を確認。",
+    "622全テスト後、路面分離の回帰を含む23関連テストと最終build成功。85秒の台詞中に運転手の表示と下り坂を実画面確認、console error 0。"
   ],
   "unresolved": [
     "ブラウザ版のカメラ・車両軌道はUnityとは別。Unity側の編集はブラウザに自動同期しない。",
-    "既存音声の音量・フェードは再合成。口の微細なタイミングは仮の口形。"
+    "既存音声の音量・フェードは再合成。口の微細なタイミングは仮の口形。",
+    "車内を横切った黒いものの元の発生秒は未特定。カメラ位置と座席高さを調整。運転手は旧版と同じ仮キャスト系統で、運転動作はブラウザ用ポーズ。"
   ],
   "notification": "Discord等への送信なし。"
 }

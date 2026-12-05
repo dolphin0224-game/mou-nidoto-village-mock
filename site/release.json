@@ -1,22 +1,22 @@
 {
-  "id": "village-coach-tracking-20261205",
-  "builtAt": "2026-12-05T12:52:11.991Z",
+  "id": "village-coach-driver-20261205",
+  "builtAt": "2026-12-05T13:02:32.143Z",
   "runtimeSchemaVersion": 2,
   "runtimeBundle": {
-    "file": "assets/index-D_h-i412.js",
+    "file": "assets/index-VmZZmRFf.js",
     "bytes": 17394,
-    "sha256": "b9cc92819e3579df9050df15653b882f23b7440531466084f2f6cf5aa85cdf26"
+    "sha256": "86b026c7850dacba65423b63c77a729f4cb656e95a516b48ea16bafdcb6fd71a"
   },
   "runtimeBundles": [
     {
-      "file": "assets/index-D_h-i412.js",
+      "file": "assets/index-VmZZmRFf.js",
       "bytes": 17394,
-      "sha256": "b9cc92819e3579df9050df15653b882f23b7440531466084f2f6cf5aa85cdf26"
+      "sha256": "86b026c7850dacba65423b63c77a729f4cb656e95a516b48ea16bafdcb6fd71a"
     },
     {
-      "file": "assets/main-Bf7wp2UO.js",
-      "bytes": 3833104,
-      "sha256": "b128a1f35b4679ad6c6dcb0f3784f78eb46849012eff1ee4d73e3d8b2cea86e8"
+      "file": "assets/main-Q0PeEtnV.js",
+      "bytes": 3834332,
+      "sha256": "4dca75aa8fd3731ae3bd62da5de9504b88f37a419f634ae24634aadf30df9b39"
     }
   ],
   "runtimeAssets": [
@@ -26,20 +26,20 @@
       "sha256": "5bdd11b4e3a7fcbb801f7c32b74317117f0c06b98d21458e1080b90cfdcb8cc6"
     },
     {
-      "file": "assets/index-D_h-i412.js",
+      "file": "assets/index-VmZZmRFf.js",
       "bytes": 17394,
-      "sha256": "b9cc92819e3579df9050df15653b882f23b7440531466084f2f6cf5aa85cdf26"
+      "sha256": "86b026c7850dacba65423b63c77a729f4cb656e95a516b48ea16bafdcb6fd71a"
     },
     {
-      "file": "assets/main-Bf7wp2UO.js",
-      "bytes": 3833104,
-      "sha256": "b128a1f35b4679ad6c6dcb0f3784f78eb46849012eff1ee4d73e3d8b2cea86e8"
+      "file": "assets/main-Q0PeEtnV.js",
+      "bytes": 3834332,
+      "sha256": "4dca75aa8fd3731ae3bd62da5de9504b88f37a419f634ae24634aadf30df9b39"
     }
   ],
   "runtimeEntryPoints": [
     {
       "kind": "script",
-      "file": "assets/index-D_h-i412.js"
+      "file": "assets/index-VmZZmRFf.js"
     },
     {
       "kind": "stylesheet",
