@@ -1,49 +1,49 @@
 {
-  "id": "village-festival-walk-20261206",
-  "builtAt": "2026-12-05T21:02:42.167Z",
+  "id": "village-cutscene-tap-20261206",
+  "builtAt": "2026-12-05T21:08:44.189Z",
   "runtimeSchemaVersion": 2,
   "runtimeBundle": {
-    "file": "assets/index-5f4Y4KtA.js",
+    "file": "assets/index-CT4vYQWo.js",
     "bytes": 17394,
-    "sha256": "3206f14bf56b61dfdbab293b3496b37572b88a592600e8cb904fb252c10428ab"
+    "sha256": "31e6bbafd1779aeebf0159992e26c2f372400ed2edaf1981969daf4be6e17029"
   },
   "runtimeBundles": [
     {
-      "file": "assets/index-5f4Y4KtA.js",
+      "file": "assets/index-CT4vYQWo.js",
       "bytes": 17394,
-      "sha256": "3206f14bf56b61dfdbab293b3496b37572b88a592600e8cb904fb252c10428ab"
+      "sha256": "31e6bbafd1779aeebf0159992e26c2f372400ed2edaf1981969daf4be6e17029"
     },
     {
-      "file": "assets/main-CPnGrCI_.js",
-      "bytes": 3844123,
-      "sha256": "970f33e76e7f127d599b6dc94cb553979f684a009f1a7b9285d2775411cc1651"
+      "file": "assets/main-DWIoU5sI.js",
+      "bytes": 3845351,
+      "sha256": "017722da3b8050270a8e080127fcaf21b9815dd9cb2535b3c874ea4a089cc731"
     }
   ],
   "runtimeAssets": [
     {
-      "file": "assets/index-5f4Y4KtA.js",
+      "file": "assets/index-B2qqPNFy.css",
+      "bytes": 12469,
+      "sha256": "fe9297ac9463a21da2942747a58ab5e10a08042219ece9e05c68a985518809ea"
+    },
+    {
+      "file": "assets/index-CT4vYQWo.js",
       "bytes": 17394,
-      "sha256": "3206f14bf56b61dfdbab293b3496b37572b88a592600e8cb904fb252c10428ab"
+      "sha256": "31e6bbafd1779aeebf0159992e26c2f372400ed2edaf1981969daf4be6e17029"
     },
     {
-      "file": "assets/index-CvgNTIjN.css",
-      "bytes": 12053,
-      "sha256": "ad358a3fade598fccfd2ee1d96c5be1b742667fc117bd86d597ed8d735f151e7"
-    },
-    {
-      "file": "assets/main-CPnGrCI_.js",
-      "bytes": 3844123,
-      "sha256": "970f33e76e7f127d599b6dc94cb553979f684a009f1a7b9285d2775411cc1651"
+      "file": "assets/main-DWIoU5sI.js",
+      "bytes": 3845351,
+      "sha256": "017722da3b8050270a8e080127fcaf21b9815dd9cb2535b3c874ea4a089cc731"
     }
   ],
   "runtimeEntryPoints": [
     {
       "kind": "script",
-      "file": "assets/index-5f4Y4KtA.js"
+      "file": "assets/index-CT4vYQWo.js"
     },
     {
       "kind": "stylesheet",
-      "file": "assets/index-CvgNTIjN.css"
+      "file": "assets/index-B2qqPNFy.css"
     }
   ],
   "comparison": "quality-review/",
