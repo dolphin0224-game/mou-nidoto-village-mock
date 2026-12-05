@@ -1,45 +1,45 @@
 {
-  "id": "village-arrival-to-inn-20261205",
-  "builtAt": "2026-12-05T13:43:47.042Z",
+  "id": "village-inn-freewalk-20261206",
+  "builtAt": "2026-12-05T20:52:48.984Z",
   "runtimeSchemaVersion": 2,
   "runtimeBundle": {
-    "file": "assets/index-Cr01hTei.js",
+    "file": "assets/index-DnEuXPfi.js",
     "bytes": 17394,
-    "sha256": "2fb9b103a918f4fb1d033091e2a233a7ab41d21e211b2280fa38d02d7c84aeb9"
+    "sha256": "73c7ea6b851158036db91c921f4a17422e9f7ea71ebdd7f362b2524f56dae77f"
   },
   "runtimeBundles": [
     {
-      "file": "assets/index-Cr01hTei.js",
+      "file": "assets/index-DnEuXPfi.js",
       "bytes": 17394,
-      "sha256": "2fb9b103a918f4fb1d033091e2a233a7ab41d21e211b2280fa38d02d7c84aeb9"
+      "sha256": "73c7ea6b851158036db91c921f4a17422e9f7ea71ebdd7f362b2524f56dae77f"
     },
     {
-      "file": "assets/main-D5l4LFDK.js",
-      "bytes": 3837643,
-      "sha256": "7c4d067623821991647c0f0c4901708199658b9dd562ec26316aec3c271cd12a"
+      "file": "assets/main-B58lJASq.js",
+      "bytes": 3839720,
+      "sha256": "6fa2fdac4f97ccd60409ceee3c3a98a024b449ae3d4b8388468fdb0b581e297f"
     }
   ],
   "runtimeAssets": [
-    {
-      "file": "assets/index-Cr01hTei.js",
-      "bytes": 17394,
-      "sha256": "2fb9b103a918f4fb1d033091e2a233a7ab41d21e211b2280fa38d02d7c84aeb9"
-    },
     {
       "file": "assets/index-CvgNTIjN.css",
       "bytes": 12053,
       "sha256": "ad358a3fade598fccfd2ee1d96c5be1b742667fc117bd86d597ed8d735f151e7"
     },
     {
-      "file": "assets/main-D5l4LFDK.js",
-      "bytes": 3837643,
-      "sha256": "7c4d067623821991647c0f0c4901708199658b9dd562ec26316aec3c271cd12a"
+      "file": "assets/index-DnEuXPfi.js",
+      "bytes": 17394,
+      "sha256": "73c7ea6b851158036db91c921f4a17422e9f7ea71ebdd7f362b2524f56dae77f"
+    },
+    {
+      "file": "assets/main-B58lJASq.js",
+      "bytes": 3839720,
+      "sha256": "6fa2fdac4f97ccd60409ceee3c3a98a024b449ae3d4b8388468fdb0b581e297f"
     }
   ],
   "runtimeEntryPoints": [
     {
       "kind": "script",
-      "file": "assets/index-Cr01hTei.js"
+      "file": "assets/index-DnEuXPfi.js"
     },
     {
       "kind": "stylesheet",
