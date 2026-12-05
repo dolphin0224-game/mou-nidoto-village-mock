@@ -1,22 +1,22 @@
 {
-  "id": "village-inn-route-20261206",
-  "builtAt": "2026-12-05T21:15:16.468Z",
+  "id": "village-inn-once-20261206",
+  "builtAt": "2026-12-05T21:21:01.150Z",
   "runtimeSchemaVersion": 2,
   "runtimeBundle": {
-    "file": "assets/index-DKfufQc9.js",
+    "file": "assets/index-DISfDon7.js",
     "bytes": 17394,
-    "sha256": "47482b8eaa675ce329be64d78937ec6624415489ad750f4c6a66a15ab249a87a"
+    "sha256": "4ea4a0fb02acafade4b8800496401bd9a0cf338ba0d293040e9bac0ce436a250"
   },
   "runtimeBundles": [
     {
-      "file": "assets/index-DKfufQc9.js",
+      "file": "assets/index-DISfDon7.js",
       "bytes": 17394,
-      "sha256": "47482b8eaa675ce329be64d78937ec6624415489ad750f4c6a66a15ab249a87a"
+      "sha256": "4ea4a0fb02acafade4b8800496401bd9a0cf338ba0d293040e9bac0ce436a250"
     },
     {
-      "file": "assets/main-DcyreuuC.js",
-      "bytes": 3845858,
-      "sha256": "72f3592ad7f831e34e53b51c1a65676f6775dbe3563bbe61b5821301610fe24a"
+      "file": "assets/main-C1J5v98Y.js",
+      "bytes": 3845600,
+      "sha256": "ff92cc5cbd2d6dc06000756e03cdf2c25c3c770bbbb3fb31dde9aca4673ecbd0"
     }
   ],
   "runtimeAssets": [
@@ -26,20 +26,20 @@
       "sha256": "fe9297ac9463a21da2942747a58ab5e10a08042219ece9e05c68a985518809ea"
     },
     {
-      "file": "assets/index-DKfufQc9.js",
+      "file": "assets/index-DISfDon7.js",
       "bytes": 17394,
-      "sha256": "47482b8eaa675ce329be64d78937ec6624415489ad750f4c6a66a15ab249a87a"
+      "sha256": "4ea4a0fb02acafade4b8800496401bd9a0cf338ba0d293040e9bac0ce436a250"
     },
     {
-      "file": "assets/main-DcyreuuC.js",
-      "bytes": 3845858,
-      "sha256": "72f3592ad7f831e34e53b51c1a65676f6775dbe3563bbe61b5821301610fe24a"
+      "file": "assets/main-C1J5v98Y.js",
+      "bytes": 3845600,
+      "sha256": "ff92cc5cbd2d6dc06000756e03cdf2c25c3c770bbbb3fb31dde9aca4673ecbd0"
     }
   ],
   "runtimeEntryPoints": [
     {
       "kind": "script",
-      "file": "assets/index-DKfufQc9.js"
+      "file": "assets/index-DISfDon7.js"
     },
     {
       "kind": "stylesheet",
