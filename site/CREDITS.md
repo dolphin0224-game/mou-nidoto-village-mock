@@ -7,6 +7,7 @@
 - Rapier 0.17.3: Dimforge / Apache-2.0 (licenses/Apache-2.0.txt)
 - 床・砂・漆喰等: Poly Haven CC0、プロジェクトで採用済みの画像。https://polyhaven.com/
 - 昼の蝉: Tokyo_Cicada.wav / sound pro / CC0。https://freesound.org/people/sound%20pro/sounds/483360/
+- 主人公の走行: Quaternius Universal Animation Library / CC0 (Rig|Jog_Fwd_Loop)。https://quaternius.com/packs/universalanimationlibrary.html
 - 人物: 本作のユーザー制作VRoidモデル、採用済み陽菜・栞モデル、SayanPaul Uncanny Twins。
 - 背景: 本作の既存家屋・学校・教室・宿・トンネル、所有済み庭園・森林・小物素材を再利用。
 - 教室のTwilight LUTを使用。RealToonは所有版の設定を参照した部分的なブラウザ向け処理で、Unity版の完全再現ではありません。

@@ -1,19 +1,13 @@
 {
-  "id": "village-prop-finish-20261206",
+  "id": "village-original-jog-20261206",
   "deployment_status": "validated-for-publication",
-  "game_url": "https://dolphin0224-game.github.io/mou-nidoto-village-mock/?v=prop-finish-20261206",
-  "previous_deployment_commit": "e21a432a0dcf2fff8a5285fbc3255f926dff1014",
+  "game_url": "https://dolphin0224-game.github.io/mou-nidoto-village-mock/?v=original-jog-20261206",
   "changes": [
-    "道灯6基と屋台2棟を既存資産に置換。妻窓8か所と時計台4面に建築部材の納まりを追加。",
-    "看板5枚、発電機、高台の岩、宿の食卓と障子を更新。同行別の寄り道・集合通知を含む直前公開版の進行を継承。"
+    "主人公のShift走行に旧Unityモックと同じ Rig|Jog_Fwd_Loop を移植。現在のアバターにリターゲットし、歩きと停止へブレンド。"
   ],
   "verification": [
-    "事前のローカル画像比較と屋台のE操作を確認。直前公開版を基準とした分離ビルドで653テスト成功。",
-    "公開用パッケージのランタイム・187モデル・474外部モデル参照を検証。Webビルド成功。",
-    "公開用ファイルをローカルで起動し、通常カメラの広場で屋台に歩いてEで会話を確認。ブラウザーエラー0。"
+    "ローカルの広場で歩行・Shift走行・停止を確認。本番ビルド、公開パッケージ検証成功。"
   ],
-  "unresolved": [
-    "全室・全経路の視覚再評価と低性能機の追加測定は未実施。"
-  ],
+  "unresolved": [],
   "notification": "not-sent"
 }
