@@ -1,29 +1,29 @@
 {
-  "id": "village-opening-cast-clean-20261206",
-  "builtAt": "2026-12-06T03:41:58.228Z",
+  "id": "village-opening-tunnel-clear-20261206",
+  "builtAt": "2026-12-06T03:56:01.752Z",
   "runtimeSchemaVersion": 2,
   "runtimeBundle": {
-    "file": "assets/index-GgDGzDj7.js",
+    "file": "assets/index-Bs31yA8L.js",
     "bytes": 17412,
-    "sha256": "0137c50e60eec78dfdae2009df619fe717919e9255322233490a1d8fe9b3aafc"
+    "sha256": "ac63455bb866991e6fd1dfe4b5d338097d84084e6cfdf62c7845039bd95ec730"
   },
   "runtimeBundles": [
     {
-      "file": "assets/index-GgDGzDj7.js",
+      "file": "assets/index-Bs31yA8L.js",
       "bytes": 17412,
-      "sha256": "0137c50e60eec78dfdae2009df619fe717919e9255322233490a1d8fe9b3aafc"
+      "sha256": "ac63455bb866991e6fd1dfe4b5d338097d84084e6cfdf62c7845039bd95ec730"
     },
     {
-      "file": "assets/main-BkWdg_VE.js",
-      "bytes": 3908123,
-      "sha256": "d65ee67b464d6182d7d1f26dd5e3bd7b4f4412fea00b6c74336fc852457c21d1"
+      "file": "assets/main-0nMdtwLi.js",
+      "bytes": 3908271,
+      "sha256": "9908143594171e3bb0ecc9404de370672d6b4bbde00425600e0722629f6c7471"
     }
   ],
   "runtimeAssets": [
     {
-      "file": "assets/index-GgDGzDj7.js",
+      "file": "assets/index-Bs31yA8L.js",
       "bytes": 17412,
-      "sha256": "0137c50e60eec78dfdae2009df619fe717919e9255322233490a1d8fe9b3aafc"
+      "sha256": "ac63455bb866991e6fd1dfe4b5d338097d84084e6cfdf62c7845039bd95ec730"
     },
     {
       "file": "assets/index-uUysd4tL.css",
@@ -31,15 +31,15 @@
       "sha256": "0c5f5d3ea4c816aaf41267fc124940c137b8a706a7a899a6ff9ad00131735f3c"
     },
     {
-      "file": "assets/main-BkWdg_VE.js",
-      "bytes": 3908123,
-      "sha256": "d65ee67b464d6182d7d1f26dd5e3bd7b4f4412fea00b6c74336fc852457c21d1"
+      "file": "assets/main-0nMdtwLi.js",
+      "bytes": 3908271,
+      "sha256": "9908143594171e3bb0ecc9404de370672d6b4bbde00425600e0722629f6c7471"
     }
   ],
   "runtimeEntryPoints": [
     {
       "kind": "script",
-      "file": "assets/index-GgDGzDj7.js"
+      "file": "assets/index-Bs31yA8L.js"
     },
     {
       "kind": "stylesheet",

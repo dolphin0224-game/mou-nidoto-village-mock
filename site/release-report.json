@@ -1,19 +1,13 @@
 {
-  "id": "village-opening-cast-clean-20261206",
-  "deployment_status": "verified-live",
-  "game_url": "https://dolphin0224-game.github.io/mou-nidoto-village-mock/?v=opening-cast-clean-20261206",
+  "id": "village-opening-tunnel-clear-20261206",
+  "deployment_status": "validated-for-publication",
+  "game_url": "https://dolphin0224-game.github.io/mou-nidoto-village-mock/?v=opening-tunnel-clear-20261206",
   "changes": [
-    "冒頭のUnity Timelineで調整した陽菜の着席と全員の腕を反映。乗客5人は下車後、腕を下ろした静止姿勢。"
+    "トンネル手前の車道をふさいでいた遠景の稜線だけを路面より下へ調整。トンネル口の山と岩は維持。"
   ],
   "verification": [
-    "UnityのGameビューで車内と下車後を確認。書き出しの陽菜の車内の腰位置は0.35m超のフレーム0件。646テスト、本番ビルド、公開パッケージ検証に成功。",
-    "共有版の通常画質を選び、ゲームスタートから送り・スキップなしで山道、車内、トンネル、停車、下車を再生。陽菜の着席で大きな腰の跳ねは見えず、前後の車内カットと下車時に腕を確認。",
-    "開始入力から約143秒で12:30の操作へ自動復帰。Wで約0.93m移動し、Eで陽菜の通常会話が開始。スペースで全3発話を送り歩行画面に復帰。ブラウザエラー0件。公開版のランタイム・演技・音声のSHA-256をステージと照合。"
+    "Unityの実カメラで85.32秒、進入口、トンネル内、村側出口を確認。車道断面の地形検証、647件の自動テスト、Web本番ビルド、公開パッケージ検証に成功。"
   ],
-  "unresolved": [
-    "下車中に足が少し浮いて見える瞬間を確認。立ち止まった後の姿勢と操作には影響を確認せず。"
-  ],
-  "notification": "not-sent",
-  "verified_runtime_commit": "cc3b79ad748eab103abd6f3d97ee44ff45665e8f",
-  "workflow_url": "https://github.com/dolphin0224-game/mou-nidoto-village-mock/actions/runs/47604625347"
+  "unresolved": [],
+  "notification": "not-sent"
 }
