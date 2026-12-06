@@ -1,29 +1,29 @@
 {
-  "id": "village-story-polish-20261206",
-  "builtAt": "2026-12-06T06:56:23.756Z",
+  "id": "village-story-framing-20261206",
+  "builtAt": "2026-12-06T08:05:43.867Z",
   "runtimeSchemaVersion": 2,
   "runtimeBundle": {
-    "file": "assets/index-BAwvTGcs.js",
+    "file": "assets/index-Cjif7BB-.js",
     "bytes": 17412,
-    "sha256": "6323e325081c1c17566a181e1605f6ae8f98b3b93d24854e105b80b353245f7a"
+    "sha256": "f0204615b312065127c9156aa2702b104c1913e37c496009a7e2d191f90678cc"
   },
   "runtimeBundles": [
     {
-      "file": "assets/index-BAwvTGcs.js",
+      "file": "assets/index-Cjif7BB-.js",
       "bytes": 17412,
-      "sha256": "6323e325081c1c17566a181e1605f6ae8f98b3b93d24854e105b80b353245f7a"
+      "sha256": "f0204615b312065127c9156aa2702b104c1913e37c496009a7e2d191f90678cc"
     },
     {
-      "file": "assets/main-BWGNw52y.js",
-      "bytes": 3982324,
-      "sha256": "4cb644b8bf5aad6f28cfe5a3cb13a917dafc68c695495ae851b4bee29f5363ab"
+      "file": "assets/main-Bkgj2wb1.js",
+      "bytes": 3992329,
+      "sha256": "630c0e10c97fc0a1c6b8724e208ac9858683686e3ee27f4f9ce6c67b78885557"
     }
   ],
   "runtimeAssets": [
     {
-      "file": "assets/index-BAwvTGcs.js",
+      "file": "assets/index-Cjif7BB-.js",
       "bytes": 17412,
-      "sha256": "6323e325081c1c17566a181e1605f6ae8f98b3b93d24854e105b80b353245f7a"
+      "sha256": "f0204615b312065127c9156aa2702b104c1913e37c496009a7e2d191f90678cc"
     },
     {
       "file": "assets/index-uUysd4tL.css",
@@ -31,15 +31,15 @@
       "sha256": "0c5f5d3ea4c816aaf41267fc124940c137b8a706a7a899a6ff9ad00131735f3c"
     },
     {
-      "file": "assets/main-BWGNw52y.js",
-      "bytes": 3982324,
-      "sha256": "4cb644b8bf5aad6f28cfe5a3cb13a917dafc68c695495ae851b4bee29f5363ab"
+      "file": "assets/main-Bkgj2wb1.js",
+      "bytes": 3992329,
+      "sha256": "630c0e10c97fc0a1c6b8724e208ac9858683686e3ee27f4f9ce6c67b78885557"
     }
   ],
   "runtimeEntryPoints": [
     {
       "kind": "script",
-      "file": "assets/index-BAwvTGcs.js"
+      "file": "assets/index-Cjif7BB-.js"
     },
     {
       "kind": "stylesheet",
@@ -48,5 +48,5 @@
   ],
   "comparison": "quality-review/",
   "platform": "PC keyboard and mouse",
-  "source": "Published laid-stone baseline plus arrival-to-festival story polish"
+  "source": "Published story-polish baseline plus route finding, festival acting and story-specific callbacks"
 }
