@@ -1,49 +1,49 @@
 {
-  "id": "village-story-festival-20261206",
-  "builtAt": "2026-12-05T21:30:41.656Z",
+  "id": "village-arrival-talk-20261206",
+  "builtAt": "2026-12-06T01:55:49.535Z",
   "runtimeSchemaVersion": 2,
   "runtimeBundle": {
-    "file": "assets/index-CO1RasFG.js",
-    "bytes": 17394,
-    "sha256": "61a683ef3543f6d08b91690a26696b53ca1c5a2faada2584540b355338a27a10"
+    "file": "assets/index-hFdOfh9G.js",
+    "bytes": 17412,
+    "sha256": "530dfb517bb3b84c6ca75d7031a7be7bc47da3de6c46e080e92c1586b376ba8b"
   },
   "runtimeBundles": [
     {
-      "file": "assets/index-CO1RasFG.js",
-      "bytes": 17394,
-      "sha256": "61a683ef3543f6d08b91690a26696b53ca1c5a2faada2584540b355338a27a10"
+      "file": "assets/index-hFdOfh9G.js",
+      "bytes": 17412,
+      "sha256": "530dfb517bb3b84c6ca75d7031a7be7bc47da3de6c46e080e92c1586b376ba8b"
     },
     {
-      "file": "assets/main-CrbSkWRA.js",
-      "bytes": 3847184,
-      "sha256": "38fa70958b2d940ee4a1fc0499bca8d9249781372018b60fbf13bcb16c10cc53"
+      "file": "assets/main-Bpsn1k0V.js",
+      "bytes": 3866777,
+      "sha256": "029e0afaaf0651e686b25b3e690b73d273f3b0a3c8577fdff0be96745e0e99d0"
     }
   ],
   "runtimeAssets": [
     {
-      "file": "assets/index-B2qqPNFy.css",
-      "bytes": 12469,
-      "sha256": "fe9297ac9463a21da2942747a58ab5e10a08042219ece9e05c68a985518809ea"
+      "file": "assets/index-hFdOfh9G.js",
+      "bytes": 17412,
+      "sha256": "530dfb517bb3b84c6ca75d7031a7be7bc47da3de6c46e080e92c1586b376ba8b"
     },
     {
-      "file": "assets/index-CO1RasFG.js",
-      "bytes": 17394,
-      "sha256": "61a683ef3543f6d08b91690a26696b53ca1c5a2faada2584540b355338a27a10"
+      "file": "assets/index-uUysd4tL.css",
+      "bytes": 12889,
+      "sha256": "0c5f5d3ea4c816aaf41267fc124940c137b8a706a7a899a6ff9ad00131735f3c"
     },
     {
-      "file": "assets/main-CrbSkWRA.js",
-      "bytes": 3847184,
-      "sha256": "38fa70958b2d940ee4a1fc0499bca8d9249781372018b60fbf13bcb16c10cc53"
+      "file": "assets/main-Bpsn1k0V.js",
+      "bytes": 3866777,
+      "sha256": "029e0afaaf0651e686b25b3e690b73d273f3b0a3c8577fdff0be96745e0e99d0"
     }
   ],
   "runtimeEntryPoints": [
     {
       "kind": "script",
-      "file": "assets/index-CO1RasFG.js"
+      "file": "assets/index-hFdOfh9G.js"
     },
     {
       "kind": "stylesheet",
-      "file": "assets/index-B2qqPNFy.css"
+      "file": "assets/index-uUysd4tL.css"
     }
   ],
   "comparison": "quality-review/",
