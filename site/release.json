@@ -1,45 +1,45 @@
 {
-  "id": "village-daily-motion-20261206",
-  "builtAt": "2026-12-06T09:17:25.738Z",
+  "id": "village-opening-acting-20261206",
+  "builtAt": "2026-12-06T10:17:14.056Z",
   "runtimeSchemaVersion": 2,
   "runtimeBundle": {
-    "file": "assets/index-DQ-RQtPG.js",
+    "file": "assets/index-vfHqIRX3.js",
     "bytes": 17412,
-    "sha256": "f7fc79bf522809f5850fc2e2db0de490038d6bc96b7412630cadfe96c5449c51"
+    "sha256": "7c1b9b7838e131c753c7239aa95498916b3bcba252e62f33607b7fd592c2bccd"
   },
   "runtimeBundles": [
     {
-      "file": "assets/index-DQ-RQtPG.js",
+      "file": "assets/index-vfHqIRX3.js",
       "bytes": 17412,
-      "sha256": "f7fc79bf522809f5850fc2e2db0de490038d6bc96b7412630cadfe96c5449c51"
+      "sha256": "7c1b9b7838e131c753c7239aa95498916b3bcba252e62f33607b7fd592c2bccd"
     },
     {
-      "file": "assets/main-TjvN6Pqw.js",
-      "bytes": 4094293,
-      "sha256": "2141929be23a8f616fca383bec3ea5b5df0b78ca20a0f35fc5b06faa33d39eda"
+      "file": "assets/main-DrFalFOU.js",
+      "bytes": 4166655,
+      "sha256": "6c71f1649d2b0a46b164bd49272d300c25a4697153f3b886333a54e5caceec58"
     }
   ],
   "runtimeAssets": [
-    {
-      "file": "assets/index-DQ-RQtPG.js",
-      "bytes": 17412,
-      "sha256": "f7fc79bf522809f5850fc2e2db0de490038d6bc96b7412630cadfe96c5449c51"
-    },
     {
       "file": "assets/index-uUysd4tL.css",
       "bytes": 12889,
       "sha256": "0c5f5d3ea4c816aaf41267fc124940c137b8a706a7a899a6ff9ad00131735f3c"
     },
     {
-      "file": "assets/main-TjvN6Pqw.js",
-      "bytes": 4094293,
-      "sha256": "2141929be23a8f616fca383bec3ea5b5df0b78ca20a0f35fc5b06faa33d39eda"
+      "file": "assets/index-vfHqIRX3.js",
+      "bytes": 17412,
+      "sha256": "7c1b9b7838e131c753c7239aa95498916b3bcba252e62f33607b7fd592c2bccd"
+    },
+    {
+      "file": "assets/main-DrFalFOU.js",
+      "bytes": 4166655,
+      "sha256": "6c71f1649d2b0a46b164bd49272d300c25a4697153f3b886333a54e5caceec58"
     }
   ],
   "runtimeEntryPoints": [
     {
       "kind": "script",
-      "file": "assets/index-DQ-RQtPG.js"
+      "file": "assets/index-vfHqIRX3.js"
     },
     {
       "kind": "stylesheet",
@@ -48,5 +48,5 @@
   ],
   "comparison": "quality-review/",
   "platform": "PC keyboard and mouse",
-  "source": "Published story-framing baseline plus Mesh2Motion daily gestures in ordinary conversation"
+  "source": "Published daily-motion baseline plus the Unity opening seated, standing and step-down performances"
 }
