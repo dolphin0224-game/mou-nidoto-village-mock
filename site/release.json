@@ -1,45 +1,45 @@
 {
-  "id": "village-opening-acting-20261206",
-  "builtAt": "2026-12-06T10:17:14.056Z",
+  "id": "village-full-dialogue-motion-20261206",
+  "builtAt": "2026-12-06T10:37:57.171Z",
   "runtimeSchemaVersion": 2,
   "runtimeBundle": {
-    "file": "assets/index-vfHqIRX3.js",
+    "file": "assets/index-CvFSG93d.js",
     "bytes": 17412,
-    "sha256": "7c1b9b7838e131c753c7239aa95498916b3bcba252e62f33607b7fd592c2bccd"
+    "sha256": "1f7978aa8d374da828ad81910656131f6ae275ed0f887512d3a119c72a816c21"
   },
   "runtimeBundles": [
     {
-      "file": "assets/index-vfHqIRX3.js",
+      "file": "assets/index-CvFSG93d.js",
       "bytes": 17412,
-      "sha256": "7c1b9b7838e131c753c7239aa95498916b3bcba252e62f33607b7fd592c2bccd"
+      "sha256": "1f7978aa8d374da828ad81910656131f6ae275ed0f887512d3a119c72a816c21"
     },
     {
-      "file": "assets/main-DrFalFOU.js",
-      "bytes": 4166655,
-      "sha256": "6c71f1649d2b0a46b164bd49272d300c25a4697153f3b886333a54e5caceec58"
+      "file": "assets/main-Dn2o-gvZ.js",
+      "bytes": 4537793,
+      "sha256": "a19086a8eaf1d5394376e191376cc15681a8a1a9f6e4ee7ae0c3d110330a2c3d"
     }
   ],
   "runtimeAssets": [
+    {
+      "file": "assets/index-CvFSG93d.js",
+      "bytes": 17412,
+      "sha256": "1f7978aa8d374da828ad81910656131f6ae275ed0f887512d3a119c72a816c21"
+    },
     {
       "file": "assets/index-uUysd4tL.css",
       "bytes": 12889,
       "sha256": "0c5f5d3ea4c816aaf41267fc124940c137b8a706a7a899a6ff9ad00131735f3c"
     },
     {
-      "file": "assets/index-vfHqIRX3.js",
-      "bytes": 17412,
-      "sha256": "7c1b9b7838e131c753c7239aa95498916b3bcba252e62f33607b7fd592c2bccd"
-    },
-    {
-      "file": "assets/main-DrFalFOU.js",
-      "bytes": 4166655,
-      "sha256": "6c71f1649d2b0a46b164bd49272d300c25a4697153f3b886333a54e5caceec58"
+      "file": "assets/main-Dn2o-gvZ.js",
+      "bytes": 4537793,
+      "sha256": "a19086a8eaf1d5394376e191376cc15681a8a1a9f6e4ee7ae0c3d110330a2c3d"
     }
   ],
   "runtimeEntryPoints": [
     {
       "kind": "script",
-      "file": "assets/index-vfHqIRX3.js"
+      "file": "assets/index-CvFSG93d.js"
     },
     {
       "kind": "stylesheet",
@@ -48,5 +48,5 @@
   ],
   "comparison": "quality-review/",
   "platform": "PC keyboard and mouse",
-  "source": "Published daily-motion baseline plus the Unity opening seated, standing and step-down performances"
+  "source": "Published opening baseline plus full humanoid dialogue rotations and relaxed hands"
 }
