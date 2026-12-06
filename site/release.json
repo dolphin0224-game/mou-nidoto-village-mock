@@ -1,29 +1,29 @@
 {
-  "id": "village-original-jog-20261206",
-  "builtAt": "2026-12-06T06:09:17.550Z",
+  "id": "village-laid-stone-20261206",
+  "builtAt": "2026-12-06T06:14:54.728Z",
   "runtimeSchemaVersion": 2,
   "runtimeBundle": {
-    "file": "assets/index-DHfktcB-.js",
+    "file": "assets/index-BpXEA5Mp.js",
     "bytes": 17412,
-    "sha256": "f64a084e8689ba57cfc89c9384d5718870cf5b10489dd6685cd5ff50a1c80799"
+    "sha256": "9fc27ba22af339c4c8303f9b1727eea0f7ef21c1dc073a094dcbcb54efcfdcbf"
   },
   "runtimeBundles": [
     {
-      "file": "assets/index-DHfktcB-.js",
+      "file": "assets/index-BpXEA5Mp.js",
       "bytes": 17412,
-      "sha256": "f64a084e8689ba57cfc89c9384d5718870cf5b10489dd6685cd5ff50a1c80799"
+      "sha256": "9fc27ba22af339c4c8303f9b1727eea0f7ef21c1dc073a094dcbcb54efcfdcbf"
     },
     {
-      "file": "assets/main-BWf1JXsC.js",
-      "bytes": 3967970,
-      "sha256": "cfca6b00cae7db08819a238345946662c110bf3bcac67e4bbe669efaaf6ae1b0"
+      "file": "assets/main-Cxn9Xl9U.js",
+      "bytes": 3973229,
+      "sha256": "3519a7a5c5cf46782cb3bb76313e53405867bd7b81133f3a06b8317ba499e8ea"
     }
   ],
   "runtimeAssets": [
     {
-      "file": "assets/index-DHfktcB-.js",
+      "file": "assets/index-BpXEA5Mp.js",
       "bytes": 17412,
-      "sha256": "f64a084e8689ba57cfc89c9384d5718870cf5b10489dd6685cd5ff50a1c80799"
+      "sha256": "9fc27ba22af339c4c8303f9b1727eea0f7ef21c1dc073a094dcbcb54efcfdcbf"
     },
     {
       "file": "assets/index-uUysd4tL.css",
@@ -31,15 +31,15 @@
       "sha256": "0c5f5d3ea4c816aaf41267fc124940c137b8a706a7a899a6ff9ad00131735f3c"
     },
     {
-      "file": "assets/main-BWf1JXsC.js",
-      "bytes": 3967970,
-      "sha256": "cfca6b00cae7db08819a238345946662c110bf3bcac67e4bbe669efaaf6ae1b0"
+      "file": "assets/main-Cxn9Xl9U.js",
+      "bytes": 3973229,
+      "sha256": "3519a7a5c5cf46782cb3bb76313e53405867bd7b81133f3a06b8317ba499e8ea"
     }
   ],
   "runtimeEntryPoints": [
     {
       "kind": "script",
-      "file": "assets/index-DHfktcB-.js"
+      "file": "assets/index-BpXEA5Mp.js"
     },
     {
       "kind": "stylesheet",
@@ -48,5 +48,5 @@
   ],
   "comparison": "quality-review/",
   "platform": "PC keyboard and mouse",
-  "source": "Existing local validated build; all runtime files validated; release-only metadata filtered"
+  "source": "Original jog public baseline plus laid stone rendering"
 }

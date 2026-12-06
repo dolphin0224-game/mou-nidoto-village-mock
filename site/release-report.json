@@ -1,13 +1,17 @@
 {
-  "id": "village-original-jog-20261206",
+  "id": "village-laid-stone-20261206",
   "deployment_status": "validated-for-publication",
-  "game_url": "https://dolphin0224-game.github.io/mou-nidoto-village-mock/?v=original-jog-20261206",
+  "game_url": "https://dolphin0224-game.github.io/mou-nidoto-village-mock/?v=laid-stone-20261206",
   "changes": [
-    "主人公のShift走行に旧Unityモックと同じ Rig|Jog_Fwd_Loop を移植。現在のアバターにリターゲットし、歩きと停止へブレンド。"
+    "時計台広場と屋外の石敷き小道を、面取りした石一枚ずつと土の目地で描画。小道の端は石を減らして土へ接続。",
+    "歩行面と既存の衝突形状を維持。"
   ],
   "verification": [
-    "ローカルの広場で歩行・Shift走行・停止を確認。本番ビルド、公開パッケージ検証成功。"
+    "本番Webビルド成功、658テスト成功。",
+    "通常視点の固定比較と、入力による街路・広場の横断をローカルで確認。"
   ],
-  "unresolved": [],
+  "unresolved": [
+    "フレーム時間への影響は未計測。"
+  ],
   "notification": "not-sent"
 }
