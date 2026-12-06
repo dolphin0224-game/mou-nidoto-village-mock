@@ -1,29 +1,29 @@
 {
-  "id": "village-story-framing-20261206",
-  "builtAt": "2026-12-06T08:05:43.867Z",
+  "id": "village-daily-motion-20261206",
+  "builtAt": "2026-12-06T09:17:25.738Z",
   "runtimeSchemaVersion": 2,
   "runtimeBundle": {
-    "file": "assets/index-Cjif7BB-.js",
+    "file": "assets/index-DQ-RQtPG.js",
     "bytes": 17412,
-    "sha256": "f0204615b312065127c9156aa2702b104c1913e37c496009a7e2d191f90678cc"
+    "sha256": "f7fc79bf522809f5850fc2e2db0de490038d6bc96b7412630cadfe96c5449c51"
   },
   "runtimeBundles": [
     {
-      "file": "assets/index-Cjif7BB-.js",
+      "file": "assets/index-DQ-RQtPG.js",
       "bytes": 17412,
-      "sha256": "f0204615b312065127c9156aa2702b104c1913e37c496009a7e2d191f90678cc"
+      "sha256": "f7fc79bf522809f5850fc2e2db0de490038d6bc96b7412630cadfe96c5449c51"
     },
     {
-      "file": "assets/main-Bkgj2wb1.js",
-      "bytes": 3992329,
-      "sha256": "630c0e10c97fc0a1c6b8724e208ac9858683686e3ee27f4f9ce6c67b78885557"
+      "file": "assets/main-TjvN6Pqw.js",
+      "bytes": 4094293,
+      "sha256": "2141929be23a8f616fca383bec3ea5b5df0b78ca20a0f35fc5b06faa33d39eda"
     }
   ],
   "runtimeAssets": [
     {
-      "file": "assets/index-Cjif7BB-.js",
+      "file": "assets/index-DQ-RQtPG.js",
       "bytes": 17412,
-      "sha256": "f0204615b312065127c9156aa2702b104c1913e37c496009a7e2d191f90678cc"
+      "sha256": "f7fc79bf522809f5850fc2e2db0de490038d6bc96b7412630cadfe96c5449c51"
     },
     {
       "file": "assets/index-uUysd4tL.css",
@@ -31,15 +31,15 @@
       "sha256": "0c5f5d3ea4c816aaf41267fc124940c137b8a706a7a899a6ff9ad00131735f3c"
     },
     {
-      "file": "assets/main-Bkgj2wb1.js",
-      "bytes": 3992329,
-      "sha256": "630c0e10c97fc0a1c6b8724e208ac9858683686e3ee27f4f9ce6c67b78885557"
+      "file": "assets/main-TjvN6Pqw.js",
+      "bytes": 4094293,
+      "sha256": "2141929be23a8f616fca383bec3ea5b5df0b78ca20a0f35fc5b06faa33d39eda"
     }
   ],
   "runtimeEntryPoints": [
     {
       "kind": "script",
-      "file": "assets/index-Cjif7BB-.js"
+      "file": "assets/index-DQ-RQtPG.js"
     },
     {
       "kind": "stylesheet",
@@ -48,5 +48,5 @@
   ],
   "comparison": "quality-review/",
   "platform": "PC keyboard and mouse",
-  "source": "Published story-polish baseline plus route finding, festival acting and story-specific callbacks"
+  "source": "Published story-framing baseline plus Mesh2Motion daily gestures in ordinary conversation"
 }

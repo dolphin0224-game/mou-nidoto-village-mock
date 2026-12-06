@@ -16,3 +16,5 @@
 
 - 序幕：既存 Awakening_02 の字幕・音声クリップ（仮ボイス19件、環境音・BGM）を使用し、現行モデル/村でリアルタイム再構成（動画再生なし）。
 - 字幕・到着カード：Klee One / Fontworks / SIL Open Font License 1.1 (assets/fonts/KleeOne-OFL.txt)。
+
+- ノーマル会話の日常モーション5種：Mesh2Motion / CC0。https://mesh2motion.org/
