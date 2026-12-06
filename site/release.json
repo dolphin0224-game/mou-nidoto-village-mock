@@ -1,29 +1,29 @@
 {
-  "id": "village-timed-detours-20261206",
-  "builtAt": "2026-12-06T05:14:14.133Z",
+  "id": "village-prop-finish-20261206",
+  "builtAt": "2026-12-06T05:46:23.383Z",
   "runtimeSchemaVersion": 2,
   "runtimeBundle": {
-    "file": "assets/index-CpmhHB2z.js",
+    "file": "assets/index-D7gbrGlp.js",
     "bytes": 17412,
-    "sha256": "43ef9b2e5b484229f0d71bd78ed4724c655e8f40029d127b59444365d440b0e3"
+    "sha256": "2c93ed114f027ced614150710e0d5b8429fe79eda5051cd882e14b61c3c96466"
   },
   "runtimeBundles": [
     {
-      "file": "assets/index-CpmhHB2z.js",
+      "file": "assets/index-D7gbrGlp.js",
       "bytes": 17412,
-      "sha256": "43ef9b2e5b484229f0d71bd78ed4724c655e8f40029d127b59444365d440b0e3"
+      "sha256": "2c93ed114f027ced614150710e0d5b8429fe79eda5051cd882e14b61c3c96466"
     },
     {
-      "file": "assets/main-4btgf49I.js",
-      "bytes": 3921300,
-      "sha256": "7613288c1e5ea1532464cab03a8b10804f43c8e9f1ee29403972c98e267fd9e0"
+      "file": "assets/main-CVAgXqSy.js",
+      "bytes": 3931585,
+      "sha256": "79ac47843318bcd019dfb3a68ed7952108878f7b4d39dbb59b7a676f11179752"
     }
   ],
   "runtimeAssets": [
     {
-      "file": "assets/index-CpmhHB2z.js",
+      "file": "assets/index-D7gbrGlp.js",
       "bytes": 17412,
-      "sha256": "43ef9b2e5b484229f0d71bd78ed4724c655e8f40029d127b59444365d440b0e3"
+      "sha256": "2c93ed114f027ced614150710e0d5b8429fe79eda5051cd882e14b61c3c96466"
     },
     {
       "file": "assets/index-uUysd4tL.css",
@@ -31,15 +31,15 @@
       "sha256": "0c5f5d3ea4c816aaf41267fc124940c137b8a706a7a899a6ff9ad00131735f3c"
     },
     {
-      "file": "assets/main-4btgf49I.js",
-      "bytes": 3921300,
-      "sha256": "7613288c1e5ea1532464cab03a8b10804f43c8e9f1ee29403972c98e267fd9e0"
+      "file": "assets/main-CVAgXqSy.js",
+      "bytes": 3931585,
+      "sha256": "79ac47843318bcd019dfb3a68ed7952108878f7b4d39dbb59b7a676f11179752"
     }
   ],
   "runtimeEntryPoints": [
     {
       "kind": "script",
-      "file": "assets/index-CpmhHB2z.js"
+      "file": "assets/index-D7gbrGlp.js"
     },
     {
       "kind": "stylesheet",
@@ -48,5 +48,5 @@
   ],
   "comparison": "quality-review/",
   "platform": "PC keyboard and mouse",
-  "source": "Existing local validated build; all runtime files validated; release-only metadata filtered"
+  "source": "Published timed-detours baseline with the validated asset replacements."
 }
