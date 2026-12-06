@@ -1,29 +1,29 @@
 {
-  "id": "village-arrival-talk-20261206",
-  "builtAt": "2026-12-06T01:55:49.535Z",
+  "id": "village-opening-timeline-20261206",
+  "builtAt": "2026-12-06T02:52:21.842Z",
   "runtimeSchemaVersion": 2,
   "runtimeBundle": {
-    "file": "assets/index-hFdOfh9G.js",
+    "file": "assets/index-rlq-cBDP.js",
     "bytes": 17412,
-    "sha256": "530dfb517bb3b84c6ca75d7031a7be7bc47da3de6c46e080e92c1586b376ba8b"
+    "sha256": "cfa4ea5d41e630a5054a6a19eb00ab5dc326389f92138b163a2cff2669b035ab"
   },
   "runtimeBundles": [
     {
-      "file": "assets/index-hFdOfh9G.js",
+      "file": "assets/index-rlq-cBDP.js",
       "bytes": 17412,
-      "sha256": "530dfb517bb3b84c6ca75d7031a7be7bc47da3de6c46e080e92c1586b376ba8b"
+      "sha256": "cfa4ea5d41e630a5054a6a19eb00ab5dc326389f92138b163a2cff2669b035ab"
     },
     {
-      "file": "assets/main-Bpsn1k0V.js",
-      "bytes": 3866777,
-      "sha256": "029e0afaaf0651e686b25b3e690b73d273f3b0a3c8577fdff0be96745e0e99d0"
+      "file": "assets/main-BQ-p6GXo.js",
+      "bytes": 3872263,
+      "sha256": "96bddf7092e159f3d49a110398fb1656a10c0ac800b1ca6a8a63c8cc341cdbcd"
     }
   ],
   "runtimeAssets": [
     {
-      "file": "assets/index-hFdOfh9G.js",
+      "file": "assets/index-rlq-cBDP.js",
       "bytes": 17412,
-      "sha256": "530dfb517bb3b84c6ca75d7031a7be7bc47da3de6c46e080e92c1586b376ba8b"
+      "sha256": "cfa4ea5d41e630a5054a6a19eb00ab5dc326389f92138b163a2cff2669b035ab"
     },
     {
       "file": "assets/index-uUysd4tL.css",
@@ -31,15 +31,15 @@
       "sha256": "0c5f5d3ea4c816aaf41267fc124940c137b8a706a7a899a6ff9ad00131735f3c"
     },
     {
-      "file": "assets/main-Bpsn1k0V.js",
-      "bytes": 3866777,
-      "sha256": "029e0afaaf0651e686b25b3e690b73d273f3b0a3c8577fdff0be96745e0e99d0"
+      "file": "assets/main-BQ-p6GXo.js",
+      "bytes": 3872263,
+      "sha256": "96bddf7092e159f3d49a110398fb1656a10c0ac800b1ca6a8a63c8cc341cdbcd"
     }
   ],
   "runtimeEntryPoints": [
     {
       "kind": "script",
-      "file": "assets/index-hFdOfh9G.js"
+      "file": "assets/index-rlq-cBDP.js"
     },
     {
       "kind": "stylesheet",
