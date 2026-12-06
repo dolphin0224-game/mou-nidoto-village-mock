@@ -1,29 +1,29 @@
 {
-  "id": "village-companion-route-festival-20261206",
-  "builtAt": "2026-12-06T04:37:53.167Z",
+  "id": "village-festival-girl-20261206",
+  "builtAt": "2026-12-06T04:52:07.243Z",
   "runtimeSchemaVersion": 2,
   "runtimeBundle": {
-    "file": "assets/index-C6Ebnmq8.js",
+    "file": "assets/index-BkGm8I8d.js",
     "bytes": 17412,
-    "sha256": "877c58b8c48360acd30394e2a7efbfce4180800a81549cbc66429abc2c8f51d5"
+    "sha256": "02fee64f274eb0a3557234c7482571ddae50f446e61b4db53cc9794f3fc7009e"
   },
   "runtimeBundles": [
     {
-      "file": "assets/index-C6Ebnmq8.js",
+      "file": "assets/index-BkGm8I8d.js",
       "bytes": 17412,
-      "sha256": "877c58b8c48360acd30394e2a7efbfce4180800a81549cbc66429abc2c8f51d5"
+      "sha256": "02fee64f274eb0a3557234c7482571ddae50f446e61b4db53cc9794f3fc7009e"
     },
     {
-      "file": "assets/main-CfKiAZIl.js",
-      "bytes": 3910920,
-      "sha256": "734e0888c839966b96b551771cf0170cc0269cd42c14f5af3d06af51cc94648f"
+      "file": "assets/main-CcM-3JPo.js",
+      "bytes": 3912778,
+      "sha256": "359b20bc44e0803a4e60eb4a02c2e45668fa83d8505b0482182a1c8b2ba11b3f"
     }
   ],
   "runtimeAssets": [
     {
-      "file": "assets/index-C6Ebnmq8.js",
+      "file": "assets/index-BkGm8I8d.js",
       "bytes": 17412,
-      "sha256": "877c58b8c48360acd30394e2a7efbfce4180800a81549cbc66429abc2c8f51d5"
+      "sha256": "02fee64f274eb0a3557234c7482571ddae50f446e61b4db53cc9794f3fc7009e"
     },
     {
       "file": "assets/index-uUysd4tL.css",
@@ -31,15 +31,15 @@
       "sha256": "0c5f5d3ea4c816aaf41267fc124940c137b8a706a7a899a6ff9ad00131735f3c"
     },
     {
-      "file": "assets/main-CfKiAZIl.js",
-      "bytes": 3910920,
-      "sha256": "734e0888c839966b96b551771cf0170cc0269cd42c14f5af3d06af51cc94648f"
+      "file": "assets/main-CcM-3JPo.js",
+      "bytes": 3912778,
+      "sha256": "359b20bc44e0803a4e60eb4a02c2e45668fa83d8505b0482182a1c8b2ba11b3f"
     }
   ],
   "runtimeEntryPoints": [
     {
       "kind": "script",
-      "file": "assets/index-C6Ebnmq8.js"
+      "file": "assets/index-BkGm8I8d.js"
     },
     {
       "kind": "stylesheet",
