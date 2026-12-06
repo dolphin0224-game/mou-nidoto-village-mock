@@ -1,12 +1,12 @@
 {
-  "id": "village-festival-girl-20261206",
+  "id": "village-timed-detours-20261206",
   "deployment_status": "validated-for-publication",
-  "game_url": "https://dolphin0224-game.github.io/mou-nidoto-village-mock/?v=festival-girl-20261206",
+  "game_url": "https://dolphin0224-game.github.io/mou-nidoto-village-mock/?v=timed-detours-20261206",
   "changes": [
-    "時計台広場で合流後、5人で東の屋台をのぞき、提灯の並ぶ西側を歩く。女の子に気づいてEで挨拶でき、会話の後は夕方の広場で探索に戻る。"
+    "歩行と会話に連動する物語時刻と、同行者別の寄り道を追加。夕方の帰りの会話の直後にスマホへ時計台広場の集合通知が届く。"
   ],
   "verification": [
-    "ローカルで宿受付から同行選択、祭りでの合流、屋台、女の子への挨拶、17:30の探索復帰まで実操作。650テスト、本番Webビルド、公開パッケージ検証成功。"
+    "653テスト、本番ビルドと公開パッケージ検証成功。"
   ],
   "unresolved": [
     "新規台詞は仮。"

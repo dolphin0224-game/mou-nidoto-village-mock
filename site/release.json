@@ -1,29 +1,29 @@
 {
-  "id": "village-festival-girl-20261206",
-  "builtAt": "2026-12-06T04:52:07.243Z",
+  "id": "village-timed-detours-20261206",
+  "builtAt": "2026-12-06T05:14:14.133Z",
   "runtimeSchemaVersion": 2,
   "runtimeBundle": {
-    "file": "assets/index-BkGm8I8d.js",
+    "file": "assets/index-CpmhHB2z.js",
     "bytes": 17412,
-    "sha256": "02fee64f274eb0a3557234c7482571ddae50f446e61b4db53cc9794f3fc7009e"
+    "sha256": "43ef9b2e5b484229f0d71bd78ed4724c655e8f40029d127b59444365d440b0e3"
   },
   "runtimeBundles": [
     {
-      "file": "assets/index-BkGm8I8d.js",
+      "file": "assets/index-CpmhHB2z.js",
       "bytes": 17412,
-      "sha256": "02fee64f274eb0a3557234c7482571ddae50f446e61b4db53cc9794f3fc7009e"
+      "sha256": "43ef9b2e5b484229f0d71bd78ed4724c655e8f40029d127b59444365d440b0e3"
     },
     {
-      "file": "assets/main-CcM-3JPo.js",
-      "bytes": 3912778,
-      "sha256": "359b20bc44e0803a4e60eb4a02c2e45668fa83d8505b0482182a1c8b2ba11b3f"
+      "file": "assets/main-4btgf49I.js",
+      "bytes": 3921300,
+      "sha256": "7613288c1e5ea1532464cab03a8b10804f43c8e9f1ee29403972c98e267fd9e0"
     }
   ],
   "runtimeAssets": [
     {
-      "file": "assets/index-BkGm8I8d.js",
+      "file": "assets/index-CpmhHB2z.js",
       "bytes": 17412,
-      "sha256": "02fee64f274eb0a3557234c7482571ddae50f446e61b4db53cc9794f3fc7009e"
+      "sha256": "43ef9b2e5b484229f0d71bd78ed4724c655e8f40029d127b59444365d440b0e3"
     },
     {
       "file": "assets/index-uUysd4tL.css",
@@ -31,15 +31,15 @@
       "sha256": "0c5f5d3ea4c816aaf41267fc124940c137b8a706a7a899a6ff9ad00131735f3c"
     },
     {
-      "file": "assets/main-CcM-3JPo.js",
-      "bytes": 3912778,
-      "sha256": "359b20bc44e0803a4e60eb4a02c2e45668fa83d8505b0482182a1c8b2ba11b3f"
+      "file": "assets/main-4btgf49I.js",
+      "bytes": 3921300,
+      "sha256": "7613288c1e5ea1532464cab03a8b10804f43c8e9f1ee29403972c98e267fd9e0"
     }
   ],
   "runtimeEntryPoints": [
     {
       "kind": "script",
-      "file": "assets/index-BkGm8I8d.js"
+      "file": "assets/index-CpmhHB2z.js"
     },
     {
       "kind": "stylesheet",
