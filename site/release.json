@@ -1,29 +1,29 @@
 {
-  "id": "village-opening-motion-torii-20261206",
-  "builtAt": "2026-12-06T03:03:53.781Z",
+  "id": "village-opening-cast-clean-20261206",
+  "builtAt": "2026-12-06T03:41:58.228Z",
   "runtimeSchemaVersion": 2,
   "runtimeBundle": {
-    "file": "assets/index-byw3v0i6.js",
+    "file": "assets/index-GgDGzDj7.js",
     "bytes": 17412,
-    "sha256": "747429e0b7009dd72b2da511f1180c2e6071fa1dd40abc2b32cf4095a8b84ba9"
+    "sha256": "0137c50e60eec78dfdae2009df619fe717919e9255322233490a1d8fe9b3aafc"
   },
   "runtimeBundles": [
     {
-      "file": "assets/index-byw3v0i6.js",
+      "file": "assets/index-GgDGzDj7.js",
       "bytes": 17412,
-      "sha256": "747429e0b7009dd72b2da511f1180c2e6071fa1dd40abc2b32cf4095a8b84ba9"
+      "sha256": "0137c50e60eec78dfdae2009df619fe717919e9255322233490a1d8fe9b3aafc"
     },
     {
-      "file": "assets/main-DX9pz5bh.js",
+      "file": "assets/main-BkWdg_VE.js",
       "bytes": 3908123,
-      "sha256": "c45d537ce033524938583f2be48a86158ab67bebb19e492782a1824882b08190"
+      "sha256": "d65ee67b464d6182d7d1f26dd5e3bd7b4f4412fea00b6c74336fc852457c21d1"
     }
   ],
   "runtimeAssets": [
     {
-      "file": "assets/index-byw3v0i6.js",
+      "file": "assets/index-GgDGzDj7.js",
       "bytes": 17412,
-      "sha256": "747429e0b7009dd72b2da511f1180c2e6071fa1dd40abc2b32cf4095a8b84ba9"
+      "sha256": "0137c50e60eec78dfdae2009df619fe717919e9255322233490a1d8fe9b3aafc"
     },
     {
       "file": "assets/index-uUysd4tL.css",
@@ -31,15 +31,15 @@
       "sha256": "0c5f5d3ea4c816aaf41267fc124940c137b8a706a7a899a6ff9ad00131735f3c"
     },
     {
-      "file": "assets/main-DX9pz5bh.js",
+      "file": "assets/main-BkWdg_VE.js",
       "bytes": 3908123,
-      "sha256": "c45d537ce033524938583f2be48a86158ab67bebb19e492782a1824882b08190"
+      "sha256": "d65ee67b464d6182d7d1f26dd5e3bd7b4f4412fea00b6c74336fc852457c21d1"
     }
   ],
   "runtimeEntryPoints": [
     {
       "kind": "script",
-      "file": "assets/index-byw3v0i6.js"
+      "file": "assets/index-GgDGzDj7.js"
     },
     {
       "kind": "stylesheet",
