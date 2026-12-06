@@ -1,29 +1,29 @@
 {
-  "id": "village-laid-stone-20261206",
-  "builtAt": "2026-12-06T06:14:54.728Z",
+  "id": "village-story-polish-20261206",
+  "builtAt": "2026-12-06T06:56:23.756Z",
   "runtimeSchemaVersion": 2,
   "runtimeBundle": {
-    "file": "assets/index-BpXEA5Mp.js",
+    "file": "assets/index-BAwvTGcs.js",
     "bytes": 17412,
-    "sha256": "9fc27ba22af339c4c8303f9b1727eea0f7ef21c1dc073a094dcbcb54efcfdcbf"
+    "sha256": "6323e325081c1c17566a181e1605f6ae8f98b3b93d24854e105b80b353245f7a"
   },
   "runtimeBundles": [
     {
-      "file": "assets/index-BpXEA5Mp.js",
+      "file": "assets/index-BAwvTGcs.js",
       "bytes": 17412,
-      "sha256": "9fc27ba22af339c4c8303f9b1727eea0f7ef21c1dc073a094dcbcb54efcfdcbf"
+      "sha256": "6323e325081c1c17566a181e1605f6ae8f98b3b93d24854e105b80b353245f7a"
     },
     {
-      "file": "assets/main-Cxn9Xl9U.js",
-      "bytes": 3973229,
-      "sha256": "3519a7a5c5cf46782cb3bb76313e53405867bd7b81133f3a06b8317ba499e8ea"
+      "file": "assets/main-BWGNw52y.js",
+      "bytes": 3982324,
+      "sha256": "4cb644b8bf5aad6f28cfe5a3cb13a917dafc68c695495ae851b4bee29f5363ab"
     }
   ],
   "runtimeAssets": [
     {
-      "file": "assets/index-BpXEA5Mp.js",
+      "file": "assets/index-BAwvTGcs.js",
       "bytes": 17412,
-      "sha256": "9fc27ba22af339c4c8303f9b1727eea0f7ef21c1dc073a094dcbcb54efcfdcbf"
+      "sha256": "6323e325081c1c17566a181e1605f6ae8f98b3b93d24854e105b80b353245f7a"
     },
     {
       "file": "assets/index-uUysd4tL.css",
@@ -31,15 +31,15 @@
       "sha256": "0c5f5d3ea4c816aaf41267fc124940c137b8a706a7a899a6ff9ad00131735f3c"
     },
     {
-      "file": "assets/main-Cxn9Xl9U.js",
-      "bytes": 3973229,
-      "sha256": "3519a7a5c5cf46782cb3bb76313e53405867bd7b81133f3a06b8317ba499e8ea"
+      "file": "assets/main-BWGNw52y.js",
+      "bytes": 3982324,
+      "sha256": "4cb644b8bf5aad6f28cfe5a3cb13a917dafc68c695495ae851b4bee29f5363ab"
     }
   ],
   "runtimeEntryPoints": [
     {
       "kind": "script",
-      "file": "assets/index-BpXEA5Mp.js"
+      "file": "assets/index-BAwvTGcs.js"
     },
     {
       "kind": "stylesheet",
@@ -48,5 +48,5 @@
   ],
   "comparison": "quality-review/",
   "platform": "PC keyboard and mouse",
-  "source": "Original jog public baseline plus laid stone rendering"
+  "source": "Published laid-stone baseline plus arrival-to-festival story polish"
 }
