@@ -1,12 +1,12 @@
 {
-  "id": "village-innkeeper-indoor-20261206",
+  "id": "village-inn-guest-guide-20261206",
   "deployment_status": "validated-for-publication",
-  "game_url": "https://dolphin0224-game.github.io/mou-nidoto-village-mock/?v=innkeeper-indoor-20261206",
+  "game_url": "https://dolphin0224-game.github.io/mou-nidoto-village-mock/?v=inn-guest-guide-20261206",
   "changes": [
-    "宿の主人の常設位置を屋内受付へ変更。屋外の立ち位置と会話マーカーを廃止。"
+    "受付終了後、宿の主人が廊下を歩いて客室の入口まで案内。プレイヤーが遅れると立ち止まる。客室では自分で荷物を置いた後に仲間との会話へ進む。"
   ],
   "verification": [
-    "受付の進行と屋外のマーカーを回帰テストで確認。全648テスト、本番Webビルド、公開パッケージ検証成功。"
+    "ローカル実操作で玄関、受付、案内、客室、荷物、仲間会話を確認。公開パッケージ検証成功。"
   ],
   "unresolved": [],
   "notification": "not-sent"

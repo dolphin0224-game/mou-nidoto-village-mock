@@ -1,29 +1,29 @@
 {
-  "id": "village-innkeeper-indoor-20261206",
-  "builtAt": "2026-12-06T04:15:45.575Z",
+  "id": "village-inn-guest-guide-20261206",
+  "builtAt": "2026-12-06T04:24:14.513Z",
   "runtimeSchemaVersion": 2,
   "runtimeBundle": {
-    "file": "assets/index-BH6_0x-3.js",
+    "file": "assets/index-CVJnwYJb.js",
     "bytes": 17412,
-    "sha256": "5c891463e34f832a5c0c44690be703b6b6dc017906af8da88ca9b68877981e25"
+    "sha256": "2ee95db28045a3430322396d9822d6083c7a854b9e79ca9aa04fad5be07a4087"
   },
   "runtimeBundles": [
     {
-      "file": "assets/index-BH6_0x-3.js",
+      "file": "assets/index-CVJnwYJb.js",
       "bytes": 17412,
-      "sha256": "5c891463e34f832a5c0c44690be703b6b6dc017906af8da88ca9b68877981e25"
+      "sha256": "2ee95db28045a3430322396d9822d6083c7a854b9e79ca9aa04fad5be07a4087"
     },
     {
-      "file": "assets/main-D3tcvYPX.js",
-      "bytes": 3907823,
-      "sha256": "55ee5c574c4eed9f1c86ea1a3daf8ff6e54e4c92f1efb23b26316c45b7b2b199"
+      "file": "assets/main-DdvQMLNM.js",
+      "bytes": 3909247,
+      "sha256": "00e80e23a08d8ec6b9184bb471931fba2f8ae8a58f6adaff209c78ab4a753054"
     }
   ],
   "runtimeAssets": [
     {
-      "file": "assets/index-BH6_0x-3.js",
+      "file": "assets/index-CVJnwYJb.js",
       "bytes": 17412,
-      "sha256": "5c891463e34f832a5c0c44690be703b6b6dc017906af8da88ca9b68877981e25"
+      "sha256": "2ee95db28045a3430322396d9822d6083c7a854b9e79ca9aa04fad5be07a4087"
     },
     {
       "file": "assets/index-uUysd4tL.css",
@@ -31,15 +31,15 @@
       "sha256": "0c5f5d3ea4c816aaf41267fc124940c137b8a706a7a899a6ff9ad00131735f3c"
     },
     {
-      "file": "assets/main-D3tcvYPX.js",
-      "bytes": 3907823,
-      "sha256": "55ee5c574c4eed9f1c86ea1a3daf8ff6e54e4c92f1efb23b26316c45b7b2b199"
+      "file": "assets/main-DdvQMLNM.js",
+      "bytes": 3909247,
+      "sha256": "00e80e23a08d8ec6b9184bb471931fba2f8ae8a58f6adaff209c78ab4a753054"
     }
   ],
   "runtimeEntryPoints": [
     {
       "kind": "script",
-      "file": "assets/index-BH6_0x-3.js"
+      "file": "assets/index-CVJnwYJb.js"
     },
     {
       "kind": "stylesheet",
