@@ -1,13 +1,15 @@
 {
-  "id": "village-inn-guest-guide-20261206",
+  "id": "village-companion-route-festival-20261206",
   "deployment_status": "validated-for-publication",
-  "game_url": "https://dolphin0224-game.github.io/mou-nidoto-village-mock/?v=inn-guest-guide-20261206",
+  "game_url": "https://dolphin0224-game.github.io/mou-nidoto-village-mock/?v=companion-route-festival-20261206",
   "changes": [
-    "受付終了後、宿の主人が廊下を歩いて客室の入口まで案内。プレイヤーが遅れると立ち止まる。客室では自分で荷物を置いた後に仲間との会話へ進む。"
+    "宿の出口から時計台広場まで、同行相手別の道中イベントと短い会話を追加。陽菜は時計台、凌は帰り道の目印、栞・蓮は祭りの音。広場で既存の5人合流へつながる。"
   ],
   "verification": [
-    "ローカル実操作で玄関、受付、案内、客室、荷物、仲間会話を確認。公開パッケージ検証成功。"
+    "ローカルで受付から陽菜と歩き、道中2場面、Eでの合流、探索復帰までを実操作で確認。全650テストと本番Webビルド成功。"
   ],
-  "unresolved": [],
+  "unresolved": [
+    "新規台詞と祭りの音は試作用。"
+  ],
   "notification": "not-sent"
 }
