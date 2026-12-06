@@ -1,29 +1,29 @@
 {
-  "id": "village-opening-timeline-20261206",
-  "builtAt": "2026-12-06T02:52:21.842Z",
+  "id": "village-opening-motion-torii-20261206",
+  "builtAt": "2026-12-06T03:03:53.781Z",
   "runtimeSchemaVersion": 2,
   "runtimeBundle": {
-    "file": "assets/index-rlq-cBDP.js",
+    "file": "assets/index-byw3v0i6.js",
     "bytes": 17412,
-    "sha256": "cfa4ea5d41e630a5054a6a19eb00ab5dc326389f92138b163a2cff2669b035ab"
+    "sha256": "747429e0b7009dd72b2da511f1180c2e6071fa1dd40abc2b32cf4095a8b84ba9"
   },
   "runtimeBundles": [
     {
-      "file": "assets/index-rlq-cBDP.js",
+      "file": "assets/index-byw3v0i6.js",
       "bytes": 17412,
-      "sha256": "cfa4ea5d41e630a5054a6a19eb00ab5dc326389f92138b163a2cff2669b035ab"
+      "sha256": "747429e0b7009dd72b2da511f1180c2e6071fa1dd40abc2b32cf4095a8b84ba9"
     },
     {
-      "file": "assets/main-BQ-p6GXo.js",
-      "bytes": 3872263,
-      "sha256": "96bddf7092e159f3d49a110398fb1656a10c0ac800b1ca6a8a63c8cc341cdbcd"
+      "file": "assets/main-DX9pz5bh.js",
+      "bytes": 3908123,
+      "sha256": "c45d537ce033524938583f2be48a86158ab67bebb19e492782a1824882b08190"
     }
   ],
   "runtimeAssets": [
     {
-      "file": "assets/index-rlq-cBDP.js",
+      "file": "assets/index-byw3v0i6.js",
       "bytes": 17412,
-      "sha256": "cfa4ea5d41e630a5054a6a19eb00ab5dc326389f92138b163a2cff2669b035ab"
+      "sha256": "747429e0b7009dd72b2da511f1180c2e6071fa1dd40abc2b32cf4095a8b84ba9"
     },
     {
       "file": "assets/index-uUysd4tL.css",
@@ -31,15 +31,15 @@
       "sha256": "0c5f5d3ea4c816aaf41267fc124940c137b8a706a7a899a6ff9ad00131735f3c"
     },
     {
-      "file": "assets/main-BQ-p6GXo.js",
-      "bytes": 3872263,
-      "sha256": "96bddf7092e159f3d49a110398fb1656a10c0ac800b1ca6a8a63c8cc341cdbcd"
+      "file": "assets/main-DX9pz5bh.js",
+      "bytes": 3908123,
+      "sha256": "c45d537ce033524938583f2be48a86158ab67bebb19e492782a1824882b08190"
     }
   ],
   "runtimeEntryPoints": [
     {
       "kind": "script",
-      "file": "assets/index-rlq-cBDP.js"
+      "file": "assets/index-byw3v0i6.js"
     },
     {
       "kind": "stylesheet",
