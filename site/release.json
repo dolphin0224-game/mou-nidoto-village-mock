@@ -1,29 +1,29 @@
 {
-  "id": "village-full-dialogue-motion-20261206",
-  "builtAt": "2026-12-06T10:37:57.171Z",
+  "id": "village-elbow-check-20261206",
+  "builtAt": "2026-12-06T11:29:40.228Z",
   "runtimeSchemaVersion": 2,
   "runtimeBundle": {
-    "file": "assets/index-CvFSG93d.js",
+    "file": "assets/index-R3PbxKhe.js",
     "bytes": 17412,
-    "sha256": "1f7978aa8d374da828ad81910656131f6ae275ed0f887512d3a119c72a816c21"
+    "sha256": "35fecffdb79770f1fe1c875913bba05a3d35ad654b19f428168447f7fd613cf1"
   },
   "runtimeBundles": [
     {
-      "file": "assets/index-CvFSG93d.js",
+      "file": "assets/index-R3PbxKhe.js",
       "bytes": 17412,
-      "sha256": "1f7978aa8d374da828ad81910656131f6ae275ed0f887512d3a119c72a816c21"
+      "sha256": "35fecffdb79770f1fe1c875913bba05a3d35ad654b19f428168447f7fd613cf1"
     },
     {
-      "file": "assets/main-Dn2o-gvZ.js",
-      "bytes": 4537793,
-      "sha256": "a19086a8eaf1d5394376e191376cc15681a8a1a9f6e4ee7ae0c3d110330a2c3d"
+      "file": "assets/main-Baz2F5NV.js",
+      "bytes": 4699746,
+      "sha256": "d504aa6c5399a9158e29de66b064b09bfd0a3e0a1695f3e57feb487d452fd5ba"
     }
   ],
   "runtimeAssets": [
     {
-      "file": "assets/index-CvFSG93d.js",
+      "file": "assets/index-R3PbxKhe.js",
       "bytes": 17412,
-      "sha256": "1f7978aa8d374da828ad81910656131f6ae275ed0f887512d3a119c72a816c21"
+      "sha256": "35fecffdb79770f1fe1c875913bba05a3d35ad654b19f428168447f7fd613cf1"
     },
     {
       "file": "assets/index-uUysd4tL.css",
@@ -31,15 +31,15 @@
       "sha256": "0c5f5d3ea4c816aaf41267fc124940c137b8a706a7a899a6ff9ad00131735f3c"
     },
     {
-      "file": "assets/main-Dn2o-gvZ.js",
-      "bytes": 4537793,
-      "sha256": "a19086a8eaf1d5394376e191376cc15681a8a1a9f6e4ee7ae0c3d110330a2c3d"
+      "file": "assets/main-Baz2F5NV.js",
+      "bytes": 4699746,
+      "sha256": "d504aa6c5399a9158e29de66b064b09bfd0a3e0a1695f3e57feb487d452fd5ba"
     }
   ],
   "runtimeEntryPoints": [
     {
       "kind": "script",
-      "file": "assets/index-CvFSG93d.js"
+      "file": "assets/index-R3PbxKhe.js"
     },
     {
       "kind": "stylesheet",
@@ -48,5 +48,5 @@
   ],
   "comparison": "quality-review/",
   "platform": "PC keyboard and mouse",
-  "source": "Published opening baseline plus full humanoid dialogue rotations and relaxed hands"
+  "source": "Published full dialogue motion baseline with donor arm poses and temporary salute comparison"
 }
