@@ -1,29 +1,29 @@
 {
-  "id": "village-opening-tunnel-clear-20261206",
-  "builtAt": "2026-12-06T03:56:01.752Z",
+  "id": "village-innkeeper-indoor-20261206",
+  "builtAt": "2026-12-06T04:15:45.575Z",
   "runtimeSchemaVersion": 2,
   "runtimeBundle": {
-    "file": "assets/index-Bs31yA8L.js",
+    "file": "assets/index-BH6_0x-3.js",
     "bytes": 17412,
-    "sha256": "ac63455bb866991e6fd1dfe4b5d338097d84084e6cfdf62c7845039bd95ec730"
+    "sha256": "5c891463e34f832a5c0c44690be703b6b6dc017906af8da88ca9b68877981e25"
   },
   "runtimeBundles": [
     {
-      "file": "assets/index-Bs31yA8L.js",
+      "file": "assets/index-BH6_0x-3.js",
       "bytes": 17412,
-      "sha256": "ac63455bb866991e6fd1dfe4b5d338097d84084e6cfdf62c7845039bd95ec730"
+      "sha256": "5c891463e34f832a5c0c44690be703b6b6dc017906af8da88ca9b68877981e25"
     },
     {
-      "file": "assets/main-0nMdtwLi.js",
-      "bytes": 3908271,
-      "sha256": "9908143594171e3bb0ecc9404de370672d6b4bbde00425600e0722629f6c7471"
+      "file": "assets/main-D3tcvYPX.js",
+      "bytes": 3907823,
+      "sha256": "55ee5c574c4eed9f1c86ea1a3daf8ff6e54e4c92f1efb23b26316c45b7b2b199"
     }
   ],
   "runtimeAssets": [
     {
-      "file": "assets/index-Bs31yA8L.js",
+      "file": "assets/index-BH6_0x-3.js",
       "bytes": 17412,
-      "sha256": "ac63455bb866991e6fd1dfe4b5d338097d84084e6cfdf62c7845039bd95ec730"
+      "sha256": "5c891463e34f832a5c0c44690be703b6b6dc017906af8da88ca9b68877981e25"
     },
     {
       "file": "assets/index-uUysd4tL.css",
@@ -31,15 +31,15 @@
       "sha256": "0c5f5d3ea4c816aaf41267fc124940c137b8a706a7a899a6ff9ad00131735f3c"
     },
     {
-      "file": "assets/main-0nMdtwLi.js",
-      "bytes": 3908271,
-      "sha256": "9908143594171e3bb0ecc9404de370672d6b4bbde00425600e0722629f6c7471"
+      "file": "assets/main-D3tcvYPX.js",
+      "bytes": 3907823,
+      "sha256": "55ee5c574c4eed9f1c86ea1a3daf8ff6e54e4c92f1efb23b26316c45b7b2b199"
     }
   ],
   "runtimeEntryPoints": [
     {
       "kind": "script",
-      "file": "assets/index-Bs31yA8L.js"
+      "file": "assets/index-BH6_0x-3.js"
     },
     {
       "kind": "stylesheet",

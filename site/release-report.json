@@ -1,15 +1,13 @@
 {
-  "id": "village-opening-tunnel-clear-20261206",
+  "id": "village-innkeeper-indoor-20261206",
   "deployment_status": "validated-for-publication",
-  "game_url": "https://dolphin0224-game.github.io/mou-nidoto-village-mock/?v=opening-tunnel-clear-20261206",
+  "game_url": "https://dolphin0224-game.github.io/mou-nidoto-village-mock/?v=innkeeper-indoor-20261206",
   "changes": [
-    "トンネル手前の車道をふさいでいた遠景の稜線だけを路面より下へ調整。トンネル口の山と岩は維持。"
+    "宿の主人の常設位置を屋内受付へ変更。屋外の立ち位置と会話マーカーを廃止。"
   ],
   "verification": [
-    "Unityの実カメラで85.32秒、進入口、トンネル内、村側出口を確認。車道断面の地形検証、647件の自動テスト、Web本番ビルド、公開パッケージ検証に成功。"
+    "受付の進行と屋外のマーカーを回帰テストで確認。全648テスト、本番Webビルド、公開パッケージ検証成功。"
   ],
   "unresolved": [],
-  "notification": "not-sent",
-  "verified_package_source": "a5d395e32373910906d83cb1c2f7f379cc24a304",
-  "publication_previous_run": "https://github.com/dolphin0224-game/mou-nidoto-village-mock/actions/runs/47605728105"
+  "notification": "not-sent"
 }
