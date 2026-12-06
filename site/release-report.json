@@ -9,5 +9,7 @@
     "Unityの実カメラで85.32秒、進入口、トンネル内、村側出口を確認。車道断面の地形検証、647件の自動テスト、Web本番ビルド、公開パッケージ検証に成功。"
   ],
   "unresolved": [],
-  "notification": "not-sent"
+  "notification": "not-sent",
+  "verified_package_source": "a5d395e32373910906d83cb1c2f7f379cc24a304",
+  "publication_previous_run": "https://github.com/dolphin0224-game/mou-nidoto-village-mock/actions/runs/47605728105"
 }
