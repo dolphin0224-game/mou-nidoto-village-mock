@@ -1,5 +1,5 @@
 {
-  "id": "village-collab-browser-20261208",
+  "id": "village-collab-browser-fbx-20261208",
   "sourceRevision": "bcd602c68fc6d60eebd9ade5d9cecb5226c28416",
   "game_url": "https://dolphin0224-game.github.io/mou-nidoto-village-mock/collab-background/",
   "changes": [
@@ -8,17 +8,17 @@
   ],
   "verification": [
     "4地点のWASD歩行を通常ブラウザで確認。木橋は南端から対岸まで約46m。コンソールエラー・HTTP失敗0。",
-    "配布用形状・材質参照検証済み。"
+    "配布用形状・材質参照を検証。Unity Editorで読み取れるFBXの壁・屋根も対象に含め、住宅街の実画面を確認。"
   ],
   "unresolved": [
     "Unityの光・水・素材シェーダーはブラウザ用近似。試歩は背景確認用で、既存の物語用マップとの切替統合は保留。"
   ],
-  "assets": 53685173,
+  "assets": 56286525,
   "files": [
     {
-      "file": "assets/index-B6b2DCMY.js",
-      "bytes": 2890451,
-      "sha256": "97641ac79f40e018c869b0d3b2d3b67aaf140484ad406e3a71edf57f99a8eb06"
+      "file": "assets/index-8l9gVneF.js",
+      "bytes": 2890514,
+      "sha256": "f4ccbcc98bdb07e4a16fb0838c4a26a38ec14abd50b9d5ec4d310a637cf8178d"
     },
     {
       "file": "assets/index-Be_hVYwk.css",
@@ -57,13 +57,18 @@
     },
     {
       "file": "data/mesh-3.bin.gz",
-      "bytes": 8708198,
-      "sha256": "ec772f5414274fae04a4d02e53336f47cb6425c7d0ef94388f2587bf101f7af1"
+      "bytes": 8708401,
+      "sha256": "983f4afcaa053eab617ff43a12eb689101d3423c7e75562635f4b42788b6b95c"
     },
     {
       "file": "data/mesh-4.bin.gz",
-      "bytes": 5664701,
-      "sha256": "27b993ec185a2ace2e11b4f844b70465cae0f81376a7c2e48c070c0684683d5a"
+      "bytes": 4660506,
+      "sha256": "f165ef4d92ce70520e934425aa1124bbe8a50b9bbfff01fc4d5c9d176b005bcc"
+    },
+    {
+      "file": "data/mesh-5.bin.gz",
+      "bytes": 2640466,
+      "sha256": "787b2f5857edf32726ae3fc88b53027fcdefc6320d600246b9dbdc9815259497"
     },
     {
       "file": "data/MossBase.jpg",
@@ -89,6 +94,31 @@
       "file": "data/texture-10.jpg",
       "bytes": 52127,
       "sha256": "d91d00ad4985b942ca89a865889a05d5ae41d1f975bb83b19135de66c84d92f7"
+    },
+    {
+      "file": "data/texture-100.jpg",
+      "bytes": 4732,
+      "sha256": "18894ce338a6154941559b42ff428304059f2f7ff80433de814ed83da4db94c8"
+    },
+    {
+      "file": "data/texture-101.jpg",
+      "bytes": 64136,
+      "sha256": "ac451799507a7e8ece6213e09232e1daa3761491ee9ee7cc2000ef83785dd24c"
+    },
+    {
+      "file": "data/texture-102.jpg",
+      "bytes": 4726,
+      "sha256": "3203e9cbb4245409a9760de533552c52783c4c306d5e0f5c651ff0f21a3cda12"
+    },
+    {
+      "file": "data/texture-103.jpg",
+      "bytes": 141016,
+      "sha256": "45cfb7d5953f9a4fee462abfe2c1914bfb221b786279035670775c494d33472f"
+    },
+    {
+      "file": "data/texture-104.jpg",
+      "bytes": 9758,
+      "sha256": "e5fc2b38c5e12f64b60ff0f95bd2e96952ffa880b764c98a7c8d6bd43e7bb2d6"
     },
     {
       "file": "data/texture-11.jpg",
@@ -517,13 +547,18 @@
     },
     {
       "file": "data/texture-89.jpg",
-      "bytes": 91206,
-      "sha256": "41c3df955034dab0886475e7caccd116e6baf3699988ac3731acc9e16c119dd8"
+      "bytes": 46854,
+      "sha256": "92dffd49134c0c3aaa433756d355c9a1be12a65689f5dbcbdaddee6f5de825d5"
     },
     {
       "file": "data/texture-9.jpg",
       "bytes": 4834,
       "sha256": "792da738a8418820367a721f310527d2f0058a102b693ecb5e8dc1b2a874e768"
+    },
+    {
+      "file": "data/texture-90.jpg",
+      "bytes": 15851,
+      "sha256": "d58f57578e961a01fa2e3f2ff53b8876b6994357378c7fd102c659a48679909a"
     },
     {
       "file": "data/texture-90.png",
@@ -541,14 +576,49 @@
       "sha256": "a0caac65daf39eebefb0834bcd25daeb9ef96303b0c873a2fb0c279ad7847cf6"
     },
     {
+      "file": "data/texture-93.jpg",
+      "bytes": 63139,
+      "sha256": "6ba6c615cf4bc95c3be553f3e7fa90e7830d965f8d26482de0bf7a9a50136044"
+    },
+    {
+      "file": "data/texture-94.jpg",
+      "bytes": 159733,
+      "sha256": "eb9d72b3201e5746df3f9143401eadd940d73c0ca573e5c0ce7c9067c5cff98a"
+    },
+    {
+      "file": "data/texture-95.jpg",
+      "bytes": 91206,
+      "sha256": "41c3df955034dab0886475e7caccd116e6baf3699988ac3731acc9e16c119dd8"
+    },
+    {
+      "file": "data/texture-96.png",
+      "bytes": 227213,
+      "sha256": "f06d6f0a7e720dd4f5cfbfd21bac69eb74613307d1216614f6c26ac82d058632"
+    },
+    {
+      "file": "data/texture-97.jpg",
+      "bytes": 91478,
+      "sha256": "5206c47b264437bd334a72cfbdf2fb7213828563a7ee06dce29b928c4188b9f9"
+    },
+    {
+      "file": "data/texture-98.jpg",
+      "bytes": 31883,
+      "sha256": "30d3e8cf79507df163c74fc352f97426598453459b3fc9913101d38e401cfbf1"
+    },
+    {
+      "file": "data/texture-99.jpg",
+      "bytes": 74023,
+      "sha256": "d5c55accde8a14ab057e22f69d2713faf591b88094578b9ea4261a680e2b08bb"
+    },
+    {
       "file": "data/village.json",
-      "bytes": 4851583,
-      "sha256": "57f05a2da68177bc950e93a1b8248072661e797f0931d2249e15d2b5454e7011"
+      "bytes": 4881856,
+      "sha256": "f8ed3887b3fcce6fa8b838c5bc4a371a3bd15199cc7f3558df673e9a1cdb8439"
     },
     {
       "file": "index.html",
       "bytes": 955,
-      "sha256": "ea2cbd02dd088d93dea1689fc179ce8ca97fc34834d7c169c71d431bc9b2e071"
+      "sha256": "0e91bdbe52f374570b2002794ee0044ca11d4d08cbf881227a598e9d445ab5f8"
     }
   ]
 }
