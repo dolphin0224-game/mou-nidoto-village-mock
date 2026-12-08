@@ -1,29 +1,29 @@
 {
-  "id": "village-elbow-check-20261206",
-  "builtAt": "2026-12-06T11:29:40.228Z",
+  "id": "village-motion-review-20261208",
+  "builtAt": "2026-12-08T11:48:10.601Z",
   "runtimeSchemaVersion": 2,
   "runtimeBundle": {
-    "file": "assets/index-R3PbxKhe.js",
+    "file": "assets/index-G_cVGCI4.js",
     "bytes": 17412,
-    "sha256": "35fecffdb79770f1fe1c875913bba05a3d35ad654b19f428168447f7fd613cf1"
+    "sha256": "319547c2bc41437e62406909e26f98708474e2edfe0ffc189a3f82ec6340fbad"
   },
   "runtimeBundles": [
     {
-      "file": "assets/index-R3PbxKhe.js",
+      "file": "assets/index-G_cVGCI4.js",
       "bytes": 17412,
-      "sha256": "35fecffdb79770f1fe1c875913bba05a3d35ad654b19f428168447f7fd613cf1"
+      "sha256": "319547c2bc41437e62406909e26f98708474e2edfe0ffc189a3f82ec6340fbad"
     },
     {
-      "file": "assets/main-Baz2F5NV.js",
-      "bytes": 4699746,
-      "sha256": "d504aa6c5399a9158e29de66b064b09bfd0a3e0a1695f3e57feb487d452fd5ba"
+      "file": "assets/main-CEGy-AxN.js",
+      "bytes": 4701247,
+      "sha256": "7306518cd38ca9c7ad1b26ef7452c34c3108b686cb583d4c8c1f16146e183ac1"
     }
   ],
   "runtimeAssets": [
     {
-      "file": "assets/index-R3PbxKhe.js",
+      "file": "assets/index-G_cVGCI4.js",
       "bytes": 17412,
-      "sha256": "35fecffdb79770f1fe1c875913bba05a3d35ad654b19f428168447f7fd613cf1"
+      "sha256": "319547c2bc41437e62406909e26f98708474e2edfe0ffc189a3f82ec6340fbad"
     },
     {
       "file": "assets/index-uUysd4tL.css",
@@ -31,15 +31,15 @@
       "sha256": "0c5f5d3ea4c816aaf41267fc124940c137b8a706a7a899a6ff9ad00131735f3c"
     },
     {
-      "file": "assets/main-Baz2F5NV.js",
-      "bytes": 4699746,
-      "sha256": "d504aa6c5399a9158e29de66b064b09bfd0a3e0a1695f3e57feb487d452fd5ba"
+      "file": "assets/main-CEGy-AxN.js",
+      "bytes": 4701247,
+      "sha256": "7306518cd38ca9c7ad1b26ef7452c34c3108b686cb583d4c8c1f16146e183ac1"
     }
   ],
   "runtimeEntryPoints": [
     {
       "kind": "script",
-      "file": "assets/index-R3PbxKhe.js"
+      "file": "assets/index-G_cVGCI4.js"
     },
     {
       "kind": "stylesheet",
@@ -48,5 +48,5 @@
   ],
   "comparison": "quality-review/",
   "platform": "PC keyboard and mouse",
-  "source": "Published full dialogue motion baseline with donor arm poses and temporary salute comparison"
+  "source": "Dialogue pose and camera adjustments, authored story staging and festival handoff polish"
 }
