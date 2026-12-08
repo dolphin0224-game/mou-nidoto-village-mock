@@ -1,29 +1,29 @@
 {
-  "id": "village-motion-review-20261208",
-  "builtAt": "2026-12-08T11:48:10.601Z",
+  "id": "village-collab-story-20261208",
+  "builtAt": "2026-12-08T12:43:26.473Z",
   "runtimeSchemaVersion": 2,
   "runtimeBundle": {
-    "file": "assets/index-G_cVGCI4.js",
+    "file": "assets/index-D2Q4LZCp.js",
     "bytes": 17412,
-    "sha256": "319547c2bc41437e62406909e26f98708474e2edfe0ffc189a3f82ec6340fbad"
+    "sha256": "98450436ed4ff531c12f86b174e96b752b81070ee2361c4a6c47c441c700e9af"
   },
   "runtimeBundles": [
     {
-      "file": "assets/index-G_cVGCI4.js",
+      "file": "assets/index-D2Q4LZCp.js",
       "bytes": 17412,
-      "sha256": "319547c2bc41437e62406909e26f98708474e2edfe0ffc189a3f82ec6340fbad"
+      "sha256": "98450436ed4ff531c12f86b174e96b752b81070ee2361c4a6c47c441c700e9af"
     },
     {
-      "file": "assets/main-CEGy-AxN.js",
-      "bytes": 4701247,
-      "sha256": "7306518cd38ca9c7ad1b26ef7452c34c3108b686cb583d4c8c1f16146e183ac1"
+      "file": "assets/main-CctZ_6GX.js",
+      "bytes": 4707532,
+      "sha256": "f84d44f4831d36df3d1cfb9ee5bc14c4e34317ea5baf08c4036be7594465bb5a"
     }
   ],
   "runtimeAssets": [
     {
-      "file": "assets/index-G_cVGCI4.js",
+      "file": "assets/index-D2Q4LZCp.js",
       "bytes": 17412,
-      "sha256": "319547c2bc41437e62406909e26f98708474e2edfe0ffc189a3f82ec6340fbad"
+      "sha256": "98450436ed4ff531c12f86b174e96b752b81070ee2361c4a6c47c441c700e9af"
     },
     {
       "file": "assets/index-uUysd4tL.css",
@@ -31,15 +31,15 @@
       "sha256": "0c5f5d3ea4c816aaf41267fc124940c137b8a706a7a899a6ff9ad00131735f3c"
     },
     {
-      "file": "assets/main-CEGy-AxN.js",
-      "bytes": 4701247,
-      "sha256": "7306518cd38ca9c7ad1b26ef7452c34c3108b686cb583d4c8c1f16146e183ac1"
+      "file": "assets/main-CctZ_6GX.js",
+      "bytes": 4707532,
+      "sha256": "f84d44f4831d36df3d1cfb9ee5bc14c4e34317ea5baf08c4036be7594465bb5a"
     }
   ],
   "runtimeEntryPoints": [
     {
       "kind": "script",
-      "file": "assets/index-G_cVGCI4.js"
+      "file": "assets/index-D2Q4LZCp.js"
     },
     {
       "kind": "stylesheet",
@@ -48,5 +48,80 @@
   ],
   "comparison": "quality-review/",
   "platform": "PC keyboard and mouse",
-  "source": "Dialogue pose and camera adjustments, authored story staging and festival handoff polish"
+  "source": "Current story runtime with collaborator-authored paving, timber bridge and outdoor material blends",
+  "collaboratorBackground": {
+    "sourceRevision": "bcd602c6",
+    "assets": [
+      {
+        "file": "assets/collab-story/cedar.jpg",
+        "bytes": 106592,
+        "sha256": "a8e40d30f47393906ca996c0ed27ac9d6df0a910d2050a985ea875ac711f740c"
+      },
+      {
+        "file": "assets/collab-story/color-texture-1.jpg",
+        "bytes": 144849,
+        "sha256": "8b3357a427d26818485e9fb45554e54e33800bcb1e0b763982822615794e9a38"
+      },
+      {
+        "file": "assets/collab-story/color-texture-3.jpg",
+        "bytes": 127842,
+        "sha256": "cb809b0613d9bf4e1d5476e87e0145404695cbcb5a94fd389d67d424e48a32a8"
+      },
+      {
+        "file": "assets/collab-story/color-texture-95.jpg",
+        "bytes": 91206,
+        "sha256": "41c3df955034dab0886475e7caccd116e6baf3699988ac3731acc9e16c119dd8"
+      },
+      {
+        "file": "assets/collab-story/gravel.jpg",
+        "bytes": 285799,
+        "sha256": "e7fca6279b6999e539a024d04ed06510cb23e73ed40efb954daac11750cf9bcf"
+      },
+      {
+        "file": "assets/collab-story/humus.jpg",
+        "bytes": 45721,
+        "sha256": "8f551d77d03b200455125f0dc2763030edcaa13a4200657d17152b3bfac07dd2"
+      },
+      {
+        "file": "assets/collab-story/mask.png",
+        "bytes": 978341,
+        "sha256": "fef4793ffe05e2e4fc90657f9491c1093fd64dfd1975587d79b8470a249a97e5"
+      },
+      {
+        "file": "assets/collab-story/moss.jpg",
+        "bytes": 42185,
+        "sha256": "886c4cc4248399fa13f9111a18d3b40dac1a60c14a528c17cb75ba7ab0913976"
+      },
+      {
+        "file": "assets/collab-story/normal-texture-2.jpg",
+        "bytes": 186262,
+        "sha256": "06a87905917d180357b606b766026ce19c058bd2c19dfeafaa863da0c8368dd3"
+      },
+      {
+        "file": "assets/collab-story/plaster.jpg",
+        "bytes": 100698,
+        "sha256": "86b88cd140ab42c28725e30370e3353eca8d831a5a35342fc7c876e9c72ea25c"
+      },
+      {
+        "file": "assets/collab-story/rock.jpg",
+        "bytes": 170786,
+        "sha256": "e5e5229811d89a6aa8a00bcbc9b9eee8619f1bd4f0dbe02b8bebc91b568b5dbb"
+      },
+      {
+        "file": "assets/collab-story/soil.jpg",
+        "bytes": 47996,
+        "sha256": "fc961b38bc40042c5050d62e19cccdb3b0f5d6ebe82de5ea0374152c4cb84894"
+      },
+      {
+        "file": "assets/collab-story/surfaces.bin.gz",
+        "bytes": 1968710,
+        "sha256": "f39e99fd3f3bc66877a175509eebb2d7dbea32bd7d1905798ed87834a410b9c3"
+      },
+      {
+        "file": "assets/collab-story/surfaces.json",
+        "bytes": 1827,
+        "sha256": "21cf70a6d285b90ffe2ddb289e6a9036c7f0c81e2e9682a3e2f5451003d70e29"
+      }
+    ]
+  }
 }
