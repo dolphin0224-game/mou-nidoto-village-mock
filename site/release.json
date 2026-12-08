@@ -1,29 +1,29 @@
 {
-  "id": "opening-seat-posture-20261209",
-  "builtAt": "2026-12-08T23:27:24.753Z",
+  "id": "arrival-dialogue-gesture-20261209",
+  "builtAt": "2026-12-08T23:35:10.912Z",
   "runtimeSchemaVersion": 2,
   "runtimeBundle": {
-    "file": "assets/index-FwRfoElT.js",
+    "file": "assets/index-Cqug41jO.js",
     "bytes": 17412,
-    "sha256": "4ded561d129f22ddd9a3cd8be3a27876d91d114fa3779038a79958618ea7a1f7"
+    "sha256": "93453c0f3f8bcc1b9474d18f5641805953bb00ca6e26b063f3b690495bf54334"
   },
   "runtimeBundles": [
     {
-      "file": "assets/index-FwRfoElT.js",
+      "file": "assets/index-Cqug41jO.js",
       "bytes": 17412,
-      "sha256": "4ded561d129f22ddd9a3cd8be3a27876d91d114fa3779038a79958618ea7a1f7"
+      "sha256": "93453c0f3f8bcc1b9474d18f5641805953bb00ca6e26b063f3b690495bf54334"
     },
     {
-      "file": "assets/main-B4x-B5CG.js",
-      "bytes": 4708656,
-      "sha256": "646258f6e9c5e8526f868bcac2001de50b1485e93b7221d5146b6a1dd9a64c4b"
+      "file": "assets/main-BMorhMWr.js",
+      "bytes": 4710139,
+      "sha256": "986590c894ac3fb58214df93dc38b2cb0df77ebb4c8ced825f0eff4cf119c9f7"
     }
   ],
   "runtimeAssets": [
     {
-      "file": "assets/index-FwRfoElT.js",
+      "file": "assets/index-Cqug41jO.js",
       "bytes": 17412,
-      "sha256": "4ded561d129f22ddd9a3cd8be3a27876d91d114fa3779038a79958618ea7a1f7"
+      "sha256": "93453c0f3f8bcc1b9474d18f5641805953bb00ca6e26b063f3b690495bf54334"
     },
     {
       "file": "assets/index-uUysd4tL.css",
@@ -31,15 +31,15 @@
       "sha256": "0c5f5d3ea4c816aaf41267fc124940c137b8a706a7a899a6ff9ad00131735f3c"
     },
     {
-      "file": "assets/main-B4x-B5CG.js",
-      "bytes": 4708656,
-      "sha256": "646258f6e9c5e8526f868bcac2001de50b1485e93b7221d5146b6a1dd9a64c4b"
+      "file": "assets/main-BMorhMWr.js",
+      "bytes": 4710139,
+      "sha256": "986590c894ac3fb58214df93dc38b2cb0df77ebb4c8ced825f0eff4cf119c9f7"
     }
   ],
   "runtimeEntryPoints": [
     {
       "kind": "script",
-      "file": "assets/index-FwRfoElT.js"
+      "file": "assets/index-Cqug41jO.js"
     },
     {
       "kind": "stylesheet",
@@ -48,7 +48,7 @@
   ],
   "comparison": "quality-review/",
   "platform": "PC keyboard and mouse",
-  "source": "Opening coach seated posture correction on the collaborator story release",
+  "source": "Compact agreement gesture and unobstructed field dialogue framing",
   "collaboratorBackground": {
     "sourceRevision": "bcd602c6",
     "assets": [

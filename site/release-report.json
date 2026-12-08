@@ -1,16 +1,17 @@
 {
-  "id": "opening-seat-posture-20261209",
+  "id": "arrival-dialogue-gesture-20261209",
   "deployment_status": "validated-for-publication",
-  "game_url": "https://dolphin0224-game.github.io/mou-nidoto-village-mock/?v=opening-seat-posture-20261209",
+  "game_url": "https://dolphin0224-game.github.io/mou-nidoto-village-mock/?v=arrival-dialogue-gesture-20261209",
   "changes": [
-    "序幕のバス車内で乗客の腰と首の傾きを緩和し、膝が通路へ張り出す姿勢を調整。陽菜は横傾きを抑え、自然に立ち上がりへつなぐ。"
+    "蓮の「うん」に使われる同意の演技を別の会話モーションに差し替え、肘を曲げたまま片手を添え、胸と肩を小さく動かす。",
+    "会話カメラは近くの別人物が画面を塞ぎにくい位置を優先する。"
   ],
   "verification": [
-    "同じ台詞とカメラで前後比較。立ち上がり、下車、操作開始後の陽菜との会話をブラウザで確認。",
-    "本番ビルドと677件のテストが通過。"
+    "バスを降りて蓮まで実歩行し、同じ台詞の前後画像と会話終了後の探索復帰を確認。",
+    "本番ビルドとテスト679件が通過。"
   ],
   "unresolved": [
-    "確認範囲は序幕のバス車内と村口での操作開始。"
+    "実画像での確認対象は村口での蓮との会話。"
   ],
   "notification": "not-sent"
 }
