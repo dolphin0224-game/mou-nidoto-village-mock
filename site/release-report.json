@@ -1,17 +1,16 @@
 {
-  "id": "arrival-dialogue-gesture-20261209",
+  "id": "field-dialogue-bu-20261209",
   "deployment_status": "validated-for-publication",
-  "game_url": "https://dolphin0224-game.github.io/mou-nidoto-village-mock/?v=arrival-dialogue-gesture-20261209",
+  "game_url": "https://dolphin0224-game.github.io/mou-nidoto-village-mock/?v=field-dialogue-bu-20261209",
   "changes": [
-    "蓮の「うん」に使われる同意の演技を別の会話モーションに差し替え、肘を曲げたまま片手を添え、胸と肩を小さく動かす。",
-    "会話カメラは近くの別人物が画面を塞ぎにくい位置を優先する。"
+    "会話時の視界と狭幅レイアウト、操作ガイド、台詞の戻り、誤送り対策、キーボードフォーカス、台詞の読み上げ用構造、動き軽減への対応、読み込みと代替表示、初回会話と再読の記録、村口の任意会話と宿への案内を改善。"
   ],
   "verification": [
-    "バスを降りて蓮まで実歩行し、同じ台詞の前後画像と会話終了後の探索復帰を確認。",
-    "本番ビルドとテスト679件が通過。"
+    "ブラウザで蓮との会話、戻る・進む・中断、再読、狭幅、動き軽減、再読み込み後の記録を確認。",
+    "本番ビルドとテスト680件が通過。"
   ],
   "unresolved": [
-    "実画像での確認対象は村口での蓮との会話。"
+    "実プレイでの中心確認は村口。実機スクリーンリーダー音声は未確認。"
   ],
   "notification": "not-sent"
 }

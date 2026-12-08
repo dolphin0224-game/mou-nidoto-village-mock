@@ -1,54 +1,54 @@
 {
-  "id": "arrival-dialogue-gesture-20261209",
-  "builtAt": "2026-12-08T23:35:10.912Z",
+  "id": "field-dialogue-bu-20261209",
+  "builtAt": "2026-12-08T23:45:39.599Z",
   "runtimeSchemaVersion": 2,
   "runtimeBundle": {
-    "file": "assets/index-Cqug41jO.js",
+    "file": "assets/index-DN1I4H8X.js",
     "bytes": 17412,
-    "sha256": "93453c0f3f8bcc1b9474d18f5641805953bb00ca6e26b063f3b690495bf54334"
+    "sha256": "695c4893f46d87fbf48e03650b94d460b0f1a22bdb36a154df271e3f549b5583"
   },
   "runtimeBundles": [
     {
-      "file": "assets/index-Cqug41jO.js",
+      "file": "assets/index-DN1I4H8X.js",
       "bytes": 17412,
-      "sha256": "93453c0f3f8bcc1b9474d18f5641805953bb00ca6e26b063f3b690495bf54334"
+      "sha256": "695c4893f46d87fbf48e03650b94d460b0f1a22bdb36a154df271e3f549b5583"
     },
     {
-      "file": "assets/main-BMorhMWr.js",
-      "bytes": 4710139,
-      "sha256": "986590c894ac3fb58214df93dc38b2cb0df77ebb4c8ced825f0eff4cf119c9f7"
+      "file": "assets/main-Dkc7N-zq.js",
+      "bytes": 4713223,
+      "sha256": "c687ed21f0ffc7ff3a4342a13260e1fd09db05d13d4919a79f51488d68842473"
     }
   ],
   "runtimeAssets": [
     {
-      "file": "assets/index-Cqug41jO.js",
+      "file": "assets/index-CMUjG0IF.css",
+      "bytes": 14024,
+      "sha256": "4a6a3130201340cc056a4f530ad9d568449254e43597fa9693077bba4a42afda"
+    },
+    {
+      "file": "assets/index-DN1I4H8X.js",
       "bytes": 17412,
-      "sha256": "93453c0f3f8bcc1b9474d18f5641805953bb00ca6e26b063f3b690495bf54334"
+      "sha256": "695c4893f46d87fbf48e03650b94d460b0f1a22bdb36a154df271e3f549b5583"
     },
     {
-      "file": "assets/index-uUysd4tL.css",
-      "bytes": 12889,
-      "sha256": "0c5f5d3ea4c816aaf41267fc124940c137b8a706a7a899a6ff9ad00131735f3c"
-    },
-    {
-      "file": "assets/main-BMorhMWr.js",
-      "bytes": 4710139,
-      "sha256": "986590c894ac3fb58214df93dc38b2cb0df77ebb4c8ced825f0eff4cf119c9f7"
+      "file": "assets/main-Dkc7N-zq.js",
+      "bytes": 4713223,
+      "sha256": "c687ed21f0ffc7ff3a4342a13260e1fd09db05d13d4919a79f51488d68842473"
     }
   ],
   "runtimeEntryPoints": [
     {
       "kind": "script",
-      "file": "assets/index-Cqug41jO.js"
+      "file": "assets/index-DN1I4H8X.js"
     },
     {
       "kind": "stylesheet",
-      "file": "assets/index-uUysd4tL.css"
+      "file": "assets/index-CMUjG0IF.css"
     }
   ],
   "comparison": "quality-review/",
   "platform": "PC keyboard and mouse",
-  "source": "Compact agreement gesture and unobstructed field dialogue framing",
+  "source": "Ten field dialogue, input and opening-route usability improvements",
   "collaboratorBackground": {
     "sourceRevision": "bcd602c6",
     "assets": [
