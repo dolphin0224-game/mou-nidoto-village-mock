@@ -1,29 +1,29 @@
 {
-  "id": "village-collab-story-20261208",
-  "builtAt": "2026-12-08T12:43:26.473Z",
+  "id": "opening-seat-posture-20261209",
+  "builtAt": "2026-12-08T23:27:24.753Z",
   "runtimeSchemaVersion": 2,
   "runtimeBundle": {
-    "file": "assets/index-D2Q4LZCp.js",
+    "file": "assets/index-FwRfoElT.js",
     "bytes": 17412,
-    "sha256": "98450436ed4ff531c12f86b174e96b752b81070ee2361c4a6c47c441c700e9af"
+    "sha256": "4ded561d129f22ddd9a3cd8be3a27876d91d114fa3779038a79958618ea7a1f7"
   },
   "runtimeBundles": [
     {
-      "file": "assets/index-D2Q4LZCp.js",
+      "file": "assets/index-FwRfoElT.js",
       "bytes": 17412,
-      "sha256": "98450436ed4ff531c12f86b174e96b752b81070ee2361c4a6c47c441c700e9af"
+      "sha256": "4ded561d129f22ddd9a3cd8be3a27876d91d114fa3779038a79958618ea7a1f7"
     },
     {
-      "file": "assets/main-CctZ_6GX.js",
-      "bytes": 4707532,
-      "sha256": "f84d44f4831d36df3d1cfb9ee5bc14c4e34317ea5baf08c4036be7594465bb5a"
+      "file": "assets/main-B4x-B5CG.js",
+      "bytes": 4708656,
+      "sha256": "646258f6e9c5e8526f868bcac2001de50b1485e93b7221d5146b6a1dd9a64c4b"
     }
   ],
   "runtimeAssets": [
     {
-      "file": "assets/index-D2Q4LZCp.js",
+      "file": "assets/index-FwRfoElT.js",
       "bytes": 17412,
-      "sha256": "98450436ed4ff531c12f86b174e96b752b81070ee2361c4a6c47c441c700e9af"
+      "sha256": "4ded561d129f22ddd9a3cd8be3a27876d91d114fa3779038a79958618ea7a1f7"
     },
     {
       "file": "assets/index-uUysd4tL.css",
@@ -31,15 +31,15 @@
       "sha256": "0c5f5d3ea4c816aaf41267fc124940c137b8a706a7a899a6ff9ad00131735f3c"
     },
     {
-      "file": "assets/main-CctZ_6GX.js",
-      "bytes": 4707532,
-      "sha256": "f84d44f4831d36df3d1cfb9ee5bc14c4e34317ea5baf08c4036be7594465bb5a"
+      "file": "assets/main-B4x-B5CG.js",
+      "bytes": 4708656,
+      "sha256": "646258f6e9c5e8526f868bcac2001de50b1485e93b7221d5146b6a1dd9a64c4b"
     }
   ],
   "runtimeEntryPoints": [
     {
       "kind": "script",
-      "file": "assets/index-D2Q4LZCp.js"
+      "file": "assets/index-FwRfoElT.js"
     },
     {
       "kind": "stylesheet",
@@ -48,7 +48,7 @@
   ],
   "comparison": "quality-review/",
   "platform": "PC keyboard and mouse",
-  "source": "Current story runtime with collaborator-authored paving, timber bridge and outdoor material blends",
+  "source": "Opening coach seated posture correction on the collaborator story release",
   "collaboratorBackground": {
     "sourceRevision": "bcd602c6",
     "assets": [

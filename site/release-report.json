@@ -1,18 +1,16 @@
 {
-  "id": "village-collab-story-20261208",
+  "id": "opening-seat-posture-20261209",
   "deployment_status": "validated-for-publication",
-  "game_url": "https://dolphin0224-game.github.io/mou-nidoto-village-mock/?v=collab-story-20261208",
+  "game_url": "https://dolphin0224-game.github.io/mou-nidoto-village-mock/?v=opening-seat-posture-20261209",
   "changes": [
-    "共同背景の時計台広場の敷石と木橋を本編の歩行面に合わせて配置。住宅街・宿坂周辺・川岸へ共同背景の素材を追加。",
-    "物語、会話、操作対象、出入口の定義および歩行面を継承。従来背景は collab=0 で確認可能。専用の共同背景試歩も引き続き利用可能。"
+    "序幕のバス車内で乗客の腰と首の傾きを緩和し、膝が通路へ張り出す姿勢を調整。陽菜は横傾きを抑え、自然に立ち上がりへつなぐ。"
   ],
   "verification": [
-    "Web本番ビルドと既存テスト676件が通過。",
-    "ブラウザで序幕からの操作と会話、広場の祭りと少女の会話、宿の出入り、客室の荷物、木橋の歩行を確認。",
-    "広場・木橋・住宅街の同じ画角で前後を採取。"
+    "同じ台詞とカメラで前後比較。立ち上がり、下車、操作開始後の陽菜との会話をブラウザで確認。",
+    "本番ビルドと677件のテストが通過。"
   ],
   "unresolved": [
-    "共同背景は本編への部分統合。Unityシーン全体の移植、全物語分岐の通しプレイ、端末別の性能測定は今回の対象外。"
+    "確認範囲は序幕のバス車内と村口での操作開始。"
   ],
   "notification": "not-sent"
 }
