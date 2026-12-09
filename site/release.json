@@ -1,45 +1,45 @@
 {
-  "id": "mobile-controls-20261209",
-  "builtAt": "2026-12-09T00:29:04.732Z",
+  "id": "mobile-startup-20261209",
+  "builtAt": "2026-12-09T00:40:25.543Z",
   "runtimeSchemaVersion": 2,
   "runtimeBundle": {
-    "file": "assets/index-B76oHgbm.js",
-    "bytes": 17412,
-    "sha256": "a26191f9cacc4b2c1037f2d35361c945e703f18b61daf716ae8129a85d5f0fa7"
+    "file": "assets/index-DiyYbwtt.js",
+    "bytes": 18569,
+    "sha256": "68f03a630d83b9ff3828fbc194af9cee9245b112bb367dc789ea304739ea6807"
   },
   "runtimeBundles": [
     {
-      "file": "assets/index-B76oHgbm.js",
-      "bytes": 17412,
-      "sha256": "a26191f9cacc4b2c1037f2d35361c945e703f18b61daf716ae8129a85d5f0fa7"
+      "file": "assets/index-DiyYbwtt.js",
+      "bytes": 18569,
+      "sha256": "68f03a630d83b9ff3828fbc194af9cee9245b112bb367dc789ea304739ea6807"
     },
     {
-      "file": "assets/main-sHDA_R-V.js",
-      "bytes": 4720552,
-      "sha256": "e3c8d8a2d2fc70d914be2661039d749fc8295149e1c3dc631ee54972edc7fea2"
+      "file": "assets/main-CETXvLWt.js",
+      "bytes": 4721210,
+      "sha256": "7637f117b381e165d1ecf2b3fc3a57150fe0e69c0345c016dc933ab4d147c1e2"
     }
   ],
   "runtimeAssets": [
-    {
-      "file": "assets/index-B76oHgbm.js",
-      "bytes": 17412,
-      "sha256": "a26191f9cacc4b2c1037f2d35361c945e703f18b61daf716ae8129a85d5f0fa7"
-    },
     {
       "file": "assets/index-DezVFinX.css",
       "bytes": 19837,
       "sha256": "30538a1efd99a703e83ed86bb6d3d71212e02f666ac102de031c7c85710ff90f"
     },
     {
-      "file": "assets/main-sHDA_R-V.js",
-      "bytes": 4720552,
-      "sha256": "e3c8d8a2d2fc70d914be2661039d749fc8295149e1c3dc631ee54972edc7fea2"
+      "file": "assets/index-DiyYbwtt.js",
+      "bytes": 18569,
+      "sha256": "68f03a630d83b9ff3828fbc194af9cee9245b112bb367dc789ea304739ea6807"
+    },
+    {
+      "file": "assets/main-CETXvLWt.js",
+      "bytes": 4721210,
+      "sha256": "7637f117b381e165d1ecf2b3fc3a57150fe0e69c0345c016dc933ab4d147c1e2"
     }
   ],
   "runtimeEntryPoints": [
     {
       "kind": "script",
-      "file": "assets/index-B76oHgbm.js"
+      "file": "assets/index-DiyYbwtt.js"
     },
     {
       "kind": "stylesheet",
@@ -48,7 +48,7 @@
   ],
   "comparison": "quality-review/",
   "platform": "PC keyboard and mouse",
-  "source": "Touch controls and responsive camera and HUD",
+  "source": "Mobile WebGL startup compatibility and recovery diagnostics",
   "collaboratorBackground": {
     "sourceRevision": "bcd602c6",
     "assets": [

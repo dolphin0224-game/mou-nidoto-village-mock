@@ -1,16 +1,16 @@
 {
-  "id": "mobile-controls-20261209",
+  "id": "mobile-startup-20261209",
   "deployment_status": "validated-for-publication",
-  "game_url": "https://dolphin0224-game.github.io/mou-nidoto-village-mock/?v=mobile-controls-20261209",
+  "game_url": "https://dolphin0224-game.github.io/mou-nidoto-village-mock/?v=mobile-startup-20261209",
   "changes": [
-    "左手の方向パッド・走る、右手のドラッグ視点・タップ決定、縦横の画角・字幕・メニュー、かくれんぼの鼓動入力。"
+    "スマホ描画からブルームとMSAAを省き、必要な拡張が無い端末はRGBA8で継続。再読み込みで軽量を直接選択し、エラー画面に停止段階を表示。"
   ],
   "verification": [
-    "Chromeのタッチエミュレーション、縦390×844と横844×390。両手同時入力、離した後の停止、広場から少女発見までの操作、会話途中の回転を確認。",
-    "本番ビルドとテスト687件が通過。"
+    "Chromiumでスマホ軽量の起動、HDR拡張を遮断した場合の起動、WebGL利用不可での診断表示を確認。",
+    "本番ビルド、通常テスト689件、起動・ポスト処理の専用テスト10件が通過。"
   ],
   "unresolved": [
-    "iPhone実機Safari、Android実機の速度・発熱・メモリは未計測。"
+    "報告されたiPhoneでの停止箇所と、修正版が実機で起動するかは未確認。"
   ],
   "notification": "not-sent"
 }
