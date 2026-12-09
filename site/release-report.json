@@ -1,16 +1,15 @@
 {
-  "id": "mobile-startup-20261209",
+  "id": "mobile-memory-20261209",
   "deployment_status": "validated-for-publication",
-  "game_url": "https://dolphin0224-game.github.io/mou-nidoto-village-mock/?v=mobile-startup-20261209",
+  "game_url": "https://dolphin0224-game.github.io/mou-nidoto-village-mock/?v=mobile-memory-20261209",
   "changes": [
-    "スマホ描画からブルームとMSAAを省き、必要な拡張が無い端末はRGBA8で継続。再読み込みで軽量を直接選択し、エラー画面に停止段階を表示。"
+    "最大512pxの人物テクスチャを配信前に生成。スマホ人物は1体ずつ処理し、タイトルで他の人物を先読みしない。スマホの森を早めに低詳細へ切り替え、最初の描画にも適用。"
   ],
   "verification": [
-    "Chromiumでスマホ軽量の起動、HDR拡張を遮断した場合の起動、WebGL利用不可での診断表示を確認。",
-    "本番ビルド、通常テスト689件、起動・ポスト処理の専用テスト10件が通過。"
+    "主人公の展開時画像サイズ見積り130.5→17.3 MiB。全18体の人物軽量版を配信。"
   ],
   "unresolved": [
-    "報告されたiPhoneでの停止箇所と、修正版が実機で起動するかは未確認。"
+    "報告されたiPhoneでの実動作とメモリ上限は未確認。"
   ],
   "notification": "not-sent"
 }
