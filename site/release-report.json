@@ -1,16 +1,16 @@
 {
-  "id": "festival-discovery-bu-20261209",
+  "id": "mobile-controls-20261209",
   "deployment_status": "validated-for-publication",
-  "game_url": "https://dolphin0224-game.github.io/mou-nidoto-village-mock/?v=festival-discovery-bu-20261209",
+  "game_url": "https://dolphin0224-game.github.io/mou-nidoto-village-mock/?v=mobile-controls-20261209",
   "changes": [
-    "時計台広場での再会、屋台での会話と手渡し、提灯の先で少女に気づく演出、徒歩での案内を更新。"
+    "左手の方向パッド・走る、右手のドラッグ視点・タップ決定、縦横の画角・字幕・メニュー、かくれんぼの鼓動入力。"
   ],
   "verification": [
-    "通常操作で集合、屋台への歩行、手渡し、提灯の先での発見を確認。発見で止まり、少女との挨拶や次の場面を自動で始めないことを確認。",
-    "本番ビルドとテスト685件が通過。"
+    "Chromeのタッチエミュレーション、縦390×844と横844×390。両手同時入力、離した後の停止、広場から少女発見までの操作、会話途中の回転を確認。",
+    "本番ビルドとテスト687件が通過。"
   ],
   "unresolved": [
-    "通し実操作は陽菜と寄り道したセーブ。別ルートの固有台詞を維持し、自動テストで差し込みを確認。"
+    "iPhone実機Safari、Android実機の速度・発熱・メモリは未計測。"
   ],
   "notification": "not-sent"
 }

@@ -1,54 +1,54 @@
 {
-  "id": "festival-discovery-bu-20261209",
-  "builtAt": "2026-12-09T00:10:07.115Z",
+  "id": "mobile-controls-20261209",
+  "builtAt": "2026-12-09T00:29:04.732Z",
   "runtimeSchemaVersion": 2,
   "runtimeBundle": {
-    "file": "assets/index-Cc9nPAHj.js",
+    "file": "assets/index-B76oHgbm.js",
     "bytes": 17412,
-    "sha256": "81be72a19f0e12a9b2e76033c84d2d0b4b51bfd6f2ff6cfa37c92ed72ea48476"
+    "sha256": "a26191f9cacc4b2c1037f2d35361c945e703f18b61daf716ae8129a85d5f0fa7"
   },
   "runtimeBundles": [
     {
-      "file": "assets/index-Cc9nPAHj.js",
+      "file": "assets/index-B76oHgbm.js",
       "bytes": 17412,
-      "sha256": "81be72a19f0e12a9b2e76033c84d2d0b4b51bfd6f2ff6cfa37c92ed72ea48476"
+      "sha256": "a26191f9cacc4b2c1037f2d35361c945e703f18b61daf716ae8129a85d5f0fa7"
     },
     {
-      "file": "assets/main-CYNsCjte.js",
-      "bytes": 4716182,
-      "sha256": "0441f5183d50fda2e4ddad9403509c3c5c0aa58a698b8342fb8ff45659d763ff"
+      "file": "assets/main-sHDA_R-V.js",
+      "bytes": 4720552,
+      "sha256": "e3c8d8a2d2fc70d914be2661039d749fc8295149e1c3dc631ee54972edc7fea2"
     }
   ],
   "runtimeAssets": [
     {
-      "file": "assets/index-Cc9nPAHj.js",
+      "file": "assets/index-B76oHgbm.js",
       "bytes": 17412,
-      "sha256": "81be72a19f0e12a9b2e76033c84d2d0b4b51bfd6f2ff6cfa37c92ed72ea48476"
+      "sha256": "a26191f9cacc4b2c1037f2d35361c945e703f18b61daf716ae8129a85d5f0fa7"
     },
     {
-      "file": "assets/index-DJLkWiMJ.css",
-      "bytes": 14097,
-      "sha256": "1e3dd897a047a3fbd69d8bd85fedf7dccb942e40b9f7a1b2dce03fd4651b2893"
+      "file": "assets/index-DezVFinX.css",
+      "bytes": 19837,
+      "sha256": "30538a1efd99a703e83ed86bb6d3d71212e02f666ac102de031c7c85710ff90f"
     },
     {
-      "file": "assets/main-CYNsCjte.js",
-      "bytes": 4716182,
-      "sha256": "0441f5183d50fda2e4ddad9403509c3c5c0aa58a698b8342fb8ff45659d763ff"
+      "file": "assets/main-sHDA_R-V.js",
+      "bytes": 4720552,
+      "sha256": "e3c8d8a2d2fc70d914be2661039d749fc8295149e1c3dc631ee54972edc7fea2"
     }
   ],
   "runtimeEntryPoints": [
     {
       "kind": "script",
-      "file": "assets/index-Cc9nPAHj.js"
+      "file": "assets/index-B76oHgbm.js"
     },
     {
       "kind": "stylesheet",
-      "file": "assets/index-DJLkWiMJ.css"
+      "file": "assets/index-DezVFinX.css"
     }
   ],
   "comparison": "quality-review/",
   "platform": "PC keyboard and mouse",
-  "source": "Festival reunion, stall handoff and lantern discovery presentation",
+  "source": "Touch controls and responsive camera and HUD",
   "collaboratorBackground": {
     "sourceRevision": "bcd602c6",
     "assets": [
