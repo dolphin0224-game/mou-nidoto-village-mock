@@ -1,54 +1,54 @@
 {
-  "id": "inn-reception-bu-20261209",
-  "builtAt": "2026-12-08T23:59:33.441Z",
+  "id": "festival-discovery-bu-20261209",
+  "builtAt": "2026-12-09T00:10:07.115Z",
   "runtimeSchemaVersion": 2,
   "runtimeBundle": {
-    "file": "assets/index-Dixd5PMB.js",
+    "file": "assets/index-Cc9nPAHj.js",
     "bytes": 17412,
-    "sha256": "103b6aa43735ff306cfdd877396b2c11b8756a4d972507773dc1745bad2c68de"
+    "sha256": "81be72a19f0e12a9b2e76033c84d2d0b4b51bfd6f2ff6cfa37c92ed72ea48476"
   },
   "runtimeBundles": [
     {
-      "file": "assets/index-Dixd5PMB.js",
+      "file": "assets/index-Cc9nPAHj.js",
       "bytes": 17412,
-      "sha256": "103b6aa43735ff306cfdd877396b2c11b8756a4d972507773dc1745bad2c68de"
+      "sha256": "81be72a19f0e12a9b2e76033c84d2d0b4b51bfd6f2ff6cfa37c92ed72ea48476"
     },
     {
-      "file": "assets/main-CyrHmSce.js",
-      "bytes": 4714880,
-      "sha256": "63e6582391121bae362f572a7f69999c9c8fd3fe82a5ee2aba25bc303fb9fd08"
+      "file": "assets/main-CYNsCjte.js",
+      "bytes": 4716182,
+      "sha256": "0441f5183d50fda2e4ddad9403509c3c5c0aa58a698b8342fb8ff45659d763ff"
     }
   ],
   "runtimeAssets": [
     {
-      "file": "assets/index-CMUjG0IF.css",
-      "bytes": 14024,
-      "sha256": "4a6a3130201340cc056a4f530ad9d568449254e43597fa9693077bba4a42afda"
-    },
-    {
-      "file": "assets/index-Dixd5PMB.js",
+      "file": "assets/index-Cc9nPAHj.js",
       "bytes": 17412,
-      "sha256": "103b6aa43735ff306cfdd877396b2c11b8756a4d972507773dc1745bad2c68de"
+      "sha256": "81be72a19f0e12a9b2e76033c84d2d0b4b51bfd6f2ff6cfa37c92ed72ea48476"
     },
     {
-      "file": "assets/main-CyrHmSce.js",
-      "bytes": 4714880,
-      "sha256": "63e6582391121bae362f572a7f69999c9c8fd3fe82a5ee2aba25bc303fb9fd08"
+      "file": "assets/index-DJLkWiMJ.css",
+      "bytes": 14097,
+      "sha256": "1e3dd897a047a3fbd69d8bd85fedf7dccb942e40b9f7a1b2dce03fd4651b2893"
+    },
+    {
+      "file": "assets/main-CYNsCjte.js",
+      "bytes": 4716182,
+      "sha256": "0441f5183d50fda2e4ddad9403509c3c5c0aa58a698b8342fb8ff45659d763ff"
     }
   ],
   "runtimeEntryPoints": [
     {
       "kind": "script",
-      "file": "assets/index-Dixd5PMB.js"
+      "file": "assets/index-Cc9nPAHj.js"
     },
     {
       "kind": "stylesheet",
-      "file": "assets/index-CMUjG0IF.css"
+      "file": "assets/index-DJLkWiMJ.css"
     }
   ],
   "comparison": "quality-review/",
   "platform": "PC keyboard and mouse",
-  "source": "Inn reception and guest-room performance, framing and guidance",
+  "source": "Festival reunion, stall handoff and lantern discovery presentation",
   "collaboratorBackground": {
     "sourceRevision": "bcd602c6",
     "assets": [

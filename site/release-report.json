@@ -1,16 +1,16 @@
 {
-  "id": "inn-reception-bu-20261209",
+  "id": "festival-discovery-bu-20261209",
   "deployment_status": "validated-for-publication",
-  "game_url": "https://dolphin0224-game.github.io/mou-nidoto-village-mock/?v=inn-reception-bu-20261209",
+  "game_url": "https://dolphin0224-game.github.io/mou-nidoto-village-mock/?v=festival-discovery-bu-20261209",
   "changes": [
-    "宿の受付と客室の立ち位置、演技、話者ごとの構図を改良。案内の待機表示、客室への到着案内、荷物を置く画角を更新。"
+    "時計台広場での再会、屋台での会話と手渡し、提灯の先で少女に気づく演出、徒歩での案内を更新。"
   ],
   "verification": [
-    "受付から廊下を歩いて客室に入り、荷物を置いた後に陽菜を選び、次の物語段階までブラウザで確認。既存台詞と三択を維持。",
-    "本番ビルドとテスト683件が通過。"
+    "通常操作で集合、屋台への歩行、手渡し、提灯の先での発見を確認。発見で止まり、少女との挨拶や次の場面を自動で始めないことを確認。",
+    "本番ビルドとテスト685件が通過。"
   ],
   "unresolved": [
-    "通しプレイは陽菜を選ぶ経路。残り二つの選択肢は表示と自動テストを確認。"
+    "通し実操作は陽菜と寄り道したセーブ。別ルートの固有台詞を維持し、自動テストで差し込みを確認。"
   ],
   "notification": "not-sent"
 }
