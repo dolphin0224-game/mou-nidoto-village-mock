@@ -1,22 +1,22 @@
 {
-  "id": "field-dialogue-bu-20261209",
-  "builtAt": "2026-12-08T23:45:39.599Z",
+  "id": "inn-reception-bu-20261209",
+  "builtAt": "2026-12-08T23:59:33.441Z",
   "runtimeSchemaVersion": 2,
   "runtimeBundle": {
-    "file": "assets/index-DN1I4H8X.js",
+    "file": "assets/index-Dixd5PMB.js",
     "bytes": 17412,
-    "sha256": "695c4893f46d87fbf48e03650b94d460b0f1a22bdb36a154df271e3f549b5583"
+    "sha256": "103b6aa43735ff306cfdd877396b2c11b8756a4d972507773dc1745bad2c68de"
   },
   "runtimeBundles": [
     {
-      "file": "assets/index-DN1I4H8X.js",
+      "file": "assets/index-Dixd5PMB.js",
       "bytes": 17412,
-      "sha256": "695c4893f46d87fbf48e03650b94d460b0f1a22bdb36a154df271e3f549b5583"
+      "sha256": "103b6aa43735ff306cfdd877396b2c11b8756a4d972507773dc1745bad2c68de"
     },
     {
-      "file": "assets/main-Dkc7N-zq.js",
-      "bytes": 4713223,
-      "sha256": "c687ed21f0ffc7ff3a4342a13260e1fd09db05d13d4919a79f51488d68842473"
+      "file": "assets/main-CyrHmSce.js",
+      "bytes": 4714880,
+      "sha256": "63e6582391121bae362f572a7f69999c9c8fd3fe82a5ee2aba25bc303fb9fd08"
     }
   ],
   "runtimeAssets": [
@@ -26,20 +26,20 @@
       "sha256": "4a6a3130201340cc056a4f530ad9d568449254e43597fa9693077bba4a42afda"
     },
     {
-      "file": "assets/index-DN1I4H8X.js",
+      "file": "assets/index-Dixd5PMB.js",
       "bytes": 17412,
-      "sha256": "695c4893f46d87fbf48e03650b94d460b0f1a22bdb36a154df271e3f549b5583"
+      "sha256": "103b6aa43735ff306cfdd877396b2c11b8756a4d972507773dc1745bad2c68de"
     },
     {
-      "file": "assets/main-Dkc7N-zq.js",
-      "bytes": 4713223,
-      "sha256": "c687ed21f0ffc7ff3a4342a13260e1fd09db05d13d4919a79f51488d68842473"
+      "file": "assets/main-CyrHmSce.js",
+      "bytes": 4714880,
+      "sha256": "63e6582391121bae362f572a7f69999c9c8fd3fe82a5ee2aba25bc303fb9fd08"
     }
   ],
   "runtimeEntryPoints": [
     {
       "kind": "script",
-      "file": "assets/index-DN1I4H8X.js"
+      "file": "assets/index-Dixd5PMB.js"
     },
     {
       "kind": "stylesheet",
@@ -48,7 +48,7 @@
   ],
   "comparison": "quality-review/",
   "platform": "PC keyboard and mouse",
-  "source": "Ten field dialogue, input and opening-route usability improvements",
+  "source": "Inn reception and guest-room performance, framing and guidance",
   "collaboratorBackground": {
     "sourceRevision": "bcd602c6",
     "assets": [

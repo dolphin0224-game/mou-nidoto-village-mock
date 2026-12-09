@@ -1,16 +1,16 @@
 {
-  "id": "field-dialogue-bu-20261209",
+  "id": "inn-reception-bu-20261209",
   "deployment_status": "validated-for-publication",
-  "game_url": "https://dolphin0224-game.github.io/mou-nidoto-village-mock/?v=field-dialogue-bu-20261209",
+  "game_url": "https://dolphin0224-game.github.io/mou-nidoto-village-mock/?v=inn-reception-bu-20261209",
   "changes": [
-    "会話時の視界と狭幅レイアウト、操作ガイド、台詞の戻り、誤送り対策、キーボードフォーカス、台詞の読み上げ用構造、動き軽減への対応、読み込みと代替表示、初回会話と再読の記録、村口の任意会話と宿への案内を改善。"
+    "宿の受付と客室の立ち位置、演技、話者ごとの構図を改良。案内の待機表示、客室への到着案内、荷物を置く画角を更新。"
   ],
   "verification": [
-    "ブラウザで蓮との会話、戻る・進む・中断、再読、狭幅、動き軽減、再読み込み後の記録を確認。",
-    "本番ビルドとテスト680件が通過。"
+    "受付から廊下を歩いて客室に入り、荷物を置いた後に陽菜を選び、次の物語段階までブラウザで確認。既存台詞と三択を維持。",
+    "本番ビルドとテスト683件が通過。"
   ],
   "unresolved": [
-    "実プレイでの中心確認は村口。実機スクリーンリーダー音声は未確認。"
+    "通しプレイは陽菜を選ぶ経路。残り二つの選択肢は表示と自動テストを確認。"
   ],
   "notification": "not-sent"
 }
