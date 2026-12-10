@@ -1,29 +1,29 @@
 {
-  "id": "day1-polish-r4-20261210",
-  "builtAt": "2026-12-10T05:39:55.974Z",
+  "id": "day1-polish-r5-20261210",
+  "builtAt": "2026-12-10T05:51:25.201Z",
   "runtimeSchemaVersion": 2,
   "runtimeBundle": {
-    "file": "assets/index-CTTJn9E5.js",
+    "file": "assets/index-BNI-aaoq.js",
     "bytes": 18569,
-    "sha256": "65fd36593c4a5c9c2f17e7e64aeba4f657b75f2c3b3845214d77cb93d1b3aa28"
+    "sha256": "fdc19d11c00319cc62e8778f1faf6bb5d74114d65baeef710f53b7298dedb91a"
   },
   "runtimeBundles": [
     {
-      "file": "assets/index-CTTJn9E5.js",
+      "file": "assets/index-BNI-aaoq.js",
       "bytes": 18569,
-      "sha256": "65fd36593c4a5c9c2f17e7e64aeba4f657b75f2c3b3845214d77cb93d1b3aa28"
+      "sha256": "fdc19d11c00319cc62e8778f1faf6bb5d74114d65baeef710f53b7298dedb91a"
     },
     {
-      "file": "assets/main-D0wFY3Jj.js",
-      "bytes": 4853955,
-      "sha256": "eff8fd8b10bf3f78bd50aec045baceb82a79d74e037034f4e7191071f5d81d78"
+      "file": "assets/main-DoNFK7em.js",
+      "bytes": 4856321,
+      "sha256": "5bab8372b1637a65485841e6ec7c327b27bd8ac6e3a447602653b3eab002427b"
     }
   ],
   "runtimeAssets": [
     {
-      "file": "assets/index-CTTJn9E5.js",
+      "file": "assets/index-BNI-aaoq.js",
       "bytes": 18569,
-      "sha256": "65fd36593c4a5c9c2f17e7e64aeba4f657b75f2c3b3845214d77cb93d1b3aa28"
+      "sha256": "fdc19d11c00319cc62e8778f1faf6bb5d74114d65baeef710f53b7298dedb91a"
     },
     {
       "file": "assets/index-DBTz-orS.css",
@@ -31,15 +31,15 @@
       "sha256": "b11fe06259e833935d20cbfdd29577a3295ade3d9ec2001cc4d36bf69eb64ee5"
     },
     {
-      "file": "assets/main-D0wFY3Jj.js",
-      "bytes": 4853955,
-      "sha256": "eff8fd8b10bf3f78bd50aec045baceb82a79d74e037034f4e7191071f5d81d78"
+      "file": "assets/main-DoNFK7em.js",
+      "bytes": 4856321,
+      "sha256": "5bab8372b1637a65485841e6ec7c327b27bd8ac6e3a447602653b3eab002427b"
     }
   ],
   "runtimeEntryPoints": [
     {
       "kind": "script",
-      "file": "assets/index-CTTJn9E5.js"
+      "file": "assets/index-BNI-aaoq.js"
     },
     {
       "kind": "stylesheet",
@@ -48,7 +48,7 @@
   ],
   "comparison": "quality-review/",
   "platform": "PC keyboard and mouse",
-  "source": "Day-one return-bus echo and lighter transfer",
+  "source": "Day-one weathered inn lantern and final fade",
   "collaboratorBackground": {
     "sourceRevision": "bcd602c6",
     "assets": [
@@ -124,7 +124,7 @@
       }
     ]
   },
-  "sourceCommit": "b295e035b6a036a7d91734d2a8d497e52fd4e84a",
+  "sourceCommit": "679fada44cbeeb9aca53c51d7af4861b2d0ee674",
   "collaboratorAsset": {
     "file": "assets/collab-refresh-20261210/refresh.glb.gz",
     "bytes": 2107523,
