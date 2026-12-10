@@ -1,13 +1,13 @@
 {
-  "id": "day1-polish-r5-20261210",
+  "id": "day1-polish-r6-20261210",
   "deployment_status": "validated-for-publication",
-  "game_url": "https://dolphin0224-game.github.io/mou-nidoto-village-mock/?v=day1-polish-r5-20261210",
-  "chapter_url": "https://dolphin0224-game.github.io/mou-nidoto-village-mock/?v=day1-polish-r5-20261210&chapter=night-return",
+  "game_url": "https://dolphin0224-game.github.io/mou-nidoto-village-mock/?v=day1-polish-r6-20261210",
+  "chapter_url": "https://dolphin0224-game.github.io/mou-nidoto-village-mock/?v=day1-polish-r6-20261210&chapter=night-return",
   "changes": [
-    "廃村で玄関の提灯が裂け、被弾後は葵の顔と手に寄る。空席の再演と軽量転送も継承。共同背景の原本・平時ポスプロは同じ。"
+    "洞窟口の左へ順に光を置き、洞窟側へ入り込んだ際にも戻り道が分かるようにした。廃村の提灯、失神、空席の再演、軽量転送も継承。"
   ],
   "verification": [
-    "本番ビルド、714自動テスト、PCの通常入力で無人の宿から見晴らし地点、被弾とバス回帰、下車後の歩行を確認。"
+    "本番ビルド、715自動テスト、PCとタッチ相当で洞窟側から祠へ歩いて戻り、祠に触れて廃村へ進むことを確認。"
   ],
   "unresolved": [
     "iPhone実機、本編全アソビ、初見プレイヤーによる全編評価は未確認。100点は未達。"

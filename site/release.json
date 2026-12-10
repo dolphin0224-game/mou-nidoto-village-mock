@@ -1,45 +1,45 @@
 {
-  "id": "day1-polish-r5-20261210",
-  "builtAt": "2026-12-10T05:51:25.201Z",
+  "id": "day1-polish-r6-20261210",
+  "builtAt": "2026-12-10T06:05:30.743Z",
   "runtimeSchemaVersion": 2,
   "runtimeBundle": {
-    "file": "assets/index-BNI-aaoq.js",
+    "file": "assets/index-Pg2BspNY.js",
     "bytes": 18569,
-    "sha256": "fdc19d11c00319cc62e8778f1faf6bb5d74114d65baeef710f53b7298dedb91a"
+    "sha256": "83c5ef729640839b79d5587cef8e86453d465afffb04c7971708ae8b14490e4a"
   },
   "runtimeBundles": [
     {
-      "file": "assets/index-BNI-aaoq.js",
+      "file": "assets/index-Pg2BspNY.js",
       "bytes": 18569,
-      "sha256": "fdc19d11c00319cc62e8778f1faf6bb5d74114d65baeef710f53b7298dedb91a"
+      "sha256": "83c5ef729640839b79d5587cef8e86453d465afffb04c7971708ae8b14490e4a"
     },
     {
-      "file": "assets/main-DoNFK7em.js",
-      "bytes": 4856321,
-      "sha256": "5bab8372b1637a65485841e6ec7c327b27bd8ac6e3a447602653b3eab002427b"
+      "file": "assets/main-maLlzzQL.js",
+      "bytes": 4856744,
+      "sha256": "e3aab811366d746ac10f919f70d9d4777a4d660a63cdc05b50209bdad1d0c158"
     }
   ],
   "runtimeAssets": [
-    {
-      "file": "assets/index-BNI-aaoq.js",
-      "bytes": 18569,
-      "sha256": "fdc19d11c00319cc62e8778f1faf6bb5d74114d65baeef710f53b7298dedb91a"
-    },
     {
       "file": "assets/index-DBTz-orS.css",
       "bytes": 20552,
       "sha256": "b11fe06259e833935d20cbfdd29577a3295ade3d9ec2001cc4d36bf69eb64ee5"
     },
     {
-      "file": "assets/main-DoNFK7em.js",
-      "bytes": 4856321,
-      "sha256": "5bab8372b1637a65485841e6ec7c327b27bd8ac6e3a447602653b3eab002427b"
+      "file": "assets/index-Pg2BspNY.js",
+      "bytes": 18569,
+      "sha256": "83c5ef729640839b79d5587cef8e86453d465afffb04c7971708ae8b14490e4a"
+    },
+    {
+      "file": "assets/main-maLlzzQL.js",
+      "bytes": 4856744,
+      "sha256": "e3aab811366d746ac10f919f70d9d4777a4d660a63cdc05b50209bdad1d0c158"
     }
   ],
   "runtimeEntryPoints": [
     {
       "kind": "script",
-      "file": "assets/index-BNI-aaoq.js"
+      "file": "assets/index-Pg2BspNY.js"
     },
     {
       "kind": "stylesheet",
@@ -48,7 +48,7 @@
   ],
   "comparison": "quality-review/",
   "platform": "PC keyboard and mouse",
-  "source": "Day-one weathered inn lantern and final fade",
+  "source": "Day-one shrine approach recovery",
   "collaboratorBackground": {
     "sourceRevision": "bcd602c6",
     "assets": [
@@ -124,7 +124,7 @@
       }
     ]
   },
-  "sourceCommit": "679fada44cbeeb9aca53c51d7af4861b2d0ee674",
+  "sourceCommit": "ab4a2e4766ecd743c55e61e77c14e80d3e47bef2",
   "collaboratorAsset": {
     "file": "assets/collab-refresh-20261210/refresh.glb.gz",
     "bytes": 2107523,
