@@ -1,45 +1,45 @@
 {
-  "id": "day1-polish-r6-20261210",
-  "builtAt": "2026-12-10T06:05:30.743Z",
+  "id": "day1-polish-r7-20261210",
+  "builtAt": "2026-12-10T06:17:51.834Z",
   "runtimeSchemaVersion": 2,
   "runtimeBundle": {
-    "file": "assets/index-Pg2BspNY.js",
+    "file": "assets/index-CeSZQzLW.js",
     "bytes": 18569,
-    "sha256": "83c5ef729640839b79d5587cef8e86453d465afffb04c7971708ae8b14490e4a"
+    "sha256": "c362a0604b3a4e991650d2727422e6eacc6d442cc4b45b1fea160d6518396f57"
   },
   "runtimeBundles": [
     {
-      "file": "assets/index-Pg2BspNY.js",
+      "file": "assets/index-CeSZQzLW.js",
       "bytes": 18569,
-      "sha256": "83c5ef729640839b79d5587cef8e86453d465afffb04c7971708ae8b14490e4a"
+      "sha256": "c362a0604b3a4e991650d2727422e6eacc6d442cc4b45b1fea160d6518396f57"
     },
     {
-      "file": "assets/main-maLlzzQL.js",
-      "bytes": 4856744,
-      "sha256": "e3aab811366d746ac10f919f70d9d4777a4d660a63cdc05b50209bdad1d0c158"
+      "file": "assets/main-PnQro46n.js",
+      "bytes": 4856768,
+      "sha256": "f4e9dc2de40d3825a38e14f5b0d75237bc83f29bd6db9cc19c3e42b9081cbcce"
     }
   ],
   "runtimeAssets": [
+    {
+      "file": "assets/index-CeSZQzLW.js",
+      "bytes": 18569,
+      "sha256": "c362a0604b3a4e991650d2727422e6eacc6d442cc4b45b1fea160d6518396f57"
+    },
     {
       "file": "assets/index-DBTz-orS.css",
       "bytes": 20552,
       "sha256": "b11fe06259e833935d20cbfdd29577a3295ade3d9ec2001cc4d36bf69eb64ee5"
     },
     {
-      "file": "assets/index-Pg2BspNY.js",
-      "bytes": 18569,
-      "sha256": "83c5ef729640839b79d5587cef8e86453d465afffb04c7971708ae8b14490e4a"
-    },
-    {
-      "file": "assets/main-maLlzzQL.js",
-      "bytes": 4856744,
-      "sha256": "e3aab811366d746ac10f919f70d9d4777a4d660a63cdc05b50209bdad1d0c158"
+      "file": "assets/main-PnQro46n.js",
+      "bytes": 4856768,
+      "sha256": "f4e9dc2de40d3825a38e14f5b0d75237bc83f29bd6db9cc19c3e42b9081cbcce"
     }
   ],
   "runtimeEntryPoints": [
     {
       "kind": "script",
-      "file": "assets/index-Pg2BspNY.js"
+      "file": "assets/index-CeSZQzLW.js"
     },
     {
       "kind": "stylesheet",
@@ -48,7 +48,7 @@
   ],
   "comparison": "quality-review/",
   "platform": "PC keyboard and mouse",
-  "source": "Day-one shrine approach recovery",
+  "source": "Day-one ruined inn interaction clarity",
   "collaboratorBackground": {
     "sourceRevision": "bcd602c6",
     "assets": [
@@ -124,7 +124,7 @@
       }
     ]
   },
-  "sourceCommit": "ab4a2e4766ecd743c55e61e77c14e80d3e47bef2",
+  "sourceCommit": "7a4415c36e98c8a2eb8e07174fbaff7c29a36a1a",
   "collaboratorAsset": {
     "file": "assets/collab-refresh-20261210/refresh.glb.gz",
     "bytes": 2107523,
