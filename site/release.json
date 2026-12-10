@@ -1,29 +1,29 @@
 {
-  "id": "day1-polish-20261210",
-  "builtAt": "2026-12-10T04:40:42.000Z",
+  "id": "day1-polish-r2-20261210",
+  "builtAt": "2026-12-10T05:06:51.371Z",
   "runtimeSchemaVersion": 2,
   "runtimeBundle": {
-    "file": "assets/index-BbcCk4ZJ.js",
+    "file": "assets/index-Bq4glMWD.js",
     "bytes": 18569,
-    "sha256": "9748d253e12141b8f906ccda1810fb73350725f507b91f22e2d966d9e09f2f32"
+    "sha256": "dea6668deef6a78599fe34336eece490e6b9b15517179e1923d781d966b55725"
   },
   "runtimeBundles": [
     {
-      "file": "assets/index-BbcCk4ZJ.js",
+      "file": "assets/index-Bq4glMWD.js",
       "bytes": 18569,
-      "sha256": "9748d253e12141b8f906ccda1810fb73350725f507b91f22e2d966d9e09f2f32"
+      "sha256": "dea6668deef6a78599fe34336eece490e6b9b15517179e1923d781d966b55725"
     },
     {
-      "file": "assets/main-5X6Ckwlk.js",
-      "bytes": 4784140,
-      "sha256": "8cde57be1cdc2b6c6f2a5c9c830c54ca9d10a9ede75f00396c0bfe7308612d59"
+      "file": "assets/main-BOCKw3d3.js",
+      "bytes": 4789938,
+      "sha256": "4e054239dcddc739a44d3f10cda17c6b8c80300eb4503017b412a315cacc6b19"
     }
   ],
   "runtimeAssets": [
     {
-      "file": "assets/index-BbcCk4ZJ.js",
+      "file": "assets/index-Bq4glMWD.js",
       "bytes": 18569,
-      "sha256": "9748d253e12141b8f906ccda1810fb73350725f507b91f22e2d966d9e09f2f32"
+      "sha256": "dea6668deef6a78599fe34336eece490e6b9b15517179e1923d781d966b55725"
     },
     {
       "file": "assets/index-DBTz-orS.css",
@@ -31,15 +31,15 @@
       "sha256": "b11fe06259e833935d20cbfdd29577a3295ade3d9ec2001cc4d36bf69eb64ee5"
     },
     {
-      "file": "assets/main-5X6Ckwlk.js",
-      "bytes": 4784140,
-      "sha256": "8cde57be1cdc2b6c6f2a5c9c830c54ca9d10a9ede75f00396c0bfe7308612d59"
+      "file": "assets/main-BOCKw3d3.js",
+      "bytes": 4789938,
+      "sha256": "4e054239dcddc739a44d3f10cda17c6b8c80300eb4503017b412a315cacc6b19"
     }
   ],
   "runtimeEntryPoints": [
     {
       "kind": "script",
-      "file": "assets/index-BbcCk4ZJ.js"
+      "file": "assets/index-Bq4glMWD.js"
     },
     {
       "kind": "stylesheet",
@@ -48,7 +48,7 @@
   ],
   "comparison": "quality-review/",
   "platform": "PC keyboard and mouse",
-  "source": "Day-one night sequence, original iris scene and input polish",
+  "source": "Day-one supper and ruined guest room",
   "collaboratorBackground": {
     "sourceRevision": "bcd602c6",
     "assets": [
@@ -124,7 +124,7 @@
       }
     ]
   },
-  "sourceCommit": "a3511b0f5bcc2533172e24e82bc852c1cd444458",
+  "sourceCommit": "c30970155bb63d63b9f8ed19d1e50ea4b44fb9f7",
   "collaboratorAsset": {
     "file": "assets/collab-refresh-20261210/refresh.glb.gz",
     "bytes": 2107523,
