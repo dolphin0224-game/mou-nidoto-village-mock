@@ -1,29 +1,29 @@
 {
-  "id": "day1-polish-r2-20261210",
-  "builtAt": "2026-12-10T05:06:51.371Z",
+  "id": "day1-polish-r3-20261210",
+  "builtAt": "2026-12-10T05:29:21.518Z",
   "runtimeSchemaVersion": 2,
   "runtimeBundle": {
-    "file": "assets/index-Bq4glMWD.js",
+    "file": "assets/index-D94rhdvi.js",
     "bytes": 18569,
-    "sha256": "dea6668deef6a78599fe34336eece490e6b9b15517179e1923d781d966b55725"
+    "sha256": "ab4303ea1ad227baf37a6d493f7e0070d3ec5cfec5e5082c3cd4dbe1222ca6f6"
   },
   "runtimeBundles": [
     {
-      "file": "assets/index-Bq4glMWD.js",
+      "file": "assets/index-D94rhdvi.js",
       "bytes": 18569,
-      "sha256": "dea6668deef6a78599fe34336eece490e6b9b15517179e1923d781d966b55725"
+      "sha256": "ab4303ea1ad227baf37a6d493f7e0070d3ec5cfec5e5082c3cd4dbe1222ca6f6"
     },
     {
-      "file": "assets/main-BOCKw3d3.js",
-      "bytes": 4789938,
-      "sha256": "4e054239dcddc739a44d3f10cda17c6b8c80300eb4503017b412a315cacc6b19"
+      "file": "assets/main-D27vJR7_.js",
+      "bytes": 4848082,
+      "sha256": "1981eeab7a5814b852d587b1d10a377f30f2faf5259e8d8c67d4f7e57df30918"
     }
   ],
   "runtimeAssets": [
     {
-      "file": "assets/index-Bq4glMWD.js",
+      "file": "assets/index-D94rhdvi.js",
       "bytes": 18569,
-      "sha256": "dea6668deef6a78599fe34336eece490e6b9b15517179e1923d781d966b55725"
+      "sha256": "ab4303ea1ad227baf37a6d493f7e0070d3ec5cfec5e5082c3cd4dbe1222ca6f6"
     },
     {
       "file": "assets/index-DBTz-orS.css",
@@ -31,15 +31,15 @@
       "sha256": "b11fe06259e833935d20cbfdd29577a3295ade3d9ec2001cc4d36bf69eb64ee5"
     },
     {
-      "file": "assets/main-BOCKw3d3.js",
-      "bytes": 4789938,
-      "sha256": "4e054239dcddc739a44d3f10cda17c6b8c80300eb4503017b412a315cacc6b19"
+      "file": "assets/main-D27vJR7_.js",
+      "bytes": 4848082,
+      "sha256": "1981eeab7a5814b852d587b1d10a377f30f2faf5259e8d8c67d4f7e57df30918"
     }
   ],
   "runtimeEntryPoints": [
     {
       "kind": "script",
-      "file": "assets/index-Bq4glMWD.js"
+      "file": "assets/index-D94rhdvi.js"
     },
     {
       "kind": "stylesheet",
@@ -48,7 +48,7 @@
   ],
   "comparison": "quality-review/",
   "platform": "PC keyboard and mouse",
-  "source": "Day-one supper and ruined guest room",
+  "source": "Day-one overlook and continuous strike",
   "collaboratorBackground": {
     "sourceRevision": "bcd602c6",
     "assets": [
@@ -124,7 +124,7 @@
       }
     ]
   },
-  "sourceCommit": "c30970155bb63d63b9f8ed19d1e50ea4b44fb9f7",
+  "sourceCommit": "aef7f4be007fd577bc102aad507c294259d2ee4d",
   "collaboratorAsset": {
     "file": "assets/collab-refresh-20261210/refresh.glb.gz",
     "bytes": 2107523,
@@ -173,8 +173,8 @@
     },
     {
       "file": "assets/day1-polish/SOURCES.md",
-      "bytes": 2917,
-      "sha256": "6c0e70881d9f115ae1ca8bdc6ee7519125590e139c0b19dbacf1269b83da6345"
+      "bytes": 3737,
+      "sha256": "efb4d81a6fbe0d51a00743dc521e95d1be44cc7903e6a63ea18bff4aab03972d"
     },
     {
       "file": "assets/day1-polish/supper-crockery.wav",

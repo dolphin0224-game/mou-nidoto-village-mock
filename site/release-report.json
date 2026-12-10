@@ -1,13 +1,13 @@
 {
-  "id": "day1-polish-r2-20261210",
+  "id": "day1-polish-r3-20261210",
   "deployment_status": "validated-for-publication",
-  "game_url": "https://dolphin0224-game.github.io/mou-nidoto-village-mock/?v=day1-polish-r2-20261210",
-  "chapter_url": "https://dolphin0224-game.github.io/mou-nidoto-village-mock/?v=day1-polish-r2-20261210&chapter=night-return",
+  "game_url": "https://dolphin0224-game.github.io/mou-nidoto-village-mock/?v=day1-polish-r3-20261210",
+  "chapter_url": "https://dolphin0224-game.github.io/mou-nidoto-village-mock/?v=day1-polish-r3-20261210&chapter=night-return",
   "changes": [
-    "陽菜の夕食カット、破れた無人客室、一時停止中の専用音響を更新。共同背景・平時ポスプロの実装は同じ。"
+    "宿から高台の眼に自分で近づく操作、眼から被弾への連続演出、葵の倒れ方を更新。共同背景・平時ポスプロの実装は同じ。"
   ],
   "verification": [
-    "本番ビルド、708自動テスト、PCの通常入力で少女から帰りのバスを降りるまで連続通過。"
+    "本番ビルド、711自動テスト、PCの通常入力で無人の宿から見晴らし地点、被弾とバス回帰、下車後の歩行を確認。"
   ],
   "unresolved": [
     "iPhone実機、本編全アソビ、初見プレイヤーによる全編評価は未確認。100点は未達。"

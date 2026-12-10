@@ -21,6 +21,21 @@ Audio is CC0 1.0. The Kenney download was taken from the author's OpenGameArt mi
 - [guitargeorge-2's breathing recording](https://freesound.org/people/guitargeorge-2/sounds/608216/)
 - [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)
 
+## Backward fall
+
+The motion in `src/day1-fall-motion.json` is derived from Quaternius' CC0
+Universal Animation Library, using KinemIQ's CC0 export
+`Death_fall_backwards.glb` and the bind pose from `KinemIQ_Mannequin.glb`.
+Only animation samples ship in the JavaScript bundle. The source mannequin
+and GLB files are development inputs.
+
+Run `node tools/convert-day1-fall.mjs <donor GLB> <mannequin GLB> src/day1-fall-motion.json`.
+The download used here is revision `6a6edb5` of the KinemIQ dataset and the
+GLB ZIP has SHA-256 `64ca5ab4a92c9da079c5e88ca509391b0a58a24ccf2a1307b16e2f0fc6b23ffc`.
+
+- [Quaternius Universal Animation Library](https://quaternius.com/packs/universalanimationlibrary.html)
+- [KinemIQ GLB exports at revision 6a6edb5](https://huggingface.co/datasets/Kinemiq/free-game-animations/tree/6a6edb5)
+
 ## Iris prompt
 
 Create a single square 1024x1024 original CGI flat material texture for the iris surface of a cosmic apparition in a game. Straight-on unlit albedo texture viewed orthographic with no perspective, no lighting, NO centered black pupil; a separate shader will provide the pupil, glint and dark aperture. This is a MATTE iris macro specimen, dark copper brown, desaturated cool pewter fibres interleaved with black-red creases, natural irregular radial weathering like fibres in an iris, striking outer darker limbic ring, vein-like fine details distributed in irregular sections. Central radial origin precisely at (50%,50%), growing organically all the way toward the outer edges with visually continuous opaque background. Squared image filled to borders, with the outer dark ring seen around radius 46% of image width. Apply subtle asymmetry in densities and colors that reads clearly at 60 pixels. Single texture tile. No eye outline, no sclera, no eyelids, no eyebrows, no anatomy beyond this material, no graphic dots, no text or labels, no palette samples, no logo, no reflection nor highlights, no bright neon, no external franchise references. Detailed AAA-style photographed material quality, earthy physical surface. The colors must stay dark and nuanced rather than bright orange.
