@@ -1,16 +1,18 @@
 {
-  "id": "day1-cabin-night-20261210",
+  "id": "day1-lantern-route-20261210",
   "deployment_status": "validated-for-publication",
-  "game_url": "https://dolphin0224-game.github.io/mou-nidoto-village-mock/?v=day1-cabin-night-20261210",
-  "chapter_url": "https://dolphin0224-game.github.io/mou-nidoto-village-mock/?v=day1-cabin-night-20261210&chapter=night-return",
+  "game_url": "https://dolphin0224-game.github.io/mou-nidoto-village-mock/?v=day1-lantern-route-20261210",
+  "chapter_url": "https://dolphin0224-game.github.io/mou-nidoto-village-mock/?v=day1-lantern-route-20261210&chapter=night-return",
   "changes": [
-    "バス内装、陽菜の着座、夜の客室と宿帳、祠で石に触れる動作と葵の息づかい、携帯向け地図と省メモリ起動。"
+    "広場の警告に、少女と葵が見上げて提灯一基が暗くなるカットを追加。既存の寄り道会話を維持。スマホ表示で少女の輪郭が点になる問題と省メモリ画質の起動を改善。"
   ],
   "verification": [
-    "同じローカル模擬4G・省メモリ条件の2回ずつの測定で、起動平均47.68秒から43.09秒。背景リクエスト206件から157件。"
+    "同じローカル模擬4G・省メモリ条件で、画像パックなし43.56・43.81秒、あり42.02・42.05秒。背景リクエスト157件から97件、展開画像28.70MBを維持。",
+    "737自動テスト。本編を新規開始し、凌との寄り道から回帰後の歩行まで同じセーブで通過。"
   ],
   "unresolved": [
-    "スマートフォン実機での連続通しは未確認。"
+    "スマートフォン実機での連続通しは未確認。",
+    "通常画質で廃村の客室や回帰のバスを初めて表示すると大きな停止が残る。"
   ],
   "notification": "not-sent"
 }

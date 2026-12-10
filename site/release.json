@@ -1,45 +1,45 @@
 {
-  "id": "day1-cabin-night-20261210",
-  "builtAt": "2026-12-10T09:12:25.037Z",
+  "id": "day1-lantern-route-20261210",
+  "builtAt": "2026-12-10T09:39:48.572Z",
   "runtimeSchemaVersion": 2,
   "runtimeBundle": {
-    "file": "assets/index-DqnITC5j.js",
+    "file": "assets/index-BRvh66W3.js",
     "bytes": 20008,
-    "sha256": "8faf61d590d37e8a86573133220be8c50076fb9bd530e0c3910dc42cf92a90b8"
+    "sha256": "89e46d7aa8a37995027728a367532e1a448c0aa3cb02d3d4ba0e6a2fa65c7de2"
   },
   "runtimeBundles": [
     {
-      "file": "assets/index-DqnITC5j.js",
+      "file": "assets/index-BRvh66W3.js",
       "bytes": 20008,
-      "sha256": "8faf61d590d37e8a86573133220be8c50076fb9bd530e0c3910dc42cf92a90b8"
+      "sha256": "89e46d7aa8a37995027728a367532e1a448c0aa3cb02d3d4ba0e6a2fa65c7de2"
     },
     {
-      "file": "assets/main-DRUjjajG.js",
-      "bytes": 4911231,
-      "sha256": "ca5a522da051c5fc3d6a2e42d09fd9792cba5adf94f81f854a40b505403e7d49"
+      "file": "assets/main-COGFkFHw.js",
+      "bytes": 4916703,
+      "sha256": "94db15bf2352d8055a257bb2ec4a58cd3f1833f337c561b55424cb36b34c76b8"
     }
   ],
   "runtimeAssets": [
+    {
+      "file": "assets/index-BRvh66W3.js",
+      "bytes": 20008,
+      "sha256": "89e46d7aa8a37995027728a367532e1a448c0aa3cb02d3d4ba0e6a2fa65c7de2"
+    },
     {
       "file": "assets/index-C1N1c5N2.css",
       "bytes": 21785,
       "sha256": "2fa0a87022a859dd5acc18e4fd7f62ef8294e903daef05f2052c2c8052c6d172"
     },
     {
-      "file": "assets/index-DqnITC5j.js",
-      "bytes": 20008,
-      "sha256": "8faf61d590d37e8a86573133220be8c50076fb9bd530e0c3910dc42cf92a90b8"
-    },
-    {
-      "file": "assets/main-DRUjjajG.js",
-      "bytes": 4911231,
-      "sha256": "ca5a522da051c5fc3d6a2e42d09fd9792cba5adf94f81f854a40b505403e7d49"
+      "file": "assets/main-COGFkFHw.js",
+      "bytes": 4916703,
+      "sha256": "94db15bf2352d8055a257bb2ec4a58cd3f1833f337c561b55424cb36b34c76b8"
     }
   ],
   "runtimeEntryPoints": [
     {
       "kind": "script",
-      "file": "assets/index-DqnITC5j.js"
+      "file": "assets/index-BRvh66W3.js"
     },
     {
       "kind": "stylesheet",
@@ -48,7 +48,7 @@
   ],
   "comparison": "quality-review/",
   "platform": "PC keyboard and mouse",
-  "source": "Night chapter staging, compact startup, and cabin upholstery",
+  "source": "Festival warning, mobile outline repairs, and compact asset batching",
   "collaboratorBackground": {
     "sourceRevision": "bcd602c6",
     "assets": [
@@ -124,7 +124,7 @@
       }
     ]
   },
-  "sourceCommit": "1d458ff1778c51517ca3835c2e391f6e1b91708d",
+  "sourceCommit": "f42a39c9ef205b880df5f38774527f4591750596",
   "collaboratorAsset": {
     "file": "assets/collab-refresh-20261210/refresh.glb.gz",
     "bytes": 2107523,
@@ -1421,6 +1421,13 @@
       "file": "assets/original/small-models-6ecd20d70f221823.pack",
       "bytes": 615762,
       "sha256": "6ecd20d70f2218234330b8b493b53ca5d51e7601a56c78cf3d793bd4e2d05b9c"
+    }
+  ],
+  "texturePackAssets": [
+    {
+      "file": "assets/original/textures/compact-256/small-textures-ab9cd9d40e6a5564.pack",
+      "bytes": 437366,
+      "sha256": "ab9cd9d40e6a55643392f24719e629df8f01ef3149b97f8182a7b47c6991491c"
     }
   ]
 }
