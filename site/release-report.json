@@ -1,13 +1,13 @@
 {
-  "id": "day1-polish-r3-20261210",
+  "id": "day1-polish-r4-20261210",
   "deployment_status": "validated-for-publication",
-  "game_url": "https://dolphin0224-game.github.io/mou-nidoto-village-mock/?v=day1-polish-r3-20261210",
-  "chapter_url": "https://dolphin0224-game.github.io/mou-nidoto-village-mock/?v=day1-polish-r3-20261210&chapter=night-return",
+  "game_url": "https://dolphin0224-game.github.io/mou-nidoto-village-mock/?v=day1-polish-r4-20261210",
+  "chapter_url": "https://dolphin0224-game.github.io/mou-nidoto-village-mock/?v=day1-polish-r4-20261210&chapter=night-return",
   "changes": [
-    "宿から高台の眼に自分で近づく操作、眼から被弾への連続演出、葵の倒れ方を更新。共同背景・平時ポスプロの実装は同じ。"
+    "冒頭と回帰後のバスを同じ構図に変更。軽量モードでは元画像の縮小済み派生ファイルで初回転送を削減。共同背景の原本・平時ポスプロは同じ。"
   ],
   "verification": [
-    "本番ビルド、711自動テスト、PCの通常入力で無人の宿から見晴らし地点、被弾とバス回帰、下車後の歩行を確認。"
+    "本番ビルド、713自動テスト、PCの通常入力で無人の宿から見晴らし地点、被弾とバス回帰、下車後の歩行を確認。"
   ],
   "unresolved": [
     "iPhone実機、本編全アソビ、初見プレイヤーによる全編評価は未確認。100点は未達。"
