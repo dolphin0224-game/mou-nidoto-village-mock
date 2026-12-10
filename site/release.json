@@ -1,54 +1,54 @@
 {
-  "id": "ruined-return-20261210",
-  "builtAt": "2026-12-10T07:24:15.290Z",
+  "id": "day1-cloud-startup-20261210",
+  "builtAt": "2026-12-10T07:43:37.515Z",
   "runtimeSchemaVersion": 2,
   "runtimeBundle": {
-    "file": "assets/index-DRx_DAkn.js",
-    "bytes": 18569,
-    "sha256": "a481f1ebfa9f47602c5ecd73431c9045dbb103886c55eea2974949369f4b3697"
+    "file": "assets/index-tMhLmQ9s.js",
+    "bytes": 19652,
+    "sha256": "f7e4a981198868d29f60a4366573983d9c90544bcf59e1025c3b4eb554b5fbe2"
   },
   "runtimeBundles": [
     {
-      "file": "assets/index-DRx_DAkn.js",
-      "bytes": 18569,
-      "sha256": "a481f1ebfa9f47602c5ecd73431c9045dbb103886c55eea2974949369f4b3697"
+      "file": "assets/index-tMhLmQ9s.js",
+      "bytes": 19652,
+      "sha256": "f7e4a981198868d29f60a4366573983d9c90544bcf59e1025c3b4eb554b5fbe2"
     },
     {
-      "file": "assets/main-BwL0GrZE.js",
-      "bytes": 4868777,
-      "sha256": "a1f9647b280ae5a9f3aab7065c538d0dd0c85e897f34d00b8acd43b28428902f"
+      "file": "assets/main-BS9oGEq8.js",
+      "bytes": 4872301,
+      "sha256": "7809383902da04ff7f126d3854587c36267826969f8982fd06f62fd258ff8add"
     }
   ],
   "runtimeAssets": [
     {
-      "file": "assets/index-DBTz-orS.css",
-      "bytes": 20552,
-      "sha256": "b11fe06259e833935d20cbfdd29577a3295ade3d9ec2001cc4d36bf69eb64ee5"
+      "file": "assets/index-DhCl_Dpy.css",
+      "bytes": 20554,
+      "sha256": "1236cb6f8def5891af29b5b6b974f5b04a8c1e2a4aea141e17b0c9afeb15498e"
     },
     {
-      "file": "assets/index-DRx_DAkn.js",
-      "bytes": 18569,
-      "sha256": "a481f1ebfa9f47602c5ecd73431c9045dbb103886c55eea2974949369f4b3697"
+      "file": "assets/index-tMhLmQ9s.js",
+      "bytes": 19652,
+      "sha256": "f7e4a981198868d29f60a4366573983d9c90544bcf59e1025c3b4eb554b5fbe2"
     },
     {
-      "file": "assets/main-BwL0GrZE.js",
-      "bytes": 4868777,
-      "sha256": "a1f9647b280ae5a9f3aab7065c538d0dd0c85e897f34d00b8acd43b28428902f"
+      "file": "assets/main-BS9oGEq8.js",
+      "bytes": 4872301,
+      "sha256": "7809383902da04ff7f126d3854587c36267826969f8982fd06f62fd258ff8add"
     }
   ],
   "runtimeEntryPoints": [
     {
       "kind": "script",
-      "file": "assets/index-DRx_DAkn.js"
+      "file": "assets/index-tMhLmQ9s.js"
     },
     {
       "kind": "stylesheet",
-      "file": "assets/index-DBTz-orS.css"
+      "file": "assets/index-DhCl_Dpy.css"
     }
   ],
   "comparison": "quality-review/",
   "platform": "PC keyboard and mouse",
-  "source": "Ruined village return discoveries and optional pacing",
+  "source": "Cloud-layer apparition, save resume and light profile transfer",
   "collaboratorBackground": {
     "sourceRevision": "bcd602c6",
     "assets": [
@@ -124,7 +124,7 @@
       }
     ]
   },
-  "sourceCommit": "c2ecd16088dbbbd7c6fdb3c350398ebb43e64eee",
+  "sourceCommit": "8c936f3f116c8b1ce7fe3a42c8254803cf10a0ce",
   "collaboratorAsset": {
     "file": "assets/collab-refresh-20261210/refresh.glb.gz",
     "bytes": 2107523,
@@ -184,19 +184,24 @@
   ],
   "lightTextureAssets": [
     {
+      "file": "assets/original/textures/light-512/manifest.json",
+      "bytes": 40109,
+      "sha256": "49953974ba31a69eccb29c6ea91c0928d4df94b0ce750c1f9f93378e07fe3553"
+    },
+    {
       "file": "assets/original/textures/light-512/bark-c5bc3aaea2a3.webp",
       "bytes": 401028,
       "sha256": "7fbc08636097dada2f70a101609dd3384e9908fbd680b53078d1c2e5b48cd1e6"
     },
     {
-      "file": "assets/original/textures/light-512/furniture-0-0acb9bb9b035.webp",
-      "bytes": 305420,
-      "sha256": "b7e3858519e237b753190305ea6aa8247b7776f9418426208544cdf7881dc482"
+      "file": "assets/original/textures/light-512/furniture-0-0acb9bb9b035-q92.webp",
+      "bytes": 47494,
+      "sha256": "830cbd7736ffc2ba5453ff64e8fd2334b8e791ebb40e74f564936443530133c0"
     },
     {
-      "file": "assets/original/textures/light-512/furniture-10-1d0bb17ad181.webp",
-      "bytes": 122068,
-      "sha256": "caac2556803cbf5f9fef012b9a8ad62fdd6c5a24399c2fd8edc58e9f0944a69e"
+      "file": "assets/original/textures/light-512/furniture-10-1d0bb17ad181-q92.webp",
+      "bytes": 14486,
+      "sha256": "544590be4a65b0daae70626ce3b48977a020f3de4ea6d6c6af363ec38e791747"
     },
     {
       "file": "assets/original/textures/light-512/furniture-11-30c368d7916a.webp",
@@ -204,34 +209,34 @@
       "sha256": "f4703baefd7c8c13e094c1c710e53c0d5d599d52290c20546fb16b9c23018c58"
     },
     {
-      "file": "assets/original/textures/light-512/furniture-13-81fb3a1dd00a.webp",
-      "bytes": 197840,
-      "sha256": "beb2021c7e51b36ebdf71f2fadd62eb6be5a2cc2138fcb12149d4bb89f09100e"
+      "file": "assets/original/textures/light-512/furniture-13-81fb3a1dd00a-q92.webp",
+      "bytes": 15630,
+      "sha256": "e63520c9fd948bfabd6511d5c9cc760cd60a13a5a3475a105180e06adf68ee9e"
     },
     {
-      "file": "assets/original/textures/light-512/furniture-15-f75f58b8483f.webp",
-      "bytes": 218926,
-      "sha256": "4bc781797c82db088ff162429f0fbd955c1d391aaab2bc200a52890958eb41e6"
+      "file": "assets/original/textures/light-512/furniture-15-f75f58b8483f-q92.webp",
+      "bytes": 33560,
+      "sha256": "cc757b80fc627de1f17d83c0f83fae43c909afc5d3a81ee2ab5d2197d9ec30a9"
     },
     {
-      "file": "assets/original/textures/light-512/furniture-17-79ad93a0b0e9.webp",
-      "bytes": 233548,
-      "sha256": "bc82aa2a99af7f5ece053758208e8724cedb4d3e5980422387e5118db73f6b16"
+      "file": "assets/original/textures/light-512/furniture-17-79ad93a0b0e9-q92.webp",
+      "bytes": 22682,
+      "sha256": "490e42cb61c8d448d959ef15dec4c23d5eee4bcbcddc0e282255f24f7b5efa2d"
     },
     {
-      "file": "assets/original/textures/light-512/furniture-19-12e882d356ab.webp",
-      "bytes": 80548,
-      "sha256": "4e26526da612b1858105e0099b23cb058d19501112a33f6e40162f14cad6ed1a"
+      "file": "assets/original/textures/light-512/furniture-19-12e882d356ab-q92.webp",
+      "bytes": 9218,
+      "sha256": "a3ac69da6aee181dc468f071d19a30a51f031bfe551fda50c13b82e6bf7443ce"
     },
     {
-      "file": "assets/original/textures/light-512/furniture-2-75d8c081ae7a.webp",
-      "bytes": 209314,
-      "sha256": "610d5f20c1f995f143c4b7af2dc8f79d2ed2b63ebe2cb5e99752758da20ebe2c"
+      "file": "assets/original/textures/light-512/furniture-2-75d8c081ae7a-q92.webp",
+      "bytes": 18886,
+      "sha256": "e35ff05afe398dbfaa47485c4ef7930ee8234091976f826e9106347ee153395b"
     },
     {
-      "file": "assets/original/textures/light-512/furniture-21-0c67f01d4e12.webp",
-      "bytes": 307092,
-      "sha256": "8210229c72322122b55e330df792a19ea82fd482709d50072298e6d230d2201f"
+      "file": "assets/original/textures/light-512/furniture-21-0c67f01d4e12-q92.webp",
+      "bytes": 39440,
+      "sha256": "d954d9dc2469331f815006fa6f53c0c7871cfb9421bbd3c090d77646a8ee175f"
     },
     {
       "file": "assets/original/textures/light-512/furniture-23-aa92efcad2b2.webp",
@@ -239,24 +244,24 @@
       "sha256": "74ba3135643cd090d3d00fd3413c41a3704307014635539c7b10183b905bc857"
     },
     {
-      "file": "assets/original/textures/light-512/furniture-24-0e01480d910b.webp",
-      "bytes": 236272,
-      "sha256": "17ea9c8c71904f37fb9ffe2d2f62b5a1ff0d83b7f8450d16245cbf3cb1c938ef"
+      "file": "assets/original/textures/light-512/furniture-24-0e01480d910b-q92.webp",
+      "bytes": 40252,
+      "sha256": "25d21a70bd830233ad50d61d800763c327a793ac0b921f254f28c9a0e21c15fd"
     },
     {
-      "file": "assets/original/textures/light-512/furniture-26-c9f7178d742f.webp",
-      "bytes": 207382,
-      "sha256": "f560e865075ac7c7e0a3f9aadff130123220d5af031ee2dba7b68b2431c2df94"
+      "file": "assets/original/textures/light-512/furniture-26-c9f7178d742f-q92.webp",
+      "bytes": 17506,
+      "sha256": "836f9ea3c93c90730f131d8bcc009d3f71bde4bdca2fcee37efe960f84c6f6ec"
     },
     {
-      "file": "assets/original/textures/light-512/furniture-4-6f68a02f90f5.webp",
-      "bytes": 112216,
-      "sha256": "a09551c559dcc4c3f916df59a249c3a1ed290b35b1b6bbc7018e99ec3081bd43"
+      "file": "assets/original/textures/light-512/furniture-4-6f68a02f90f5-q92.webp",
+      "bytes": 14724,
+      "sha256": "14f1b46fbcaa2804846580236268fbb5a5e0f492b5d25a1fa0a016fc35e8bec3"
     },
     {
-      "file": "assets/original/textures/light-512/furniture-6-d594c8b3cb7e.webp",
-      "bytes": 220134,
-      "sha256": "22886fdebb9b767cd6875f97b0ec6c2b20d781d62a3b7a5ca375baabbfeb3ec7"
+      "file": "assets/original/textures/light-512/furniture-6-d594c8b3cb7e-q92.webp",
+      "bytes": 22046,
+      "sha256": "f1bec547c2a40db5b3d7ec34b06e58216b827d41e1487c70d5cf3b453b4c5df5"
     },
     {
       "file": "assets/original/textures/light-512/furniture-8-232f131c0cde.webp",
@@ -284,9 +289,9 @@
       "sha256": "ea08cc1a46ed22bc7a0751f0d88b3a4bd6b833bca1e2920b1907fdd70dac492d"
     },
     {
-      "file": "assets/original/textures/light-512/garden-12-9e7899e54107.webp",
-      "bytes": 169158,
-      "sha256": "97701f321167d4e66373c94444ba3adc724e0bc40f08638dc3f8e26716d0978f"
+      "file": "assets/original/textures/light-512/garden-12-9e7899e54107-q92.webp",
+      "bytes": 24220,
+      "sha256": "9f10ffc968e3fbb07acee367e0a8ef8e4ad0f53d623c81d02100430a4ad7a7e7"
     },
     {
       "file": "assets/original/textures/light-512/garden-13-22965822825d.webp",
@@ -314,9 +319,9 @@
       "sha256": "1d50ea3c59ca2396e38f0cc74e097531c29dcabfc162d71661e7630f33799e5c"
     },
     {
-      "file": "assets/original/textures/light-512/garden-18-bf3bcb407a48.webp",
-      "bytes": 236788,
-      "sha256": "6e9b0af841a1c9b6e8b902346b7f2365b8b8e9bb53a511cb6ac055018b3d9e2a"
+      "file": "assets/original/textures/light-512/garden-18-bf3bcb407a48-q92.webp",
+      "bytes": 109324,
+      "sha256": "9c1171b21e4f2593233beb600005f10c690b7be255513816f8a18a8c26d59533"
     },
     {
       "file": "assets/original/textures/light-512/garden-19-504618c153e2.webp",
@@ -354,9 +359,9 @@
       "sha256": "d40dbc1c77ff9a75c75111949c68449e4a42302488e744597262b106e26d5a31"
     },
     {
-      "file": "assets/original/textures/light-512/garden-8-8d0e130bb0bb.webp",
-      "bytes": 162440,
-      "sha256": "1758ea204f96f501aa8d380abe2aeb855afe0cf5aef428bd48c006fd17e2a35d"
+      "file": "assets/original/textures/light-512/garden-8-8d0e130bb0bb-q92.webp",
+      "bytes": 21872,
+      "sha256": "f2e76435e83fa8afb86da8fd5e1a04bfef5bafbe92e0e005abb999cb0e0ff30e"
     },
     {
       "file": "assets/original/textures/light-512/garden-9-786572f093dc.webp",
@@ -364,9 +369,9 @@
       "sha256": "da605a4874451ad2339b1763da0514356965c337e54fe07a83c7b5b7aec85d4b"
     },
     {
-      "file": "assets/original/textures/light-512/lodge-0-32c906a5a813.webp",
-      "bytes": 325566,
-      "sha256": "bc792b87ed8d293f6fe67c2455ce9c13a028824b9d575739a2d8839376138bba"
+      "file": "assets/original/textures/light-512/lodge-0-32c906a5a813-q92.webp",
+      "bytes": 66292,
+      "sha256": "84b82c4173d2b199b0e014fc6cce634ebe4c89e5ffae2611ccf6ce2f77de1ddf"
     },
     {
       "file": "assets/original/textures/light-512/lodge-1-fa6a7ca6e216.webp",
@@ -374,19 +379,14 @@
       "sha256": "3304e04fa52eee166de353bf7542d2155de31ef44374d1950a5d4e163579702c"
     },
     {
-      "file": "assets/original/textures/light-512/lodge-2-d2531728ef81.webp",
-      "bytes": 303030,
-      "sha256": "b17106c2ca7b58cb62eae60f2b7076c0b485e5da0b18e842b0f3aedadb373611"
+      "file": "assets/original/textures/light-512/lodge-2-d2531728ef81-q92.webp",
+      "bytes": 24618,
+      "sha256": "1d491293f77fe64211e01768fb9378a70591628b0e7c0c08633ff61d8ffcc66f"
     },
     {
-      "file": "assets/original/textures/light-512/manifest.json",
-      "bytes": 39913,
-      "sha256": "638dc35b1897248853b137bf568e74cf33df015c203e5b2767414c1f85068668"
-    },
-    {
-      "file": "assets/original/textures/light-512/owned-bridge-color-63f6b773b812.webp",
-      "bytes": 318154,
-      "sha256": "59d7eacd21679fd6a4b35fb33eae7e6aaf46d9108bc8417744464cbebe9f9bee"
+      "file": "assets/original/textures/light-512/owned-bridge-color-63f6b773b812-q92.webp",
+      "bytes": 68202,
+      "sha256": "3930b1c0fe1a0db750df12d1df5264c3f69db5e061ac6ab32d355304899e8a70"
     },
     {
       "file": "assets/original/textures/light-512/owned-bridge-normal-f340523348e7.webp",
@@ -404,9 +404,9 @@
       "sha256": "8111d52ad449a10d220092fd778f9b7f6207d9ed56331164d424517cd8e9a27f"
     },
     {
-      "file": "assets/original/textures/light-512/prop-0-b6d02947eade.webp",
-      "bytes": 157816,
-      "sha256": "74b28fd663003eb1f08eeeafe192180c4dfaf0de3d3a88341cf9c9011a26e1fc"
+      "file": "assets/original/textures/light-512/prop-0-b6d02947eade-q92.webp",
+      "bytes": 45386,
+      "sha256": "8c9457b78707f102457f034ea0ca76e83aa47f4d1ce4506df1742cca85560178"
     },
     {
       "file": "assets/original/textures/light-512/prop-4-07af06d05a23.webp",
@@ -489,29 +489,29 @@
       "sha256": "3c21518ee262d9d56f9c63ae6f6f3790ce6a3037c8f2add505b8f7191d27119b"
     },
     {
-      "file": "assets/original/textures/light-512/tex-100-c53396492593.webp",
-      "bytes": 219046,
-      "sha256": "a1a10badc422ca4c5a7f8f2d4b390aef02037ea420e8cb6060613d608fdae69a"
+      "file": "assets/original/textures/light-512/tex-100-c53396492593-q92.webp",
+      "bytes": 15872,
+      "sha256": "a918f9b20bfcafa1c7ba1bb08b2845710b90005a23e7cf521f08f938764740fa"
     },
     {
-      "file": "assets/original/textures/light-512/tex-102-fe1e25d85a87.webp",
-      "bytes": 209518,
-      "sha256": "355f7bd3bdba2a598bf585798c3efba984d4c07c245bc8f8d6ed82d41d443f3c"
+      "file": "assets/original/textures/light-512/tex-102-fe1e25d85a87-q92.webp",
+      "bytes": 12666,
+      "sha256": "d9a8297f5290808a750a19e1321b2735d79842a0d2f615b1c0354fe1ec09804d"
     },
     {
-      "file": "assets/original/textures/light-512/tex-104-5f0fc631ba78.webp",
-      "bytes": 211012,
-      "sha256": "86c3edfc6765950889a871567673a9e9722bc3cb0c984d4ea75e5c958b4257d0"
+      "file": "assets/original/textures/light-512/tex-104-5f0fc631ba78-q92.webp",
+      "bytes": 11774,
+      "sha256": "e4ad925cb8b41fee02d4ac14d4ab18108148414f45cecbfc94d35efebf9242c5"
     },
     {
-      "file": "assets/original/textures/light-512/tex-105-c9f7178d742f.webp",
-      "bytes": 207382,
-      "sha256": "f560e865075ac7c7e0a3f9aadff130123220d5af031ee2dba7b68b2431c2df94"
+      "file": "assets/original/textures/light-512/tex-105-c9f7178d742f-q92.webp",
+      "bytes": 17506,
+      "sha256": "836f9ea3c93c90730f131d8bcc009d3f71bde4bdca2fcee37efe960f84c6f6ec"
     },
     {
-      "file": "assets/original/textures/light-512/tex-107-12e882d356ab.webp",
-      "bytes": 80548,
-      "sha256": "4e26526da612b1858105e0099b23cb058d19501112a33f6e40162f14cad6ed1a"
+      "file": "assets/original/textures/light-512/tex-107-12e882d356ab-q92.webp",
+      "bytes": 9218,
+      "sha256": "a3ac69da6aee181dc468f071d19a30a51f031bfe551fda50c13b82e6bf7443ce"
     },
     {
       "file": "assets/original/textures/light-512/tex-11-19d2f1dff064.webp",
@@ -534,44 +534,44 @@
       "sha256": "c5d02c62045b5dafbe8dad4a8922bbab01ac3cccb30c658509c31054bf2e38d5"
     },
     {
-      "file": "assets/original/textures/light-512/tex-16-815326c5ca58.webp",
-      "bytes": 239996,
-      "sha256": "efab59e51c816976c86097064f3c13b041dc64e0bbef0bdc580718386a22e20c"
+      "file": "assets/original/textures/light-512/tex-16-815326c5ca58-q92.webp",
+      "bytes": 9790,
+      "sha256": "7ab559d831e36ccd80e26e0a9b14543d0e7ee43715cd7d91d84ca94ec4a4c114"
     },
     {
-      "file": "assets/original/textures/light-512/tex-17-d2531728ef81.webp",
-      "bytes": 303030,
-      "sha256": "b17106c2ca7b58cb62eae60f2b7076c0b485e5da0b18e842b0f3aedadb373611"
+      "file": "assets/original/textures/light-512/tex-17-d2531728ef81-q92.webp",
+      "bytes": 24618,
+      "sha256": "1d491293f77fe64211e01768fb9378a70591628b0e7c0c08633ff61d8ffcc66f"
     },
     {
-      "file": "assets/original/textures/light-512/tex-18-fcb2c23665de.webp",
-      "bytes": 161366,
-      "sha256": "19410653f51921dcaad6a530837d75e37e0040862ccbc63f44d02610c2209c32"
+      "file": "assets/original/textures/light-512/tex-18-fcb2c23665de-q92.webp",
+      "bytes": 7998,
+      "sha256": "2926b79e8f292b57f82e9a34c6895ffbba0e73305d8f0944db8623750b00e887"
     },
     {
-      "file": "assets/original/textures/light-512/tex-19-2817b254897a.webp",
-      "bytes": 342694,
-      "sha256": "a0c0e37cfc681c2149fa461a83535a7597bdfbd2d97fcb834d78e028274ced03"
+      "file": "assets/original/textures/light-512/tex-19-2817b254897a-q92.webp",
+      "bytes": 34704,
+      "sha256": "f45ac4bff0432c2547af3c2f96bd78f8d5957eea8a1543d2265fbbb9fdbe02a7"
     },
     {
-      "file": "assets/original/textures/light-512/tex-20-e35992ce859c.webp",
-      "bytes": 318960,
-      "sha256": "381e8faaa5d31b8e2f9997745f220d18a188083f5a4dd74f835b94bdf7c8730e"
+      "file": "assets/original/textures/light-512/tex-20-e35992ce859c-q92.webp",
+      "bytes": 57548,
+      "sha256": "c71cb00cdc36175512fc9a7a45a6e854a0f2185eb7b81ada8bf67779807d0451"
     },
     {
-      "file": "assets/original/textures/light-512/tex-22-0c67f01d4e12.webp",
-      "bytes": 307092,
-      "sha256": "8210229c72322122b55e330df792a19ea82fd482709d50072298e6d230d2201f"
+      "file": "assets/original/textures/light-512/tex-22-0c67f01d4e12-q92.webp",
+      "bytes": 39440,
+      "sha256": "d954d9dc2469331f815006fa6f53c0c7871cfb9421bbd3c090d77646a8ee175f"
     },
     {
-      "file": "assets/original/textures/light-512/tex-24-954e7ee32631.webp",
-      "bytes": 174660,
-      "sha256": "19cb23a303fca744ea1d0c0a60fba14f809186deab73e2347a176a61037e2eec"
+      "file": "assets/original/textures/light-512/tex-24-954e7ee32631-q92.webp",
+      "bytes": 8338,
+      "sha256": "e6fa45fe65d720737746c962dda463307e33cbd346467a4012bd98b955edbcf1"
     },
     {
-      "file": "assets/original/textures/light-512/tex-30-81fb3a1dd00a.webp",
-      "bytes": 197840,
-      "sha256": "beb2021c7e51b36ebdf71f2fadd62eb6be5a2cc2138fcb12149d4bb89f09100e"
+      "file": "assets/original/textures/light-512/tex-30-81fb3a1dd00a-q92.webp",
+      "bytes": 15630,
+      "sha256": "e63520c9fd948bfabd6511d5c9cc760cd60a13a5a3475a105180e06adf68ee9e"
     },
     {
       "file": "assets/original/textures/light-512/tex-34-07af06d05a23.webp",
@@ -579,19 +579,19 @@
       "sha256": "d32c671a08161bdbfdf9d3bfe7eb36b7987e0832d8da0a389262ee7b660baefb"
     },
     {
-      "file": "assets/original/textures/light-512/tex-36-1d0bb17ad181.webp",
-      "bytes": 122068,
-      "sha256": "caac2556803cbf5f9fef012b9a8ad62fdd6c5a24399c2fd8edc58e9f0944a69e"
+      "file": "assets/original/textures/light-512/tex-36-1d0bb17ad181-q92.webp",
+      "bytes": 14486,
+      "sha256": "544590be4a65b0daae70626ce3b48977a020f3de4ea6d6c6af363ec38e791747"
     },
     {
-      "file": "assets/original/textures/light-512/tex-37-0acb9bb9b035.webp",
-      "bytes": 305420,
-      "sha256": "b7e3858519e237b753190305ea6aa8247b7776f9418426208544cdf7881dc482"
+      "file": "assets/original/textures/light-512/tex-37-0acb9bb9b035-q92.webp",
+      "bytes": 47494,
+      "sha256": "830cbd7736ffc2ba5453ff64e8fd2334b8e791ebb40e74f564936443530133c0"
     },
     {
-      "file": "assets/original/textures/light-512/tex-39-b4f9ddd902c5.webp",
-      "bytes": 333466,
-      "sha256": "2fb7cf6f1a6e8514d39831e22f5dc059ec20a275f96e343650001f4280b3926d"
+      "file": "assets/original/textures/light-512/tex-39-b4f9ddd902c5-q92.webp",
+      "bytes": 67066,
+      "sha256": "85ecb4e8977b7fe30812ea32ca3fa2fa22cc540844b6cf4b3b3d31fd6ab8beb7"
     },
     {
       "file": "assets/original/textures/light-512/tex-4-f6f4f4a3af58.webp",
@@ -599,19 +599,19 @@
       "sha256": "d6795508552107ee69004f4498270343d02f7e1a59cba5e35c545cdb8e343258"
     },
     {
-      "file": "assets/original/textures/light-512/tex-41-6d0712ab6219.webp",
-      "bytes": 316732,
-      "sha256": "468188ef9073ab7b0df6130c1b6d019c008007baeb8c89bfb9237f51d66b8661"
+      "file": "assets/original/textures/light-512/tex-41-6d0712ab6219-q92.webp",
+      "bytes": 59172,
+      "sha256": "529d3e8003c369d78b8885f844c2944bfcd887b53136d5ccc6ba0ac31c35c1f4"
     },
     {
-      "file": "assets/original/textures/light-512/tex-43-fd3f18a57c4a.webp",
-      "bytes": 178446,
-      "sha256": "918646a35a6896047a573cafb36a5939742600ea2ca5827f1e17b08b4c87b468"
+      "file": "assets/original/textures/light-512/tex-43-fd3f18a57c4a-q92.webp",
+      "bytes": 9828,
+      "sha256": "14b2aa15918612919cb975c31824da042c63623971767c6d19692e64bc532d92"
     },
     {
-      "file": "assets/original/textures/light-512/tex-45-3c461fb815b6.webp",
-      "bytes": 312060,
-      "sha256": "6c769beabe2d2d9e8cfe9899eab99fcc0a0a29d1e01a325e053979a75781eebd"
+      "file": "assets/original/textures/light-512/tex-45-3c461fb815b6-q92.webp",
+      "bytes": 49780,
+      "sha256": "df0feb0917e14f045c3dcbf9ec5a6085dac3df91fb1db2e23a4a4d04e852d86d"
     },
     {
       "file": "assets/original/textures/light-512/tex-47-590ebb10999a.webp",
@@ -629,9 +629,9 @@
       "sha256": "5f2ca47c9fb5c359e5169cdbced07e2b5bce6e497ef0a021d1d843652658dd1b"
     },
     {
-      "file": "assets/original/textures/light-512/tex-50-420b84a4c925.webp",
-      "bytes": 110088,
-      "sha256": "b4481b1b64fd2bfedc48778d6807b911b787cef833fec9d38edbb7950c7c987f"
+      "file": "assets/original/textures/light-512/tex-50-420b84a4c925-q92.webp",
+      "bytes": 30218,
+      "sha256": "ad4be1c1b8b73d9309aa62cfd09808d69a5b25fb55285c73757f1cb7033c5cb2"
     },
     {
       "file": "assets/original/textures/light-512/tex-52-df189d600d23.webp",
@@ -639,24 +639,24 @@
       "sha256": "d87c204dacf76f19aa93fbb667603e06a76fcb0b14dc32f54ffaf541f6681ca5"
     },
     {
-      "file": "assets/original/textures/light-512/tex-53-b6d02947eade.webp",
-      "bytes": 157816,
-      "sha256": "74b28fd663003eb1f08eeeafe192180c4dfaf0de3d3a88341cf9c9011a26e1fc"
+      "file": "assets/original/textures/light-512/tex-53-b6d02947eade-q92.webp",
+      "bytes": 45386,
+      "sha256": "8c9457b78707f102457f034ea0ca76e83aa47f4d1ce4506df1742cca85560178"
     },
     {
-      "file": "assets/original/textures/light-512/tex-55-f0ee80619e48.webp",
-      "bytes": 286382,
-      "sha256": "356c42f1b47746a69b0a58f11a78422a589d4d198350a393b0c597519f1572ee"
+      "file": "assets/original/textures/light-512/tex-55-f0ee80619e48-q92.webp",
+      "bytes": 36098,
+      "sha256": "b161236f92d84a865e8695c7445d846e8077e5023d702d85922ea8ddffa4e5e2"
     },
     {
-      "file": "assets/original/textures/light-512/tex-56-eb0225395455.webp",
-      "bytes": 286640,
-      "sha256": "4b54d042687b5f3940f4bd0d6e8b14191b7fb37799c69e3394a41de7faa5d050"
+      "file": "assets/original/textures/light-512/tex-56-eb0225395455-q92.webp",
+      "bytes": 37804,
+      "sha256": "b2a8c550fe60c6b63d994047c4269bacf1625506b00391ed71bac38a020298ee"
     },
     {
-      "file": "assets/original/textures/light-512/tex-57-f75f58b8483f.webp",
-      "bytes": 218926,
-      "sha256": "4bc781797c82db088ff162429f0fbd955c1d391aaab2bc200a52890958eb41e6"
+      "file": "assets/original/textures/light-512/tex-57-f75f58b8483f-q92.webp",
+      "bytes": 33560,
+      "sha256": "cc757b80fc627de1f17d83c0f83fae43c909afc5d3a81ee2ab5d2197d9ec30a9"
     },
     {
       "file": "assets/original/textures/light-512/tex-59-30c368d7916a.webp",
@@ -664,44 +664,44 @@
       "sha256": "f4703baefd7c8c13e094c1c710e53c0d5d599d52290c20546fb16b9c23018c58"
     },
     {
-      "file": "assets/original/textures/light-512/tex-61-79ad93a0b0e9.webp",
-      "bytes": 233548,
-      "sha256": "bc82aa2a99af7f5ece053758208e8724cedb4d3e5980422387e5118db73f6b16"
+      "file": "assets/original/textures/light-512/tex-61-79ad93a0b0e9-q92.webp",
+      "bytes": 22682,
+      "sha256": "490e42cb61c8d448d959ef15dec4c23d5eee4bcbcddc0e282255f24f7b5efa2d"
     },
     {
-      "file": "assets/original/textures/light-512/tex-63-6d66320aeea0.webp",
-      "bytes": 303950,
-      "sha256": "9fc4cb03867fced37c9a5c8432286f22e45501968491f2b02857bddc6df0a025"
+      "file": "assets/original/textures/light-512/tex-63-6d66320aeea0-q92.webp",
+      "bytes": 38210,
+      "sha256": "583b26adc4d865a613673d13080e4fd7db5a44dd3de4227ea92aeca9385dad01"
     },
     {
-      "file": "assets/original/textures/light-512/tex-64-5051e2a66ed6.webp",
-      "bytes": 190404,
-      "sha256": "470dd656a1aecc76afd822599ec22c7331e403736e730b686beb8b7eef39fd74"
+      "file": "assets/original/textures/light-512/tex-64-5051e2a66ed6-q92.webp",
+      "bytes": 26690,
+      "sha256": "8d3706c4b31a5e20dc5d3ce465a5535d3145119d60702d2df72d7e3cd723b4a9"
     },
     {
-      "file": "assets/original/textures/light-512/tex-66-797ee99492fa.webp",
-      "bytes": 195524,
-      "sha256": "b435b07fdbbd3b5d38d5dfbd6494ff5d9488817bac8d699756e6f41f108553bb"
+      "file": "assets/original/textures/light-512/tex-66-797ee99492fa-q92.webp",
+      "bytes": 27954,
+      "sha256": "0b71057036565df01738e90799b185383d410377d335dc6bcd82c50cb5fce042"
     },
     {
-      "file": "assets/original/textures/light-512/tex-67-6f68a02f90f5.webp",
-      "bytes": 112216,
-      "sha256": "a09551c559dcc4c3f916df59a249c3a1ed290b35b1b6bbc7018e99ec3081bd43"
+      "file": "assets/original/textures/light-512/tex-67-6f68a02f90f5-q92.webp",
+      "bytes": 14724,
+      "sha256": "14f1b46fbcaa2804846580236268fbb5a5e0f492b5d25a1fa0a016fc35e8bec3"
     },
     {
-      "file": "assets/original/textures/light-512/tex-68-3b1f2b5f4a41.webp",
-      "bytes": 154046,
-      "sha256": "ebe3ecdc1e341e574d9974ad10f6a737c8c512c77adfcf5a1190cc362d625c98"
+      "file": "assets/original/textures/light-512/tex-68-3b1f2b5f4a41-q92.webp",
+      "bytes": 16932,
+      "sha256": "3539dda88e3106c983b6e89937fdf2cf1bfa83a24a2000e636440a6be793b261"
     },
     {
-      "file": "assets/original/textures/light-512/tex-69-9f31f9ba002f.webp",
-      "bytes": 209610,
-      "sha256": "629a422f9735b166688a3d87d9faec03804bcd639b74cc33eea7e48d15eaf47c"
+      "file": "assets/original/textures/light-512/tex-69-9f31f9ba002f-q92.webp",
+      "bytes": 20978,
+      "sha256": "72799723481a7378c02711c21f7386b473630f404989960caf8ce7a012a7ac3c"
     },
     {
-      "file": "assets/original/textures/light-512/tex-7-32c906a5a813.webp",
-      "bytes": 325566,
-      "sha256": "bc792b87ed8d293f6fe67c2455ce9c13a028824b9d575739a2d8839376138bba"
+      "file": "assets/original/textures/light-512/tex-7-32c906a5a813-q92.webp",
+      "bytes": 66292,
+      "sha256": "84b82c4173d2b199b0e014fc6cce634ebe4c89e5ffae2611ccf6ce2f77de1ddf"
     },
     {
       "file": "assets/original/textures/light-512/tex-71-aa92efcad2b2.webp",
@@ -709,9 +709,9 @@
       "sha256": "74ba3135643cd090d3d00fd3413c41a3704307014635539c7b10183b905bc857"
     },
     {
-      "file": "assets/original/textures/light-512/tex-72-041aa092e086.webp",
-      "bytes": 82482,
-      "sha256": "6cb44d5112bb31f904b6235746880f7f9a8f6c8c4212fd8197c526f65a0e5ca6"
+      "file": "assets/original/textures/light-512/tex-72-041aa092e086-q92.webp",
+      "bytes": 15062,
+      "sha256": "d3f027e845c8f3465c223e3fb683568558490f2f52b64303d73772dec1735367"
     },
     {
       "file": "assets/original/textures/light-512/tex-74-228d504b7bcf.webp",
@@ -719,59 +719,59 @@
       "sha256": "5783ac5c5394f05b4df4793773f6bd05793083462efaec667f838b1c00d4dc2f"
     },
     {
-      "file": "assets/original/textures/light-512/tex-76-ca40c610165d.webp",
-      "bytes": 353030,
-      "sha256": "0bd0037de6ddaeccec435733c051263ded5e5c0df8b5838edb842fdcd7838c84"
+      "file": "assets/original/textures/light-512/tex-76-ca40c610165d-q92.webp",
+      "bytes": 75082,
+      "sha256": "6126de10f5efecd573d72170225f0c0c1ca00acd2435394de3bc23f0d275b456"
     },
     {
-      "file": "assets/original/textures/light-512/tex-77-9c1aeb1ba042.webp",
-      "bytes": 186094,
-      "sha256": "ab05b4d0f6cd00c6db7e071a58d7c6ef5c9d3bb1114addcc177af000842a8afe"
+      "file": "assets/original/textures/light-512/tex-77-9c1aeb1ba042-q92.webp",
+      "bytes": 14532,
+      "sha256": "a70c64c6c002710c9cdc54cc4a7cad0927e9edafe58a4b9963caecea4e5fc642"
     },
     {
-      "file": "assets/original/textures/light-512/tex-79-63f591501fc3.webp",
-      "bytes": 323318,
-      "sha256": "9c4b27e67a47cce7d3225eb057cb9fc66c5628f834ab2be56a5a338269e16152"
+      "file": "assets/original/textures/light-512/tex-79-63f591501fc3-q92.webp",
+      "bytes": 69114,
+      "sha256": "0103711f736021e037d893643104a4b1574598462533d91ac1cc827faec958f7"
     },
     {
-      "file": "assets/original/textures/light-512/tex-81-2c70a7dc2227.webp",
-      "bytes": 154468,
-      "sha256": "ef9913d9cbe19105e2df09c916e759afedae1bc0c830645edc5b86cf01298897"
+      "file": "assets/original/textures/light-512/tex-81-2c70a7dc2227-q92.webp",
+      "bytes": 7614,
+      "sha256": "a61afa63dee6116971c2c8b3bcb0e10daa053e512619c34811f7f2d368aa4616"
     },
     {
-      "file": "assets/original/textures/light-512/tex-83-d594c8b3cb7e.webp",
-      "bytes": 220134,
-      "sha256": "22886fdebb9b767cd6875f97b0ec6c2b20d781d62a3b7a5ca375baabbfeb3ec7"
+      "file": "assets/original/textures/light-512/tex-83-d594c8b3cb7e-q92.webp",
+      "bytes": 22046,
+      "sha256": "f1bec547c2a40db5b3d7ec34b06e58216b827d41e1487c70d5cf3b453b4c5df5"
     },
     {
-      "file": "assets/original/textures/light-512/tex-85-0e01480d910b.webp",
-      "bytes": 236272,
-      "sha256": "17ea9c8c71904f37fb9ffe2d2f62b5a1ff0d83b7f8450d16245cbf3cb1c938ef"
+      "file": "assets/original/textures/light-512/tex-85-0e01480d910b-q92.webp",
+      "bytes": 40252,
+      "sha256": "25d21a70bd830233ad50d61d800763c327a793ac0b921f254f28c9a0e21c15fd"
     },
     {
-      "file": "assets/original/textures/light-512/tex-87-0b05ec45d3fd.webp",
-      "bytes": 322270,
-      "sha256": "a39de4f9ee404be843a42cfdb6abdef8d6d6295de3708c78f1a150ae6e652652"
+      "file": "assets/original/textures/light-512/tex-87-0b05ec45d3fd-q92.webp",
+      "bytes": 86278,
+      "sha256": "7610b6cc0a91f6a043a2073fb62b2b15b3e717aa77fceb9cbcda28c6b97802da"
     },
     {
-      "file": "assets/original/textures/light-512/tex-89-3a50aedc7d04.webp",
-      "bytes": 174516,
-      "sha256": "ee108af829ce8475efdc32a187e764f3d85374eeb7dfd53fd30786ed9a49d00e"
+      "file": "assets/original/textures/light-512/tex-89-3a50aedc7d04-q92.webp",
+      "bytes": 31346,
+      "sha256": "5dcee2f55a028cde00a8b0bbd8a4374a15e24f5cd8ecafec3f51d9e74a5b6efc"
     },
     {
-      "file": "assets/original/textures/light-512/tex-9-4dab0bac70ef.webp",
-      "bytes": 371388,
-      "sha256": "a68090aacd435a80259350c29ccc680f1376eab6ce2f0de8f6b9cfe778f38f88"
+      "file": "assets/original/textures/light-512/tex-9-4dab0bac70ef-q92.webp",
+      "bytes": 102102,
+      "sha256": "ab56d53bc929df8654bd08136294e47cb79b3e15a51dfc6d437edac3826df5ff"
     },
     {
-      "file": "assets/original/textures/light-512/tex-90-abde3bd2af80.webp",
-      "bytes": 178870,
-      "sha256": "cd88fd4233ca6646a6f645713c88ac4d1c88e09f842291ec8ab72133e27dc83b"
+      "file": "assets/original/textures/light-512/tex-90-abde3bd2af80-q92.webp",
+      "bytes": 43560,
+      "sha256": "4e975d5ff764603357cb8084208215a96e53835876dcefc7277824beac1dd649"
     },
     {
-      "file": "assets/original/textures/light-512/tex-91-b199739374c8.webp",
-      "bytes": 119618,
-      "sha256": "ae99a08044ebd00781b124ff5f39ee7090fd00b3a09615f65e4f21e549f84d8d"
+      "file": "assets/original/textures/light-512/tex-91-b199739374c8-q92.webp",
+      "bytes": 14038,
+      "sha256": "bc3b3968dd24738f7d379c2953cef24b2583799c20c338e4c35ead881b852847"
     },
     {
       "file": "assets/original/textures/light-512/tex-93-0c00a1e0f245.webp",
@@ -779,19 +779,19 @@
       "sha256": "e9fbcadc692f39df93ca64ac827c95a7999dacd2c11b04ab4cd0ab9a902caa57"
     },
     {
-      "file": "assets/original/textures/light-512/tex-95-390844ee8d15.webp",
-      "bytes": 57636,
-      "sha256": "aeccc25dd7812d66da0a504f89d9c55ce97dc97ca24b8538191abe14354106eb"
+      "file": "assets/original/textures/light-512/tex-95-390844ee8d15-q92.webp",
+      "bytes": 4530,
+      "sha256": "3fdb332eac5859dacf4a0277889cadbc890a483518bce08ae18da6f2cfc7f223"
     },
     {
-      "file": "assets/original/textures/light-512/tex-97-31abce38e6be.webp",
-      "bytes": 310412,
-      "sha256": "0579eed1147d4f61eafb7059b5f669a05fc4b1247f326c07bdc219e1c3c8605a"
+      "file": "assets/original/textures/light-512/tex-97-31abce38e6be-q92.webp",
+      "bytes": 50282,
+      "sha256": "75fa904672f322accf90fba4121363e0ed975f92503c9d60a6aeb853688903ec"
     },
     {
-      "file": "assets/original/textures/light-512/tex-98-5d7c3cdb5910.webp",
-      "bytes": 258678,
-      "sha256": "9b1393277c67d20e7543a9aeb688461449d00577994cb723544850cec27b6ece"
+      "file": "assets/original/textures/light-512/tex-98-5d7c3cdb5910-q92.webp",
+      "bytes": 30038,
+      "sha256": "2e1e2d3de624f2643722d518d3ab34ec15aae711c85935aae1c672ae79bcf91e"
     }
   ]
 }

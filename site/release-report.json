@@ -1,13 +1,13 @@
 {
-  "id": "ruined-return-20261210",
+  "id": "day1-cloud-startup-20261210",
   "deployment_status": "validated-for-publication",
-  "game_url": "https://dolphin0224-game.github.io/mou-nidoto-village-mock/?v=ruined-return-20261210",
-  "chapter_url": "https://dolphin0224-game.github.io/mou-nidoto-village-mock/?v=ruined-return-20261210&chapter=night-return",
+  "game_url": "https://dolphin0224-game.github.io/mou-nidoto-village-mock/?v=day1-cloud-startup-20261210",
+  "chapter_url": "https://dolphin0224-game.github.io/mou-nidoto-village-mock/?v=day1-cloud-startup-20261210&chapter=night-return",
   "changes": [
-    "廃村の帰路に血の足跡、時計台の鐘、宿坂での呼びかけを追加。足跡を調べると、そのまま歩くか、畦道を急いで村口に出るかを選べる。"
+    "雲の切れ間から現れる高台の眼、セーブ再開地点の表示、軽量版の背景転送量削減。"
   ],
   "verification": [
-    "本番ビルドと719自動テスト。PCで歩く経路と急ぐ経路、タッチ相当で急ぐ選択と保存復帰を確認。"
+    "本番ビルド、721自動テスト、PCとタッチ相当の章進行とセーブ再開。ローカルの帯域制限 A/B で背景転送47.69MBから35.23MB、起動2回の平均71.13秒から61.23秒。"
   ],
   "unresolved": [
     "スマートフォン実機での連続通しは未確認。"
