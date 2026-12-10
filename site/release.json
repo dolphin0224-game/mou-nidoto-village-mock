@@ -1,6 +1,6 @@
 {
   "id": "ruined-return-20261210",
-  "builtAt": "2026-12-10T07:23:43.294Z",
+  "builtAt": "2026-12-10T07:24:15.290Z",
   "runtimeSchemaVersion": 2,
   "runtimeBundle": {
     "file": "assets/index-DRx_DAkn.js",
@@ -9,47 +9,17 @@
   },
   "runtimeBundles": [
     {
-      "file": "assets/index-B43c5KPl.js",
-      "bytes": 18569,
-      "sha256": "09d7fe839f022699d7eee5eb22cff393da74f271ce60ce882d428666be134fdb"
-    },
-    {
-      "file": "assets/index-BMbojUd6.js",
-      "bytes": 18569,
-      "sha256": "f829fb5f761499ab15aa6062dc2194ebe1638a74aece81e3d15ff06e66d8d853"
-    },
-    {
       "file": "assets/index-DRx_DAkn.js",
       "bytes": 18569,
       "sha256": "a481f1ebfa9f47602c5ecd73431c9045dbb103886c55eea2974949369f4b3697"
     },
     {
-      "file": "assets/main-Bma81vBD.js",
-      "bytes": 4868693,
-      "sha256": "7b204545feec9154e014cd0754ee5ad15fe89e54dc03720dbc2ca677645aac4a"
-    },
-    {
       "file": "assets/main-BwL0GrZE.js",
       "bytes": 4868777,
       "sha256": "a1f9647b280ae5a9f3aab7065c538d0dd0c85e897f34d00b8acd43b28428902f"
-    },
-    {
-      "file": "assets/main-DgfxgBxj.js",
-      "bytes": 4868655,
-      "sha256": "7cc3122432ba234e7b33d7e84f5b70aae90c902d96393995e4e51dd38ce6e252"
     }
   ],
   "runtimeAssets": [
-    {
-      "file": "assets/index-B43c5KPl.js",
-      "bytes": 18569,
-      "sha256": "09d7fe839f022699d7eee5eb22cff393da74f271ce60ce882d428666be134fdb"
-    },
-    {
-      "file": "assets/index-BMbojUd6.js",
-      "bytes": 18569,
-      "sha256": "f829fb5f761499ab15aa6062dc2194ebe1638a74aece81e3d15ff06e66d8d853"
-    },
     {
       "file": "assets/index-DBTz-orS.css",
       "bytes": 20552,
@@ -61,19 +31,9 @@
       "sha256": "a481f1ebfa9f47602c5ecd73431c9045dbb103886c55eea2974949369f4b3697"
     },
     {
-      "file": "assets/main-Bma81vBD.js",
-      "bytes": 4868693,
-      "sha256": "7b204545feec9154e014cd0754ee5ad15fe89e54dc03720dbc2ca677645aac4a"
-    },
-    {
       "file": "assets/main-BwL0GrZE.js",
       "bytes": 4868777,
       "sha256": "a1f9647b280ae5a9f3aab7065c538d0dd0c85e897f34d00b8acd43b28428902f"
-    },
-    {
-      "file": "assets/main-DgfxgBxj.js",
-      "bytes": 4868655,
-      "sha256": "7cc3122432ba234e7b33d7e84f5b70aae90c902d96393995e4e51dd38ce6e252"
     }
   ],
   "runtimeEntryPoints": [
