@@ -1,54 +1,54 @@
 {
-  "id": "day1-night-walk-20261210",
-  "builtAt": "2026-12-10T08:40:57.259Z",
+  "id": "day1-cabin-night-20261210",
+  "builtAt": "2026-12-10T09:12:25.037Z",
   "runtimeSchemaVersion": 2,
   "runtimeBundle": {
-    "file": "assets/index-BJejS3q2.js",
+    "file": "assets/index-DqnITC5j.js",
     "bytes": 20008,
-    "sha256": "d5957d2c76d9de76ee47738543aee3b77a88d85e41f6714187115aeeeb1cb835"
+    "sha256": "8faf61d590d37e8a86573133220be8c50076fb9bd530e0c3910dc42cf92a90b8"
   },
   "runtimeBundles": [
     {
-      "file": "assets/index-BJejS3q2.js",
+      "file": "assets/index-DqnITC5j.js",
       "bytes": 20008,
-      "sha256": "d5957d2c76d9de76ee47738543aee3b77a88d85e41f6714187115aeeeb1cb835"
+      "sha256": "8faf61d590d37e8a86573133220be8c50076fb9bd530e0c3910dc42cf92a90b8"
     },
     {
-      "file": "assets/main-Dg_jxpU_.js",
-      "bytes": 4900368,
-      "sha256": "c9c7068480aaab408c0880305c6e74763bf1db2aaf8b7e4968d41030c328a6fe"
+      "file": "assets/main-DRUjjajG.js",
+      "bytes": 4911231,
+      "sha256": "ca5a522da051c5fc3d6a2e42d09fd9792cba5adf94f81f854a40b505403e7d49"
     }
   ],
   "runtimeAssets": [
     {
-      "file": "assets/index-BJejS3q2.js",
+      "file": "assets/index-C1N1c5N2.css",
+      "bytes": 21785,
+      "sha256": "2fa0a87022a859dd5acc18e4fd7f62ef8294e903daef05f2052c2c8052c6d172"
+    },
+    {
+      "file": "assets/index-DqnITC5j.js",
       "bytes": 20008,
-      "sha256": "d5957d2c76d9de76ee47738543aee3b77a88d85e41f6714187115aeeeb1cb835"
+      "sha256": "8faf61d590d37e8a86573133220be8c50076fb9bd530e0c3910dc42cf92a90b8"
     },
     {
-      "file": "assets/index-Dvpx-7ZD.css",
-      "bytes": 21568,
-      "sha256": "a4a1d0e5391e3e9ab2d15dfcd243e8006695ea060cc59d247d41926e4cbf89a3"
-    },
-    {
-      "file": "assets/main-Dg_jxpU_.js",
-      "bytes": 4900368,
-      "sha256": "c9c7068480aaab408c0880305c6e74763bf1db2aaf8b7e4968d41030c328a6fe"
+      "file": "assets/main-DRUjjajG.js",
+      "bytes": 4911231,
+      "sha256": "ca5a522da051c5fc3d6a2e42d09fd9792cba5adf94f81f854a40b505403e7d49"
     }
   ],
   "runtimeEntryPoints": [
     {
       "kind": "script",
-      "file": "assets/index-BJejS3q2.js"
+      "file": "assets/index-DqnITC5j.js"
     },
     {
       "kind": "stylesheet",
-      "file": "assets/index-Dvpx-7ZD.css"
+      "file": "assets/index-C1N1c5N2.css"
     }
   ],
   "comparison": "quality-review/",
   "platform": "PC keyboard and mouse",
-  "source": "Night walk, abandoned inn, and compact mobile textures",
+  "source": "Night chapter staging, compact startup, and cabin upholstery",
   "collaboratorBackground": {
     "sourceRevision": "bcd602c6",
     "assets": [
@@ -124,7 +124,7 @@
       }
     ]
   },
-  "sourceCommit": "8f22e48fb865666b82efb4113c492359653d17e8",
+  "sourceCommit": "1d458ff1778c51517ca3835c2e391f6e1b91708d",
   "collaboratorAsset": {
     "file": "assets/collab-refresh-20261210/refresh.glb.gz",
     "bytes": 2107523,
@@ -1414,6 +1414,13 @@
       "file": "assets/original/textures/compact-256/tex-98-5d7c3cdb5910-256.webp",
       "bytes": 5996,
       "sha256": "bcca435b5f0a1193ef10319d32135af82dc01f687b7b33dbea74dec40ffe428b"
+    }
+  ],
+  "modelPackAssets": [
+    {
+      "file": "assets/original/small-models-6ecd20d70f221823.pack",
+      "bytes": 615762,
+      "sha256": "6ecd20d70f2218234330b8b493b53ca5d51e7601a56c78cf3d793bd4e2d05b9c"
     }
   ]
 }

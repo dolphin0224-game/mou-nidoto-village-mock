@@ -1,13 +1,13 @@
 {
-  "id": "day1-night-walk-20261210",
+  "id": "day1-cabin-night-20261210",
   "deployment_status": "validated-for-publication",
-  "game_url": "https://dolphin0224-game.github.io/mou-nidoto-village-mock/?v=day1-night-walk-20261210",
-  "chapter_url": "https://dolphin0224-game.github.io/mou-nidoto-village-mock/?v=day1-night-walk-20261210&chapter=night-return",
+  "game_url": "https://dolphin0224-game.github.io/mou-nidoto-village-mock/?v=day1-cabin-night-20261210",
+  "chapter_url": "https://dolphin0224-game.github.io/mou-nidoto-village-mock/?v=day1-cabin-night-20261210&chapter=night-return",
   "changes": [
-    "夕食と無人の客室、夜道と廃村の地図、祠の自動演出、廃村の宿帳と時計台、風と落葉の音、省メモリ画質。"
+    "バス内装、陽菜の着座、夜の客室と宿帳、祠で石に触れる動作と葵の息づかい、携帯向け地図と省メモリ起動。"
   ],
   "verification": [
-    "本番ビルド、727自動テスト。模擬4GのChromium比較で、背景の転送は軽量画質29.54MB、省メモリ画質16.06MB。"
+    "同じローカル模擬4G・省メモリ条件の2回ずつの測定で、起動平均47.68秒から43.09秒。背景リクエスト206件から157件。"
   ],
   "unresolved": [
     "スマートフォン実機での連続通しは未確認。"
