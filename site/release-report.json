@@ -1,16 +1,16 @@
 {
-  "id": "day1-polish-r8-20261210",
+  "id": "red-ruins-20261210",
   "deployment_status": "validated-for-publication",
-  "game_url": "https://dolphin0224-game.github.io/mou-nidoto-village-mock/?v=day1-polish-r8-20261210",
-  "chapter_url": "https://dolphin0224-game.github.io/mou-nidoto-village-mock/?v=day1-polish-r8-20261210&chapter=night-return",
+  "game_url": "https://dolphin0224-game.github.io/mou-nidoto-village-mock/?v=red-ruins-20261210",
+  "chapter_url": "https://dolphin0224-game.github.io/mou-nidoto-village-mock/?v=red-ruins-20261210&chapter=night-return",
   "changes": [
-    "食器、戸、呼吸や鼓動などの場面音を選んで持ち上げた。描画に使われなかった地面画像の先行転送を削除。夜の導線、空席の再演、軽量転送も継承。"
+    "無人の客室を調べた後、宿の出口を使うと高台の演出が自動で始まる。祠の後だけ屋根や壁が部分的に崩れ、空や村が暗赤色に変わり、道や床と壁に血痕が入る。"
   ],
   "verification": [
-    "本番ビルドと715自動テスト。場面の音量を同条件で比較し、PCで高台から回帰後の歩行まで確認。前版では新規開始から通し操作。"
+    "本番ビルドと717自動テスト。PCとタッチ相当で宿の出口から暗転まで追加操作なし、バス回帰後の歩行を確認。"
   ],
   "unresolved": [
-    "iPhone実機、聴感、本編全アソビ、初見プレイヤーによる全編評価は未確認。100点は未達。"
+    "スマートフォン実機での連続通しは未確認。"
   ],
   "notification": "not-sent"
 }

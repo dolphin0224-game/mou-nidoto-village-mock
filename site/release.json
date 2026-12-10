@@ -1,29 +1,29 @@
 {
-  "id": "day1-polish-r8-20261210",
-  "builtAt": "2026-12-10T06:31:57.475Z",
+  "id": "red-ruins-20261210",
+  "builtAt": "2026-12-10T06:57:53.855Z",
   "runtimeSchemaVersion": 2,
   "runtimeBundle": {
-    "file": "assets/index-Bq1F_TYU.js",
+    "file": "assets/index-BGQUQK98.js",
     "bytes": 18569,
-    "sha256": "57f14a902a7a26de39c46b0292b2ffd8311b14eaa5e0fa6960ca3aedc81da9bf"
+    "sha256": "ae3d43c8ed6647e299d62b248db166e8c7f83bf0cd1be3e50510b892ed0083ad"
   },
   "runtimeBundles": [
     {
-      "file": "assets/index-Bq1F_TYU.js",
+      "file": "assets/index-BGQUQK98.js",
       "bytes": 18569,
-      "sha256": "57f14a902a7a26de39c46b0292b2ffd8311b14eaa5e0fa6960ca3aedc81da9bf"
+      "sha256": "ae3d43c8ed6647e299d62b248db166e8c7f83bf0cd1be3e50510b892ed0083ad"
     },
     {
-      "file": "assets/main-CW2BWzWA.js",
-      "bytes": 4856992,
-      "sha256": "1f1d2943ecc5c043bc626f40ce1cb13dd71ada84536791442591753cbd0242b4"
+      "file": "assets/main-CMKjzyBT.js",
+      "bytes": 4865980,
+      "sha256": "93a447767db37c04903e50c695909ed74e40ea618e6b8d78f7a4476e85e50db6"
     }
   ],
   "runtimeAssets": [
     {
-      "file": "assets/index-Bq1F_TYU.js",
+      "file": "assets/index-BGQUQK98.js",
       "bytes": 18569,
-      "sha256": "57f14a902a7a26de39c46b0292b2ffd8311b14eaa5e0fa6960ca3aedc81da9bf"
+      "sha256": "ae3d43c8ed6647e299d62b248db166e8c7f83bf0cd1be3e50510b892ed0083ad"
     },
     {
       "file": "assets/index-DBTz-orS.css",
@@ -31,15 +31,15 @@
       "sha256": "b11fe06259e833935d20cbfdd29577a3295ade3d9ec2001cc4d36bf69eb64ee5"
     },
     {
-      "file": "assets/main-CW2BWzWA.js",
-      "bytes": 4856992,
-      "sha256": "1f1d2943ecc5c043bc626f40ce1cb13dd71ada84536791442591753cbd0242b4"
+      "file": "assets/main-CMKjzyBT.js",
+      "bytes": 4865980,
+      "sha256": "93a447767db37c04903e50c695909ed74e40ea618e6b8d78f7a4476e85e50db6"
     }
   ],
   "runtimeEntryPoints": [
     {
       "kind": "script",
-      "file": "assets/index-Bq1F_TYU.js"
+      "file": "assets/index-BGQUQK98.js"
     },
     {
       "kind": "stylesheet",
@@ -48,7 +48,7 @@
   ],
   "comparison": "quality-review/",
   "platform": "PC keyboard and mouse",
-  "source": "Day-one selective sound mix and removal of unused texture request",
+  "source": "Automatic inn exit cut and red ruined village",
   "collaboratorBackground": {
     "sourceRevision": "bcd602c6",
     "assets": [
@@ -124,7 +124,7 @@
       }
     ]
   },
-  "sourceCommit": "606e7d1fe083cb37a5ab554f1bd2c546e3162f3e",
+  "sourceCommit": "056c021bf53ba9669df9af86d4c63c88292b7f6b",
   "collaboratorAsset": {
     "file": "assets/collab-refresh-20261210/refresh.glb.gz",
     "bytes": 2107523,
