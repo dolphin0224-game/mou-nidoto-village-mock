@@ -12,6 +12,8 @@ These files are scoped to the night chapter and return coach, under `assets/day1
 | `bus-idle.m4a` | qubodup, Bus Motor/Engine Sound Loop, Freesound 54909 | 33–840 Hz filtered, mono AAC |
 | `bus-prelap.wav` | qubodup, Bus Motor/Engine Sound Loop, Freesound 54909 | Filtered 1.4 s excerpt, enveloped, mono PCM |
 | `inhale.wav` | guitargeorge-2, Inhale.wav, Freesound 608216 | Band-limited, short fades, mono PCM |
+| `exterior-wind.m4a` | teadrinker, wind_forest_08_strong_l_01.wav, Freesound 403051 | Outdoor stereo field recording, 15-second filtered loop with crossfaded seam |
+| `leaf-gust.wav` | Stek59, Autumn wind and dry leaves.wav, Freesound 457318 | 1.75-second shaped excerpt, band-limited, mono PCM |
 | `iris-fibres.webp` | Original material generated with the built-in Codex image tool | 512 × 512 WebP; the game shader supplies the shape, gaze, pupil and reflected light |
 
 Audio is CC0 1.0. The Kenney download was taken from the author's OpenGameArt mirror. Freesound provided the HQ playback encodes of the CC0 recordings.
@@ -19,6 +21,8 @@ Audio is CC0 1.0. The Kenney download was taken from the author's OpenGameArt mi
 - [Kenney RPG Audio](https://kenney.nl/assets/rpg-audio) · [Author's OpenGameArt post](https://opengameart.org/content/50-rpg-sound-effects)
 - [qubodup's bus recording](https://freesound.org/people/qubodup/sounds/54909/)
 - [guitargeorge-2's breathing recording](https://freesound.org/people/guitargeorge-2/sounds/608216/)
+- [teadrinker's wind recording](https://freesound.org/people/teadrinker/sounds/403051/)
+- [Stek59's dry leaves recording](https://freesound.org/people/Stek59/sounds/457318/)
 - [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)
 
 ## Backward fall
