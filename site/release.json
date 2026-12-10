@@ -1,29 +1,54 @@
 {
-  "id": "red-ruins-20261210",
-  "builtAt": "2026-12-10T06:57:53.855Z",
+  "id": "ruined-return-20261210",
+  "builtAt": "2026-12-10T07:23:43.294Z",
   "runtimeSchemaVersion": 2,
   "runtimeBundle": {
-    "file": "assets/index-BGQUQK98.js",
+    "file": "assets/index-DRx_DAkn.js",
     "bytes": 18569,
-    "sha256": "ae3d43c8ed6647e299d62b248db166e8c7f83bf0cd1be3e50510b892ed0083ad"
+    "sha256": "a481f1ebfa9f47602c5ecd73431c9045dbb103886c55eea2974949369f4b3697"
   },
   "runtimeBundles": [
     {
-      "file": "assets/index-BGQUQK98.js",
+      "file": "assets/index-B43c5KPl.js",
       "bytes": 18569,
-      "sha256": "ae3d43c8ed6647e299d62b248db166e8c7f83bf0cd1be3e50510b892ed0083ad"
+      "sha256": "09d7fe839f022699d7eee5eb22cff393da74f271ce60ce882d428666be134fdb"
     },
     {
-      "file": "assets/main-CMKjzyBT.js",
-      "bytes": 4865980,
-      "sha256": "93a447767db37c04903e50c695909ed74e40ea618e6b8d78f7a4476e85e50db6"
+      "file": "assets/index-BMbojUd6.js",
+      "bytes": 18569,
+      "sha256": "f829fb5f761499ab15aa6062dc2194ebe1638a74aece81e3d15ff06e66d8d853"
+    },
+    {
+      "file": "assets/index-DRx_DAkn.js",
+      "bytes": 18569,
+      "sha256": "a481f1ebfa9f47602c5ecd73431c9045dbb103886c55eea2974949369f4b3697"
+    },
+    {
+      "file": "assets/main-Bma81vBD.js",
+      "bytes": 4868693,
+      "sha256": "7b204545feec9154e014cd0754ee5ad15fe89e54dc03720dbc2ca677645aac4a"
+    },
+    {
+      "file": "assets/main-BwL0GrZE.js",
+      "bytes": 4868777,
+      "sha256": "a1f9647b280ae5a9f3aab7065c538d0dd0c85e897f34d00b8acd43b28428902f"
+    },
+    {
+      "file": "assets/main-DgfxgBxj.js",
+      "bytes": 4868655,
+      "sha256": "7cc3122432ba234e7b33d7e84f5b70aae90c902d96393995e4e51dd38ce6e252"
     }
   ],
   "runtimeAssets": [
     {
-      "file": "assets/index-BGQUQK98.js",
+      "file": "assets/index-B43c5KPl.js",
       "bytes": 18569,
-      "sha256": "ae3d43c8ed6647e299d62b248db166e8c7f83bf0cd1be3e50510b892ed0083ad"
+      "sha256": "09d7fe839f022699d7eee5eb22cff393da74f271ce60ce882d428666be134fdb"
+    },
+    {
+      "file": "assets/index-BMbojUd6.js",
+      "bytes": 18569,
+      "sha256": "f829fb5f761499ab15aa6062dc2194ebe1638a74aece81e3d15ff06e66d8d853"
     },
     {
       "file": "assets/index-DBTz-orS.css",
@@ -31,15 +56,30 @@
       "sha256": "b11fe06259e833935d20cbfdd29577a3295ade3d9ec2001cc4d36bf69eb64ee5"
     },
     {
-      "file": "assets/main-CMKjzyBT.js",
-      "bytes": 4865980,
-      "sha256": "93a447767db37c04903e50c695909ed74e40ea618e6b8d78f7a4476e85e50db6"
+      "file": "assets/index-DRx_DAkn.js",
+      "bytes": 18569,
+      "sha256": "a481f1ebfa9f47602c5ecd73431c9045dbb103886c55eea2974949369f4b3697"
+    },
+    {
+      "file": "assets/main-Bma81vBD.js",
+      "bytes": 4868693,
+      "sha256": "7b204545feec9154e014cd0754ee5ad15fe89e54dc03720dbc2ca677645aac4a"
+    },
+    {
+      "file": "assets/main-BwL0GrZE.js",
+      "bytes": 4868777,
+      "sha256": "a1f9647b280ae5a9f3aab7065c538d0dd0c85e897f34d00b8acd43b28428902f"
+    },
+    {
+      "file": "assets/main-DgfxgBxj.js",
+      "bytes": 4868655,
+      "sha256": "7cc3122432ba234e7b33d7e84f5b70aae90c902d96393995e4e51dd38ce6e252"
     }
   ],
   "runtimeEntryPoints": [
     {
       "kind": "script",
-      "file": "assets/index-BGQUQK98.js"
+      "file": "assets/index-DRx_DAkn.js"
     },
     {
       "kind": "stylesheet",
@@ -48,7 +88,7 @@
   ],
   "comparison": "quality-review/",
   "platform": "PC keyboard and mouse",
-  "source": "Automatic inn exit cut and red ruined village",
+  "source": "Ruined village return discoveries and optional pacing",
   "collaboratorBackground": {
     "sourceRevision": "bcd602c6",
     "assets": [
@@ -124,7 +164,7 @@
       }
     ]
   },
-  "sourceCommit": "056c021bf53ba9669df9af86d4c63c88292b7f6b",
+  "sourceCommit": "c2ecd16088dbbbd7c6fdb3c350398ebb43e64eee",
   "collaboratorAsset": {
     "file": "assets/collab-refresh-20261210/refresh.glb.gz",
     "bytes": 2107523,

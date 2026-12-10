@@ -1,13 +1,13 @@
 {
-  "id": "red-ruins-20261210",
+  "id": "ruined-return-20261210",
   "deployment_status": "validated-for-publication",
-  "game_url": "https://dolphin0224-game.github.io/mou-nidoto-village-mock/?v=red-ruins-20261210",
-  "chapter_url": "https://dolphin0224-game.github.io/mou-nidoto-village-mock/?v=red-ruins-20261210&chapter=night-return",
+  "game_url": "https://dolphin0224-game.github.io/mou-nidoto-village-mock/?v=ruined-return-20261210",
+  "chapter_url": "https://dolphin0224-game.github.io/mou-nidoto-village-mock/?v=ruined-return-20261210&chapter=night-return",
   "changes": [
-    "無人の客室を調べた後、宿の出口を使うと高台の演出が自動で始まる。祠の後だけ屋根や壁が部分的に崩れ、空や村が暗赤色に変わり、道や床と壁に血痕が入る。"
+    "廃村の帰路に血の足跡、時計台の鐘、宿坂での呼びかけを追加。足跡を調べると、そのまま歩くか、畦道を急いで村口に出るかを選べる。"
   ],
   "verification": [
-    "本番ビルドと717自動テスト。PCとタッチ相当で宿の出口から暗転まで追加操作なし、バス回帰後の歩行を確認。"
+    "本番ビルドと719自動テスト。PCで歩く経路と急ぐ経路、タッチ相当で急ぐ選択と保存復帰を確認。"
   ],
   "unresolved": [
     "スマートフォン実機での連続通しは未確認。"
