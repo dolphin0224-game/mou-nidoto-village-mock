@@ -1,15 +1,18 @@
 {
-  "id": "mobile-memory-20261209",
+  "id": "collab-village-20261210",
   "deployment_status": "validated-for-publication",
-  "game_url": "https://dolphin0224-game.github.io/mou-nidoto-village-mock/?v=mobile-memory-20261209",
+  "game_url": "https://dolphin0224-game.github.io/mou-nidoto-village-mock/?v=collab-village-20261210",
+  "source_commit": "4135059076e820d2c1158aff808ef70f7f5de589",
   "changes": [
-    "最大512pxの人物テクスチャを配信前に生成。スマホ人物は1体ずつ処理し、タイトルで他の人物を先読みしない。スマホの森を早めに低詳細へ切り替え、最初の描画にも適用。"
+    "資料室の外観・内装・階段と出入口、診療所の積み石、住宅街の木箱と甕を共同素材で更新。"
   ],
   "verification": [
-    "主人公の展開時画像サイズ見積り130.5→17.3 MiB。全18体の人物軽量版を配信。"
+    "Vite production build and 689 existing tests.",
+    "Local browser QA: approach the archive, enter it, read the visit record, and return to the schoolyard."
   ],
   "unresolved": [
-    "報告されたiPhoneでの実動作とメモリ上限は未確認。"
+    "Unity scene’s seamless archive remains a room transition in the browser; other Unity house edits are not part of this port.",
+    "Physical iPhone testing not performed."
   ],
   "notification": "not-sent"
 }

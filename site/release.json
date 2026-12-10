@@ -1,29 +1,29 @@
 {
-  "id": "mobile-memory-20261209",
-  "builtAt": "2026-12-09T03:49:39.579Z",
+  "id": "collab-village-20261210",
+  "builtAt": "2026-12-10T00:31:55.964Z",
   "runtimeSchemaVersion": 2,
   "runtimeBundle": {
-    "file": "assets/index-CWt5hBzo.js",
+    "file": "assets/index-CxpP8L1-.js",
     "bytes": 18569,
-    "sha256": "7e76596f14c64704413767a75c116ce7929867940ab20de0c41c8b38434843f4"
+    "sha256": "3c7db89b24590443c18b9cb4788a057a04a9ccfe725794f1125447d746710356"
   },
   "runtimeBundles": [
     {
-      "file": "assets/index-CWt5hBzo.js",
+      "file": "assets/index-CxpP8L1-.js",
       "bytes": 18569,
-      "sha256": "7e76596f14c64704413767a75c116ce7929867940ab20de0c41c8b38434843f4"
+      "sha256": "3c7db89b24590443c18b9cb4788a057a04a9ccfe725794f1125447d746710356"
     },
     {
-      "file": "assets/main-DwKsHDF-.js",
-      "bytes": 4721750,
-      "sha256": "c1495b723f78ebf49d72a1e8ae68a24b03578e8a3fb9ef47695d788d22fa2403"
+      "file": "assets/main-BfWbz8Oq.js",
+      "bytes": 4729527,
+      "sha256": "3687eb758009d06257c665c2b5f3a36de3df22c9bf0cd1661d7a3ea6b7b36322"
     }
   ],
   "runtimeAssets": [
     {
-      "file": "assets/index-CWt5hBzo.js",
+      "file": "assets/index-CxpP8L1-.js",
       "bytes": 18569,
-      "sha256": "7e76596f14c64704413767a75c116ce7929867940ab20de0c41c8b38434843f4"
+      "sha256": "3c7db89b24590443c18b9cb4788a057a04a9ccfe725794f1125447d746710356"
     },
     {
       "file": "assets/index-DezVFinX.css",
@@ -31,15 +31,15 @@
       "sha256": "30538a1efd99a703e83ed86bb6d3d71212e02f666ac102de031c7c85710ff90f"
     },
     {
-      "file": "assets/main-DwKsHDF-.js",
-      "bytes": 4721750,
-      "sha256": "c1495b723f78ebf49d72a1e8ae68a24b03578e8a3fb9ef47695d788d22fa2403"
+      "file": "assets/main-BfWbz8Oq.js",
+      "bytes": 4729527,
+      "sha256": "3687eb758009d06257c665c2b5f3a36de3df22c9bf0cd1661d7a3ea6b7b36322"
     }
   ],
   "runtimeEntryPoints": [
     {
       "kind": "script",
-      "file": "assets/index-CWt5hBzo.js"
+      "file": "assets/index-CxpP8L1-.js"
     },
     {
       "kind": "stylesheet",
@@ -48,7 +48,7 @@
   ],
   "comparison": "quality-review/",
   "platform": "PC keyboard and mouse",
-  "source": "Mobile cast texture assets and title-screen memory reduction",
+  "source": "Collaborator village visual handoff",
   "collaboratorBackground": {
     "sourceRevision": "bcd602c6",
     "assets": [
@@ -123,5 +123,11 @@
         "sha256": "21cf70a6d285b90ffe2ddb289e6a9036c7f0c81e2e9682a3e2f5451003d70e29"
       }
     ]
+  },
+  "sourceCommit": "4135059076e820d2c1158aff808ef70f7f5de589",
+  "collaboratorAsset": {
+    "file": "assets/collab-refresh-20261210/refresh.glb.gz",
+    "bytes": 2107523,
+    "sha256": "034f03af8342f2c9cdeb5234506b6f216b0ec545f46bd7c1c6cfae502a000c03"
   }
 }
