@@ -1,16 +1,16 @@
 {
-  "id": "day1-polish-r7-20261210",
+  "id": "day1-polish-r8-20261210",
   "deployment_status": "validated-for-publication",
-  "game_url": "https://dolphin0224-game.github.io/mou-nidoto-village-mock/?v=day1-polish-r7-20261210",
-  "chapter_url": "https://dolphin0224-game.github.io/mou-nidoto-village-mock/?v=day1-polish-r7-20261210&chapter=night-return",
+  "game_url": "https://dolphin0224-game.github.io/mou-nidoto-village-mock/?v=day1-polish-r8-20261210",
+  "chapter_url": "https://dolphin0224-game.github.io/mou-nidoto-village-mock/?v=day1-polish-r8-20261210&chapter=night-return",
   "changes": [
-    "廃村の宿の階段では入口を選べるようにし、提灯の調査は近くから行えるようにした。祠への導線、失神、空席の再演、軽量転送も継承。"
+    "食器、戸、呼吸や鼓動などの場面音を選んで持ち上げた。描画に使われなかった地面画像の先行転送を削除。夜の導線、空席の再演、軽量転送も継承。"
   ],
   "verification": [
-    "本番ビルドと715自動テスト。PCとタッチ相当で宿の入口と提灯をそれぞれ実操作。前版では新規開始から回帰後の歩行まで通過。"
+    "本番ビルドと715自動テスト。場面の音量を同条件で比較し、PCで高台から回帰後の歩行まで確認。前版では新規開始から通し操作。"
   ],
   "unresolved": [
-    "iPhone実機、本編全アソビ、初見プレイヤーによる全編評価は未確認。100点は未達。"
+    "iPhone実機、聴感、本編全アソビ、初見プレイヤーによる全編評価は未確認。100点は未達。"
   ],
   "notification": "not-sent"
 }
