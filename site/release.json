@@ -1,29 +1,29 @@
 {
-  "id": "collab-village-20261210",
-  "builtAt": "2026-12-10T00:31:55.964Z",
+  "id": "night-return-20261210",
+  "builtAt": "2026-12-10T03:20:06.381Z",
   "runtimeSchemaVersion": 2,
   "runtimeBundle": {
-    "file": "assets/index-CxpP8L1-.js",
+    "file": "assets/index-CHT98nTW.js",
     "bytes": 18569,
-    "sha256": "3c7db89b24590443c18b9cb4788a057a04a9ccfe725794f1125447d746710356"
+    "sha256": "22c6ba4dba7729512e86df492d559a331e29d16a055e41f2c07ad7999c6cea4c"
   },
   "runtimeBundles": [
     {
-      "file": "assets/index-CxpP8L1-.js",
+      "file": "assets/index-CHT98nTW.js",
       "bytes": 18569,
-      "sha256": "3c7db89b24590443c18b9cb4788a057a04a9ccfe725794f1125447d746710356"
+      "sha256": "22c6ba4dba7729512e86df492d559a331e29d16a055e41f2c07ad7999c6cea4c"
     },
     {
-      "file": "assets/main-BfWbz8Oq.js",
-      "bytes": 4729527,
-      "sha256": "3687eb758009d06257c665c2b5f3a36de3df22c9bf0cd1661d7a3ea6b7b36322"
+      "file": "assets/main-Dv0_pwrT.js",
+      "bytes": 4749114,
+      "sha256": "be2e61fa3c7eeddd3408c7f8b28ba522abc7050cf241a772323a027b74e3a875"
     }
   ],
   "runtimeAssets": [
     {
-      "file": "assets/index-CxpP8L1-.js",
+      "file": "assets/index-CHT98nTW.js",
       "bytes": 18569,
-      "sha256": "3c7db89b24590443c18b9cb4788a057a04a9ccfe725794f1125447d746710356"
+      "sha256": "22c6ba4dba7729512e86df492d559a331e29d16a055e41f2c07ad7999c6cea4c"
     },
     {
       "file": "assets/index-DezVFinX.css",
@@ -31,15 +31,15 @@
       "sha256": "30538a1efd99a703e83ed86bb6d3d71212e02f666ac102de031c7c85710ff90f"
     },
     {
-      "file": "assets/main-BfWbz8Oq.js",
-      "bytes": 4729527,
-      "sha256": "3687eb758009d06257c665c2b5f3a36de3df22c9bf0cd1661d7a3ea6b7b36322"
+      "file": "assets/main-Dv0_pwrT.js",
+      "bytes": 4749114,
+      "sha256": "be2e61fa3c7eeddd3408c7f8b28ba522abc7050cf241a772323a027b74e3a875"
     }
   ],
   "runtimeEntryPoints": [
     {
       "kind": "script",
-      "file": "assets/index-CxpP8L1-.js"
+      "file": "assets/index-CHT98nTW.js"
     },
     {
       "kind": "stylesheet",
@@ -48,7 +48,7 @@
   ],
   "comparison": "quality-review/",
   "platform": "PC keyboard and mouse",
-  "source": "Collaborator village visual handoff",
+  "source": "Night journey and solitary bus return",
   "collaboratorBackground": {
     "sourceRevision": "bcd602c6",
     "assets": [

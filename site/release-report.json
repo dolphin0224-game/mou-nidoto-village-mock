@@ -1,18 +1,15 @@
 {
-  "id": "collab-village-20261210",
+  "id": "night-return-20261210",
   "deployment_status": "validated-for-publication",
-  "game_url": "https://dolphin0224-game.github.io/mou-nidoto-village-mock/?v=collab-village-20261210",
-  "source_commit": "4135059076e820d2c1158aff808ef70f7f5de589",
+  "game_url": "https://dolphin0224-game.github.io/mou-nidoto-village-mock/?v=night-return-20261210",
   "changes": [
-    "資料室の外観・内装・階段と出入口、診療所の積み石、住宅街の木箱と甕を共同素材で更新。"
+    "少女発見から宿の夕餉、夜の祠への歩行、廃村探索、高台の巨大な眼、主人公と運転手だけのバスへの回帰を接続。"
   ],
   "verification": [
-    "Vite production build and 689 existing tests.",
-    "Local browser QA: approach the archive, enter it, read the visit record, and return to the schoolyard."
+    "本番ビルドと既存・更新テスト690件。ローカルPC操作で少女との会話からバスを降りるまで通し確認。"
   ],
   "unresolved": [
-    "Unity scene’s seamless archive remains a room transition in the browser; other Unity house edits are not part of this port.",
-    "Physical iPhone testing not performed."
+    "台詞は字幕。スマホ実機と全アソビの回帰は未実施。"
   ],
   "notification": "not-sent"
 }
