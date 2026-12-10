@@ -1,15 +1,16 @@
 {
-  "id": "night-direction-r2-20261210",
+  "id": "day1-polish-20261210",
   "deployment_status": "validated-for-publication",
-  "game_url": "https://dolphin0224-game.github.io/mou-nidoto-village-mock/?v=night-direction-r2-20261210",
+  "game_url": "https://dolphin0224-game.github.io/mou-nidoto-village-mock/?v=day1-polish-20261210",
+  "chapter_url": "https://dolphin0224-game.github.io/mou-nidoto-village-mock/?v=day1-polish-20261210&chapter=night-return",
   "changes": [
-    "夜の章の101項目を点検し97項目を反映。夕餉から回帰までの芝居、オリジナル音響、廃村の手掛かり、操作・試遊導線を更新。"
+    "初日の夕食・就寝から祠と空のバスまでの演出、伏線、実録音、歩行と会話の操作を更新。共同背景・平時ポスプロの実装は同じ。"
   ],
   "verification": [
-    "本番ビルドと既存・更新テスト696件。ローカルPC操作で少女との会話からバスを降りるまで通し確認。"
+    "本番ビルド、705自動テスト、PCの通常入力で少女から帰りのバスを降りるまで連続通過。"
   ],
   "unresolved": [
-    "新録音声、食事の専用手付け、寝返り、全住宅の経年内装は範囲外。iPhone実機は未検証。"
+    "iPhone実機、本編全アソビ、初見プレイヤーによる全編評価は未確認。100点は未達。"
   ],
   "notification": "not-sent"
 }

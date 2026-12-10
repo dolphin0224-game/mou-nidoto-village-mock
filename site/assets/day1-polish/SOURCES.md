@@ -1,0 +1,26 @@
+# Initial-day scene assets
+
+These files are scoped to the night chapter and return coach, under `assets/day1-polish`.
+
+| Shipped file | Source | Treatment |
+| --- | --- | --- |
+| `supper-crockery.wav` | Kenney RPG Audio, `metalPot2.ogg` | Mono PCM, 24 kHz |
+| `cloth-fold.wav` | Kenney RPG Audio, `cloth3.ogg` | Mono PCM, 24 kHz |
+| `old-door.wav` | Kenney RPG Audio, `doorOpen_2.ogg` | Mono PCM, 24 kHz |
+| `seat-creak.wav` | Kenney RPG Audio, `creak2.ogg` | Mono PCM, 24 kHz |
+| `ground-impact.wav` | Kenney RPG Audio, `dropLeather.ogg` | Mono PCM, 24 kHz |
+| `bus-idle.m4a` | qubodup, Bus Motor/Engine Sound Loop, Freesound 54909 | 33–840 Hz filtered, mono AAC |
+| `bus-prelap.wav` | qubodup, Bus Motor/Engine Sound Loop, Freesound 54909 | Filtered 1.4 s excerpt, enveloped, mono PCM |
+| `inhale.wav` | guitargeorge-2, Inhale.wav, Freesound 608216 | Band-limited, short fades, mono PCM |
+| `iris-fibres.webp` | Original material generated with the built-in Codex image tool | 512 × 512 WebP; the game shader supplies the shape, gaze, pupil and reflected light |
+
+Audio is CC0 1.0. The Kenney download was taken from the author's OpenGameArt mirror. Freesound provided the HQ playback encodes of the CC0 recordings.
+
+- [Kenney RPG Audio](https://kenney.nl/assets/rpg-audio) · [Author's OpenGameArt post](https://opengameart.org/content/50-rpg-sound-effects)
+- [qubodup's bus recording](https://freesound.org/people/qubodup/sounds/54909/)
+- [guitargeorge-2's breathing recording](https://freesound.org/people/guitargeorge-2/sounds/608216/)
+- [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)
+
+## Iris prompt
+
+Create a single square 1024x1024 original CGI flat material texture for the iris surface of a cosmic apparition in a game. Straight-on unlit albedo texture viewed orthographic with no perspective, no lighting, NO centered black pupil; a separate shader will provide the pupil, glint and dark aperture. This is a MATTE iris macro specimen, dark copper brown, desaturated cool pewter fibres interleaved with black-red creases, natural irregular radial weathering like fibres in an iris, striking outer darker limbic ring, vein-like fine details distributed in irregular sections. Central radial origin precisely at (50%,50%), growing organically all the way toward the outer edges with visually continuous opaque background. Squared image filled to borders, with the outer dark ring seen around radius 46% of image width. Apply subtle asymmetry in densities and colors that reads clearly at 60 pixels. Single texture tile. No eye outline, no sclera, no eyelids, no eyebrows, no anatomy beyond this material, no graphic dots, no text or labels, no palette samples, no logo, no reflection nor highlights, no bright neon, no external franchise references. Detailed AAA-style photographed material quality, earthy physical surface. The colors must stay dark and nuanced rather than bright orange.

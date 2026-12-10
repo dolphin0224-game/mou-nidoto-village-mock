@@ -18,3 +18,5 @@
 - 字幕・到着カード：Klee One / Fontworks / SIL Open Font License 1.1 (assets/fonts/KleeOne-OFL.txt)。
 
 - ノーマル会話の日常モーション5種：Mesh2Motion / CC0。https://mesh2motion.org/
+
+- 初日の夜の追加効果音は Kenney、qubodup、guitargeorge-2 の CC0 素材を使用。初日の素材一覧は assets/day1-polish/SOURCES.md。

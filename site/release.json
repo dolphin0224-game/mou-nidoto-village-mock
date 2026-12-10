@@ -1,45 +1,45 @@
 {
-  "id": "night-direction-r2-20261210",
-  "builtAt": "2026-12-10T03:54:45.186Z",
+  "id": "day1-polish-20261210",
+  "builtAt": "2026-12-10T04:40:42.000Z",
   "runtimeSchemaVersion": 2,
   "runtimeBundle": {
-    "file": "assets/index-DRYKoZD9.js",
+    "file": "assets/index-BbcCk4ZJ.js",
     "bytes": 18569,
-    "sha256": "e82b3736c4537faa40fd965f8771f9af7d380c16939a5b583a396b3d92ab8b95"
+    "sha256": "9748d253e12141b8f906ccda1810fb73350725f507b91f22e2d966d9e09f2f32"
   },
   "runtimeBundles": [
     {
-      "file": "assets/index-DRYKoZD9.js",
+      "file": "assets/index-BbcCk4ZJ.js",
       "bytes": 18569,
-      "sha256": "e82b3736c4537faa40fd965f8771f9af7d380c16939a5b583a396b3d92ab8b95"
+      "sha256": "9748d253e12141b8f906ccda1810fb73350725f507b91f22e2d966d9e09f2f32"
     },
     {
-      "file": "assets/main-CG6pv7cQ.js",
-      "bytes": 4764947,
-      "sha256": "709f583a0b119087486cb51412fe6e6319267ec96f8f0766ddbe324c4ec905ad"
+      "file": "assets/main-5X6Ckwlk.js",
+      "bytes": 4784140,
+      "sha256": "8cde57be1cdc2b6c6f2a5c9c830c54ca9d10a9ede75f00396c0bfe7308612d59"
     }
   ],
   "runtimeAssets": [
+    {
+      "file": "assets/index-BbcCk4ZJ.js",
+      "bytes": 18569,
+      "sha256": "9748d253e12141b8f906ccda1810fb73350725f507b91f22e2d966d9e09f2f32"
+    },
     {
       "file": "assets/index-DBTz-orS.css",
       "bytes": 20552,
       "sha256": "b11fe06259e833935d20cbfdd29577a3295ade3d9ec2001cc4d36bf69eb64ee5"
     },
     {
-      "file": "assets/index-DRYKoZD9.js",
-      "bytes": 18569,
-      "sha256": "e82b3736c4537faa40fd965f8771f9af7d380c16939a5b583a396b3d92ab8b95"
-    },
-    {
-      "file": "assets/main-CG6pv7cQ.js",
-      "bytes": 4764947,
-      "sha256": "709f583a0b119087486cb51412fe6e6319267ec96f8f0766ddbe324c4ec905ad"
+      "file": "assets/main-5X6Ckwlk.js",
+      "bytes": 4784140,
+      "sha256": "8cde57be1cdc2b6c6f2a5c9c830c54ca9d10a9ede75f00396c0bfe7308612d59"
     }
   ],
   "runtimeEntryPoints": [
     {
       "kind": "script",
-      "file": "assets/index-DRYKoZD9.js"
+      "file": "assets/index-BbcCk4ZJ.js"
     },
     {
       "kind": "stylesheet",
@@ -48,7 +48,7 @@
   ],
   "comparison": "quality-review/",
   "platform": "PC keyboard and mouse",
-  "source": "Night chapter direction, original audio and interaction polish",
+  "source": "Day-one night sequence, original iris scene and input polish",
   "collaboratorBackground": {
     "sourceRevision": "bcd602c6",
     "assets": [
@@ -124,10 +124,62 @@
       }
     ]
   },
-  "sourceCommit": "4135059076e820d2c1158aff808ef70f7f5de589",
+  "sourceCommit": "a3511b0f5bcc2533172e24e82bc852c1cd444458",
   "collaboratorAsset": {
     "file": "assets/collab-refresh-20261210/refresh.glb.gz",
     "bytes": 2107523,
     "sha256": "034f03af8342f2c9cdeb5234506b6f216b0ec545f46bd7c1c6cfae502a000c03"
-  }
+  },
+  "dayOneAssets": [
+    {
+      "file": "assets/day1-polish/bus-idle.m4a",
+      "bytes": 85136,
+      "sha256": "2667c08fa2d0f2406b50ff87ca7e89e7b160a64fbefd7ab66f1e4aff856fa41b"
+    },
+    {
+      "file": "assets/day1-polish/bus-prelap.wav",
+      "bytes": 44878,
+      "sha256": "2dbc020b9d2a7a3b16000e21fcf16d2258ae142286f623b4359e0845d8220368"
+    },
+    {
+      "file": "assets/day1-polish/cloth-fold.wav",
+      "bytes": 22954,
+      "sha256": "06f1f825120457fed8e7a6006ee999d22f9d47873785d66271a8f9208b557812"
+    },
+    {
+      "file": "assets/day1-polish/ground-impact.wav",
+      "bytes": 20002,
+      "sha256": "5dbf8169ef49ed96d4537b1b15c424cc577c95ec34169522653a541c3b832cfa"
+    },
+    {
+      "file": "assets/day1-polish/inhale.wav",
+      "bytes": 54288,
+      "sha256": "31912dc67981b1895763b7d8635056736202fa853844ed93c15d4effb2beaf8e"
+    },
+    {
+      "file": "assets/day1-polish/iris-fibres.webp",
+      "bytes": 27160,
+      "sha256": "fd52237a3483012a7c36399b90236aecb722ddb0d15feca88cfaeb5740944131"
+    },
+    {
+      "file": "assets/day1-polish/old-door.wav",
+      "bytes": 67918,
+      "sha256": "c43cc272a7f5ce75540116221b85778476a96e968084be331627d76f4761f65a"
+    },
+    {
+      "file": "assets/day1-polish/seat-creak.wav",
+      "bytes": 39926,
+      "sha256": "b729ef512666384ad703403d4682a6ed2e9d5a5614263a8522e023676b9656ee"
+    },
+    {
+      "file": "assets/day1-polish/SOURCES.md",
+      "bytes": 2917,
+      "sha256": "6c0e70881d9f115ae1ca8bdc6ee7519125590e139c0b19dbacf1269b83da6345"
+    },
+    {
+      "file": "assets/day1-polish/supper-crockery.wav",
+      "bytes": 45092,
+      "sha256": "c52641f71da1546226c160753d1d8c4f524d53ee81a1f477d585443d1a8ca761"
+    }
+  ]
 }
