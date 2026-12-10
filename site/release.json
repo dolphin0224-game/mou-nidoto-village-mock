@@ -1,54 +1,54 @@
 {
-  "id": "day1-cloud-startup-20261210",
-  "builtAt": "2026-12-10T07:43:37.515Z",
+  "id": "day1-night-walk-20261210",
+  "builtAt": "2026-12-10T08:40:57.259Z",
   "runtimeSchemaVersion": 2,
   "runtimeBundle": {
-    "file": "assets/index-tMhLmQ9s.js",
-    "bytes": 19652,
-    "sha256": "f7e4a981198868d29f60a4366573983d9c90544bcf59e1025c3b4eb554b5fbe2"
+    "file": "assets/index-BJejS3q2.js",
+    "bytes": 20008,
+    "sha256": "d5957d2c76d9de76ee47738543aee3b77a88d85e41f6714187115aeeeb1cb835"
   },
   "runtimeBundles": [
     {
-      "file": "assets/index-tMhLmQ9s.js",
-      "bytes": 19652,
-      "sha256": "f7e4a981198868d29f60a4366573983d9c90544bcf59e1025c3b4eb554b5fbe2"
+      "file": "assets/index-BJejS3q2.js",
+      "bytes": 20008,
+      "sha256": "d5957d2c76d9de76ee47738543aee3b77a88d85e41f6714187115aeeeb1cb835"
     },
     {
-      "file": "assets/main-BS9oGEq8.js",
-      "bytes": 4872301,
-      "sha256": "7809383902da04ff7f126d3854587c36267826969f8982fd06f62fd258ff8add"
+      "file": "assets/main-Dg_jxpU_.js",
+      "bytes": 4900368,
+      "sha256": "c9c7068480aaab408c0880305c6e74763bf1db2aaf8b7e4968d41030c328a6fe"
     }
   ],
   "runtimeAssets": [
     {
-      "file": "assets/index-DhCl_Dpy.css",
-      "bytes": 20554,
-      "sha256": "1236cb6f8def5891af29b5b6b974f5b04a8c1e2a4aea141e17b0c9afeb15498e"
+      "file": "assets/index-BJejS3q2.js",
+      "bytes": 20008,
+      "sha256": "d5957d2c76d9de76ee47738543aee3b77a88d85e41f6714187115aeeeb1cb835"
     },
     {
-      "file": "assets/index-tMhLmQ9s.js",
-      "bytes": 19652,
-      "sha256": "f7e4a981198868d29f60a4366573983d9c90544bcf59e1025c3b4eb554b5fbe2"
+      "file": "assets/index-Dvpx-7ZD.css",
+      "bytes": 21568,
+      "sha256": "a4a1d0e5391e3e9ab2d15dfcd243e8006695ea060cc59d247d41926e4cbf89a3"
     },
     {
-      "file": "assets/main-BS9oGEq8.js",
-      "bytes": 4872301,
-      "sha256": "7809383902da04ff7f126d3854587c36267826969f8982fd06f62fd258ff8add"
+      "file": "assets/main-Dg_jxpU_.js",
+      "bytes": 4900368,
+      "sha256": "c9c7068480aaab408c0880305c6e74763bf1db2aaf8b7e4968d41030c328a6fe"
     }
   ],
   "runtimeEntryPoints": [
     {
       "kind": "script",
-      "file": "assets/index-tMhLmQ9s.js"
+      "file": "assets/index-BJejS3q2.js"
     },
     {
       "kind": "stylesheet",
-      "file": "assets/index-DhCl_Dpy.css"
+      "file": "assets/index-Dvpx-7ZD.css"
     }
   ],
   "comparison": "quality-review/",
   "platform": "PC keyboard and mouse",
-  "source": "Cloud-layer apparition, save resume and light profile transfer",
+  "source": "Night walk, abandoned inn, and compact mobile textures",
   "collaboratorBackground": {
     "sourceRevision": "bcd602c6",
     "assets": [
@@ -124,7 +124,7 @@
       }
     ]
   },
-  "sourceCommit": "8c936f3f116c8b1ce7fe3a42c8254803cf10a0ce",
+  "sourceCommit": "8f22e48fb865666b82efb4113c492359653d17e8",
   "collaboratorAsset": {
     "file": "assets/collab-refresh-20261210/refresh.glb.gz",
     "bytes": 2107523,
@@ -147,6 +147,11 @@
       "sha256": "06f1f825120457fed8e7a6006ee999d22f9d47873785d66271a8f9208b557812"
     },
     {
+      "file": "assets/day1-polish/exterior-wind.m4a",
+      "bytes": 107580,
+      "sha256": "f9fcf8b2c40432e351bff2dd4930d33b98b8405b8340a908dd502686557ce939"
+    },
+    {
       "file": "assets/day1-polish/ground-impact.wav",
       "bytes": 20002,
       "sha256": "5dbf8169ef49ed96d4537b1b15c424cc577c95ec34169522653a541c3b832cfa"
@@ -162,6 +167,11 @@
       "sha256": "fd52237a3483012a7c36399b90236aecb722ddb0d15feca88cfaeb5740944131"
     },
     {
+      "file": "assets/day1-polish/leaf-gust.wav",
+      "bytes": 84078,
+      "sha256": "c929b1fb8ba9616f161edbbb20401c1adeb8889fe81127b1cba9bc85e3c19f44"
+    },
+    {
       "file": "assets/day1-polish/old-door.wav",
       "bytes": 67918,
       "sha256": "c43cc272a7f5ce75540116221b85778476a96e968084be331627d76f4761f65a"
@@ -173,8 +183,8 @@
     },
     {
       "file": "assets/day1-polish/SOURCES.md",
-      "bytes": 3737,
-      "sha256": "efb4d81a6fbe0d51a00743dc521e95d1be44cc7903e6a63ea18bff4aab03972d"
+      "bytes": 4209,
+      "sha256": "83518382c13275bf0dfc57c36cd4d2c4abe57488b5c7e3143d3a2080678d511b"
     },
     {
       "file": "assets/day1-polish/supper-crockery.wav",
@@ -792,6 +802,618 @@
       "file": "assets/original/textures/light-512/tex-98-5d7c3cdb5910-q92.webp",
       "bytes": 30038,
       "sha256": "2e1e2d3de624f2643722d518d3ab34ec15aae711c85935aae1c672ae79bcf91e"
+    }
+  ],
+  "compactTextureAssets": [
+    {
+      "file": "assets/original/textures/compact-256/manifest.json",
+      "bytes": 36673,
+      "sha256": "8fafb0857b077308fb5ecc4fb6597d738ac3c52831b384ec6041cc14de02f7ed"
+    },
+    {
+      "file": "assets/original/textures/compact-256/bark-c5bc3aaea2a3-256.webp",
+      "bytes": 81658,
+      "sha256": "dc55c532b492eed44b7b389ca482b2edc1d52c68ccffd34f1746463da6d6bce4"
+    },
+    {
+      "file": "assets/original/textures/compact-256/furniture-0-0acb9bb9b035-256.webp",
+      "bytes": 9920,
+      "sha256": "633cab67b87d563eceb44a41381186ffda420be3e9f86a3d36198505d47465af"
+    },
+    {
+      "file": "assets/original/textures/compact-256/furniture-10-1d0bb17ad181-256.webp",
+      "bytes": 3934,
+      "sha256": "61f2f7c4715d5dc6d99db1e34b869f748f758669d2da03bce724631813d22efb"
+    },
+    {
+      "file": "assets/original/textures/compact-256/furniture-11-30c368d7916a-256.webp",
+      "bytes": 73388,
+      "sha256": "df8ee6a11c540cb77cf7c403fee20ff8e0da0895000dc5e6cf6c03f5fc4cd63d"
+    },
+    {
+      "file": "assets/original/textures/compact-256/furniture-13-81fb3a1dd00a-256.webp",
+      "bytes": 5234,
+      "sha256": "7e57123fd10542218a829f2a0547958d9e7b2faf6b0608e05f238c071b547bd2"
+    },
+    {
+      "file": "assets/original/textures/compact-256/furniture-15-f75f58b8483f-256.webp",
+      "bytes": 11830,
+      "sha256": "3a717503d7a2663e1acc298c5d91cfead9bca3a239de75d7d14aa7942de85f94"
+    },
+    {
+      "file": "assets/original/textures/compact-256/furniture-17-79ad93a0b0e9-256.webp",
+      "bytes": 5280,
+      "sha256": "a1719671cec3596e74f523dff40d6edfcd89ef6cd2fd8bd028d170fdd529dd55"
+    },
+    {
+      "file": "assets/original/textures/compact-256/furniture-19-12e882d356ab-256.webp",
+      "bytes": 2640,
+      "sha256": "711fcb5547becd5949e1c7a7033ca59ba7eeb5d145b69538c4cc7a85ccea7e26"
+    },
+    {
+      "file": "assets/original/textures/compact-256/furniture-2-75d8c081ae7a-256.webp",
+      "bytes": 4382,
+      "sha256": "ae4488f1e69feeb81f3e7c148439ed8ccdeb14fd13a51eeb19f5fcce1f804594"
+    },
+    {
+      "file": "assets/original/textures/compact-256/furniture-21-0c67f01d4e12-256.webp",
+      "bytes": 7398,
+      "sha256": "e3ba3ebd07ba3530db355e80e2bd16ccf0510ba07140f3d119c35f63ee1eca00"
+    },
+    {
+      "file": "assets/original/textures/compact-256/furniture-23-aa92efcad2b2-256.webp",
+      "bytes": 48166,
+      "sha256": "ae5382d40108f4ab57592cdc66ba23ecdd336d04e658e9ea5a435113f683ce06"
+    },
+    {
+      "file": "assets/original/textures/compact-256/furniture-24-0e01480d910b-256.webp",
+      "bytes": 10096,
+      "sha256": "6da88b54e2ce40e615eeae72881c4203a89dbc4ef4c185ccfe9314270699458e"
+    },
+    {
+      "file": "assets/original/textures/compact-256/furniture-26-c9f7178d742f-256.webp",
+      "bytes": 5012,
+      "sha256": "147143f44e13c6fac39106faf21bc8d1c3b075dc2c985bc11ce66f96229e0bef"
+    },
+    {
+      "file": "assets/original/textures/compact-256/furniture-4-6f68a02f90f5-256.webp",
+      "bytes": 3440,
+      "sha256": "0fd4cf25db37d0cccccd9f699ef2aa36fdeec81cef4c87b4520e4dfb6dae6114"
+    },
+    {
+      "file": "assets/original/textures/compact-256/furniture-6-d594c8b3cb7e-256.webp",
+      "bytes": 6262,
+      "sha256": "1fb7a13e25c10b33af07006845e7e1f09a773b1163445958a888ecf69262e0dd"
+    },
+    {
+      "file": "assets/original/textures/compact-256/furniture-8-232f131c0cde-256.webp",
+      "bytes": 44650,
+      "sha256": "b945b2f5319c8e3e1948427f6a654d5c88d6c884233b02ebb6546e78d04fdfcc"
+    },
+    {
+      "file": "assets/original/textures/compact-256/garden-0-d9759437799b-256.webp",
+      "bytes": 102000,
+      "sha256": "b38a8fb8598593a78a5df7290c7100e16b74b6c4298e56ccb87fa37ace106f2c"
+    },
+    {
+      "file": "assets/original/textures/compact-256/garden-1-9fd130d80144-256.webp",
+      "bytes": 136792,
+      "sha256": "f4cd8e9fde8dedd034434d55c1006ea6e62e980f4bba5a5a073a499bb7785550"
+    },
+    {
+      "file": "assets/original/textures/compact-256/garden-10-be76365dfd94-256.webp",
+      "bytes": 54600,
+      "sha256": "ba0dbdaa57cda247fb1f515fc8de22af80ea36593d7609ce2aff086e6ddc8b6f"
+    },
+    {
+      "file": "assets/original/textures/compact-256/garden-11-5394715ab3db-256.webp",
+      "bytes": 71510,
+      "sha256": "3f1edb43a5c639f1678f74f7103fd1ef8c7276c4633f915c2baa28026e167e76"
+    },
+    {
+      "file": "assets/original/textures/compact-256/garden-12-9e7899e54107-256.webp",
+      "bytes": 7008,
+      "sha256": "4dce91e093fd577f8e229d7b75bbe5e746944c1aab63fc966015f797291bb69a"
+    },
+    {
+      "file": "assets/original/textures/compact-256/garden-13-22965822825d-256.webp",
+      "bytes": 50084,
+      "sha256": "c08a2aa6f0d58db8e027f745fa15b88da9cd87cededc7809ffa3e0db708dfd4b"
+    },
+    {
+      "file": "assets/original/textures/compact-256/garden-14-f6f4f4a3af58-256.webp",
+      "bytes": 91390,
+      "sha256": "0bebae61b57df4bceeb6fd402e44997f67bee05acea93c63f45f7c0f0603de5a"
+    },
+    {
+      "file": "assets/original/textures/compact-256/garden-15-5af011f96c67-256.webp",
+      "bytes": 58348,
+      "sha256": "4dfe235494ef554cba1e2e0935c4c7ffd399ab27c24da41eaad0c438f4c6eadf"
+    },
+    {
+      "file": "assets/original/textures/compact-256/garden-16-83f9e13b3cb5-256.webp",
+      "bytes": 108408,
+      "sha256": "fadf760b5262a3c4fb89476dd954b147404dd0fb7946b0d093232770856c56af"
+    },
+    {
+      "file": "assets/original/textures/compact-256/garden-17-b89dfcbcceef-256.webp",
+      "bytes": 150616,
+      "sha256": "9547b9a26a6484656f5fa2ea7d5e3664d0df76db5c584b622d126a28b5381ab7"
+    },
+    {
+      "file": "assets/original/textures/compact-256/garden-18-bf3bcb407a48-256.webp",
+      "bytes": 25328,
+      "sha256": "4ffabac402dfdac394fa020d14b5710c84b6d76cea08bc70fec9b22b4b33e88b"
+    },
+    {
+      "file": "assets/original/textures/compact-256/garden-19-504618c153e2-256.webp",
+      "bytes": 78476,
+      "sha256": "24e6d51e3167b0a1bf7b8b2964f181a4246b9ebc5413dad5d0edabc4ce1afd11"
+    },
+    {
+      "file": "assets/original/textures/compact-256/garden-2-8bb51789ca40-256.webp",
+      "bytes": 70946,
+      "sha256": "0d3ff6ae40262db4c64a028c226650ec7ce9ca2c66c2b2528d51a18d83db3732"
+    },
+    {
+      "file": "assets/original/textures/compact-256/garden-3-bcb24e48bfd6-256.webp",
+      "bytes": 47926,
+      "sha256": "d2bc9c3b0f71b26e82460f00b51f9cd091cac32202b7f9c4fe75dd495205895e"
+    },
+    {
+      "file": "assets/original/textures/compact-256/garden-4-6ee1dc06e667-256.webp",
+      "bytes": 98012,
+      "sha256": "861638d3f4370adec6a239515b693dc50b1325d823bfa941f012d7779733d2df"
+    },
+    {
+      "file": "assets/original/textures/compact-256/garden-5-fe3f539c2b01-256.webp",
+      "bytes": 105610,
+      "sha256": "4dde115739af68370a9d30b0bb1c36139690a90fdee2d1c6573111db53d9356a"
+    },
+    {
+      "file": "assets/original/textures/compact-256/garden-6-8e505221d5ed-256.webp",
+      "bytes": 61714,
+      "sha256": "84bfb21799fd13318a9aaf1248c6f3a425c7bce3e9f75bedda8e748400919bcd"
+    },
+    {
+      "file": "assets/original/textures/compact-256/garden-7-b4b44616cac7-256.webp",
+      "bytes": 81960,
+      "sha256": "3f4939a3e9fcab2c730801e4488a51c54992d17c1276dcc590777a5c0bf8af27"
+    },
+    {
+      "file": "assets/original/textures/compact-256/garden-8-8d0e130bb0bb-256.webp",
+      "bytes": 5422,
+      "sha256": "28d300ac0153cd3c2e6f93e8e28ab04460fe7e83be5cd895dde545ec855fcb31"
+    },
+    {
+      "file": "assets/original/textures/compact-256/garden-9-786572f093dc-256.webp",
+      "bytes": 27422,
+      "sha256": "afee232c61e64c2e9b29cc6dc128c20264cec42a8bd4dd9217b308fb6d89593e"
+    },
+    {
+      "file": "assets/original/textures/compact-256/lodge-0-32c906a5a813-256.webp",
+      "bytes": 13882,
+      "sha256": "68d629c8df6ba2605517a39201422e5ae3fd29e0c7d005ffacc31b8bb3f58d8d"
+    },
+    {
+      "file": "assets/original/textures/compact-256/lodge-1-fa6a7ca6e216-256.webp",
+      "bytes": 57936,
+      "sha256": "cb2ee17acf37ecfd27636ec5f3c3f463f8eb5e31c9fe185331c628159ccf0bb0"
+    },
+    {
+      "file": "assets/original/textures/compact-256/lodge-2-d2531728ef81-256.webp",
+      "bytes": 610,
+      "sha256": "93169306de6dd77efba0b9d38a57cef16e5e0729bd85550b276b6d96441f0aa2"
+    },
+    {
+      "file": "assets/original/textures/compact-256/owned-bridge-color-63f6b773b812-256.webp",
+      "bytes": 19416,
+      "sha256": "c7b3001f955f68fb778e7f74757b85f1fe5c8fd19b5542fbff47b088bf274b45"
+    },
+    {
+      "file": "assets/original/textures/compact-256/owned-bridge-normal-f340523348e7-256.webp",
+      "bytes": 87804,
+      "sha256": "cece4db7d1ced4f2aedd6cd33f6b2eeb4a62bf4032b72920c7c181090828c71e"
+    },
+    {
+      "file": "assets/original/textures/compact-256/owned-bridge-orm-4cf853ea2241-256.webp",
+      "bytes": 91388,
+      "sha256": "c05ea886e097642068298619f62d40527bedef61606c8e48b680384023636303"
+    },
+    {
+      "file": "assets/original/textures/compact-256/owned-fern-color-8cf2842e2442-256.webp",
+      "bytes": 100334,
+      "sha256": "98058a75e0b468d90126cd63603933937d160c701123563a6f8b51167217e991"
+    },
+    {
+      "file": "assets/original/textures/compact-256/prop-0-b6d02947eade-256.webp",
+      "bytes": 11776,
+      "sha256": "a683350edd379b5a1f903aaaa681cca7424664dd5dabca000811110e72c695e8"
+    },
+    {
+      "file": "assets/original/textures/compact-256/prop-4-07af06d05a23-256.webp",
+      "bytes": 78856,
+      "sha256": "ef39e953b92a235ba6747b01fe6b11cf4c0b1df1f2290ce8fb0f34b31f9b1698"
+    },
+    {
+      "file": "assets/original/textures/compact-256/prop-6-223e9c572ce9-256.webp",
+      "bytes": 51930,
+      "sha256": "d295ab278372463e12a44283a5ab947b68ca13af17950382ca14c81462de5b6f"
+    },
+    {
+      "file": "assets/original/textures/compact-256/prop-7-be4b89b3728b-256.webp",
+      "bytes": 81932,
+      "sha256": "5a66c8f02d3ab2eb927a1dc9e69d8e33f34953d362109074ce1a7360294d649a"
+    },
+    {
+      "file": "assets/original/textures/compact-256/prop-8-644af9d1907d-256.webp",
+      "bytes": 152258,
+      "sha256": "49ca2747a6a428c1344bcf436cd340ebd55a3da05ddf5765c96d4474455ae8cd"
+    },
+    {
+      "file": "assets/original/textures/compact-256/prop-9-1fceb89494d4-256.webp",
+      "bytes": 104208,
+      "sha256": "3dcac71abb6357dd5150ea4458305dc6de5a1cd9cd220402b5eb25a083316a8a"
+    },
+    {
+      "file": "assets/original/textures/compact-256/shrine-0-86a07823ea76-256.webp",
+      "bytes": 37816,
+      "sha256": "2f1f0377f18ce3990ccf860fa5451d1e744553a7cf8af0d4da24bb445552fd8d"
+    },
+    {
+      "file": "assets/original/textures/compact-256/shrine-1-a8d256577131-256.webp",
+      "bytes": 62848,
+      "sha256": "3961b390b53906b4ebd9296d573364c99ff4eb8c3dfe43f3a2e04de50a0c5938"
+    },
+    {
+      "file": "assets/original/textures/compact-256/shrine-2-ea0e074d5a77-256.webp",
+      "bytes": 122660,
+      "sha256": "2226e72008399ad300ce2e3e024fd43477a7a7695d0bfdb07d1f411aba088122"
+    },
+    {
+      "file": "assets/original/textures/compact-256/shrine-3-2b7eaf1a38c8-256.webp",
+      "bytes": 79200,
+      "sha256": "8b470256213fc19141d10c3995ccaaa66a16369478cb4918f2e67ae9e89924c8"
+    },
+    {
+      "file": "assets/original/textures/compact-256/shrine-4-22720594a863-256.webp",
+      "bytes": 141184,
+      "sha256": "691a73824fd165f3b6fcfc7c3fe0a257cc7f016558ec7a70cf0112bad9724e32"
+    },
+    {
+      "file": "assets/original/textures/compact-256/shrine-5-1003352ff78c-256.webp",
+      "bytes": 77458,
+      "sha256": "d9ceae44a5674c7c51415cba685fdfb77b28eb046bc4bbf3e7f3de72eca2e40f"
+    },
+    {
+      "file": "assets/original/textures/compact-256/shrine-6-1bbb107272d3-256.webp",
+      "bytes": 125638,
+      "sha256": "d2ddfe224c2799a1a257dba029320769fb25764c7f30e1de334d7d774d8d589a"
+    },
+    {
+      "file": "assets/original/textures/compact-256/shrine-7-100bffb71b20-256.webp",
+      "bytes": 78966,
+      "sha256": "1f219261f2f24c5eb0844ebdcce6f4eebd34de7b5d6f15fa882c856b860d4808"
+    },
+    {
+      "file": "assets/original/textures/compact-256/shrine-8-6e090aed9c27-256.webp",
+      "bytes": 57238,
+      "sha256": "bcb7c0b288ec813e21e24754eda7168aa78f441ae84c7b94fa52fbffcfcf97b4"
+    },
+    {
+      "file": "assets/original/textures/compact-256/shrine-9-6bbe05b73fd1-256.webp",
+      "bytes": 28690,
+      "sha256": "578369893a894b46262bacc27ffe33e9c3e82caff6491d378dada16ca00ed53f"
+    },
+    {
+      "file": "assets/original/textures/compact-256/tex-0-87fbab0dacd1-256.webp",
+      "bytes": 108014,
+      "sha256": "c08d5b14811ae9930badc91e75a105b129ab52f4ce675a4266892244f0b74d3b"
+    },
+    {
+      "file": "assets/original/textures/compact-256/tex-100-c53396492593-256.webp",
+      "bytes": 4498,
+      "sha256": "2e50d75a86ca1b64df451c1bbe4408d1a7900cd9f9b4d4106b1c45587456aa11"
+    },
+    {
+      "file": "assets/original/textures/compact-256/tex-102-fe1e25d85a87-256.webp",
+      "bytes": 2268,
+      "sha256": "7f1fead05da8a1784c26898168f758e06d18f591d4b25de3973d2f5c9f620fed"
+    },
+    {
+      "file": "assets/original/textures/compact-256/tex-104-5f0fc631ba78-256.webp",
+      "bytes": 2326,
+      "sha256": "09caf7b2e97544a1fdfb0fca307fe558fe2ae6aab294107dc0513b1a3c9cfd2b"
+    },
+    {
+      "file": "assets/original/textures/compact-256/tex-105-c9f7178d742f-256.webp",
+      "bytes": 5012,
+      "sha256": "147143f44e13c6fac39106faf21bc8d1c3b075dc2c985bc11ce66f96229e0bef"
+    },
+    {
+      "file": "assets/original/textures/compact-256/tex-107-12e882d356ab-256.webp",
+      "bytes": 2640,
+      "sha256": "711fcb5547becd5949e1c7a7033ca59ba7eeb5d145b69538c4cc7a85ccea7e26"
+    },
+    {
+      "file": "assets/original/textures/compact-256/tex-11-19d2f1dff064-256.webp",
+      "bytes": 39948,
+      "sha256": "2a29dcde6862afed8e9e3a13a9873d594269c79624590a3a4d8a261ddc3c5eb4"
+    },
+    {
+      "file": "assets/original/textures/compact-256/tex-12-57a415d22167-256.webp",
+      "bytes": 74994,
+      "sha256": "762324c34dcc7920fbd77cae885c0ab7adcfa6ca097e7695ce50eb5f300626bf"
+    },
+    {
+      "file": "assets/original/textures/compact-256/tex-13-fccde4a35279-256.webp",
+      "bytes": 160034,
+      "sha256": "ec285a003e016fafc0e1ef7507c713478518642f8e797eb878c80509f6e13cee"
+    },
+    {
+      "file": "assets/original/textures/compact-256/tex-14-94fa593361c5-256.webp",
+      "bytes": 100452,
+      "sha256": "e6153ad684a7c4160107c4deeffdf30f3ede82e7ba59805cbb59e4d4f2fff54f"
+    },
+    {
+      "file": "assets/original/textures/compact-256/tex-16-815326c5ca58-256.webp",
+      "bytes": 724,
+      "sha256": "86aa4958b0d2555cbc64970ea44dafe3056e79fbfd8c31cf313db1a192b55361"
+    },
+    {
+      "file": "assets/original/textures/compact-256/tex-17-d2531728ef81-256.webp",
+      "bytes": 610,
+      "sha256": "93169306de6dd77efba0b9d38a57cef16e5e0729bd85550b276b6d96441f0aa2"
+    },
+    {
+      "file": "assets/original/textures/compact-256/tex-18-fcb2c23665de-256.webp",
+      "bytes": 2738,
+      "sha256": "32cd396a9db8c7e93cd2eb45454f2aceeb6e616bb66cc4369b01fa3fadc400c1"
+    },
+    {
+      "file": "assets/original/textures/compact-256/tex-19-2817b254897a-256.webp",
+      "bytes": 2242,
+      "sha256": "7f3b9c709ff647ee74d6a900275bca14678731f55df585c4cd195c7cbf003e88"
+    },
+    {
+      "file": "assets/original/textures/compact-256/tex-20-e35992ce859c-256.webp",
+      "bytes": 10980,
+      "sha256": "98a3ec345f16de4533a4708f2f54e1067cb4fe7fc6e2fa012ed0c86cc7995be6"
+    },
+    {
+      "file": "assets/original/textures/compact-256/tex-22-0c67f01d4e12-256.webp",
+      "bytes": 7398,
+      "sha256": "e3ba3ebd07ba3530db355e80e2bd16ccf0510ba07140f3d119c35f63ee1eca00"
+    },
+    {
+      "file": "assets/original/textures/compact-256/tex-24-954e7ee32631-256.webp",
+      "bytes": 1502,
+      "sha256": "8a1e8fa068389c5bbf976363ca0c534188a133929a5940f866fe4bba319e0521"
+    },
+    {
+      "file": "assets/original/textures/compact-256/tex-30-81fb3a1dd00a-256.webp",
+      "bytes": 5234,
+      "sha256": "7e57123fd10542218a829f2a0547958d9e7b2faf6b0608e05f238c071b547bd2"
+    },
+    {
+      "file": "assets/original/textures/compact-256/tex-34-07af06d05a23-256.webp",
+      "bytes": 78856,
+      "sha256": "ef39e953b92a235ba6747b01fe6b11cf4c0b1df1f2290ce8fb0f34b31f9b1698"
+    },
+    {
+      "file": "assets/original/textures/compact-256/tex-36-1d0bb17ad181-256.webp",
+      "bytes": 3934,
+      "sha256": "61f2f7c4715d5dc6d99db1e34b869f748f758669d2da03bce724631813d22efb"
+    },
+    {
+      "file": "assets/original/textures/compact-256/tex-37-0acb9bb9b035-256.webp",
+      "bytes": 9920,
+      "sha256": "633cab67b87d563eceb44a41381186ffda420be3e9f86a3d36198505d47465af"
+    },
+    {
+      "file": "assets/original/textures/compact-256/tex-39-b4f9ddd902c5-256.webp",
+      "bytes": 12502,
+      "sha256": "90131817462843344aabaade95962c7ad8c35bbf4836e3a54ad4a5540adcef33"
+    },
+    {
+      "file": "assets/original/textures/compact-256/tex-4-f6f4f4a3af58-256.webp",
+      "bytes": 91390,
+      "sha256": "0bebae61b57df4bceeb6fd402e44997f67bee05acea93c63f45f7c0f0603de5a"
+    },
+    {
+      "file": "assets/original/textures/compact-256/tex-41-6d0712ab6219-256.webp",
+      "bytes": 15056,
+      "sha256": "0ba88a8fe6efbed3cc347cd63c9d591d3a35210aee2664682e8f872957ddcaf3"
+    },
+    {
+      "file": "assets/original/textures/compact-256/tex-43-fd3f18a57c4a-256.webp",
+      "bytes": 1954,
+      "sha256": "9f1e08f9bff6fc781ace0edddcfd4329fd7df9f735c80dcb51f2745eb4fc9fcd"
+    },
+    {
+      "file": "assets/original/textures/compact-256/tex-45-3c461fb815b6-256.webp",
+      "bytes": 10634,
+      "sha256": "a79c61865702677a4df226f330001048ef1d19499eb7d3a30815eefe69ca5f6e"
+    },
+    {
+      "file": "assets/original/textures/compact-256/tex-47-590ebb10999a-256.webp",
+      "bytes": 43648,
+      "sha256": "8838a426e82cdd385bbeeffdc8db700670be5031efef1d9721b70b5e581a2150"
+    },
+    {
+      "file": "assets/original/textures/compact-256/tex-49-232f131c0cde-256.webp",
+      "bytes": 44650,
+      "sha256": "b945b2f5319c8e3e1948427f6a654d5c88d6c884233b02ebb6546e78d04fdfcc"
+    },
+    {
+      "file": "assets/original/textures/compact-256/tex-5-dcd7e31dadcb-256.webp",
+      "bytes": 103470,
+      "sha256": "d1d1ac229e39a1df347f562c5eec03bd1226e62761a2392d516666df76c7dd73"
+    },
+    {
+      "file": "assets/original/textures/compact-256/tex-50-420b84a4c925-256.webp",
+      "bytes": 9042,
+      "sha256": "c13aa1fb47e1cb70f88b134ab42c5f117e39613956b6c4015b04406fdfc6703c"
+    },
+    {
+      "file": "assets/original/textures/compact-256/tex-52-df189d600d23-256.webp",
+      "bytes": 73480,
+      "sha256": "642198a590d6ffc8d73d03254eb9ba36ff97cde8b15fc45b6c87b706e2715edc"
+    },
+    {
+      "file": "assets/original/textures/compact-256/tex-53-b6d02947eade-256.webp",
+      "bytes": 11776,
+      "sha256": "a683350edd379b5a1f903aaaa681cca7424664dd5dabca000811110e72c695e8"
+    },
+    {
+      "file": "assets/original/textures/compact-256/tex-55-f0ee80619e48-256.webp",
+      "bytes": 9388,
+      "sha256": "d9d559933f54427999645896acbfd804cd6f75fdf76d6210621ff64d72aae05e"
+    },
+    {
+      "file": "assets/original/textures/compact-256/tex-56-eb0225395455-256.webp",
+      "bytes": 9910,
+      "sha256": "3dbd64bfdcf9a606c1b28bf3a76f0f28c7ce4f5b054c09d71ceca9d1763bbdb6"
+    },
+    {
+      "file": "assets/original/textures/compact-256/tex-57-f75f58b8483f-256.webp",
+      "bytes": 11830,
+      "sha256": "3a717503d7a2663e1acc298c5d91cfead9bca3a239de75d7d14aa7942de85f94"
+    },
+    {
+      "file": "assets/original/textures/compact-256/tex-59-30c368d7916a-256.webp",
+      "bytes": 73388,
+      "sha256": "df8ee6a11c540cb77cf7c403fee20ff8e0da0895000dc5e6cf6c03f5fc4cd63d"
+    },
+    {
+      "file": "assets/original/textures/compact-256/tex-61-79ad93a0b0e9-256.webp",
+      "bytes": 5280,
+      "sha256": "a1719671cec3596e74f523dff40d6edfcd89ef6cd2fd8bd028d170fdd529dd55"
+    },
+    {
+      "file": "assets/original/textures/compact-256/tex-63-6d66320aeea0-256.webp",
+      "bytes": 10396,
+      "sha256": "0d367d4940caec6f6e6f906c516adba1c5549d8f7e8fc36296e06a68e57f02cc"
+    },
+    {
+      "file": "assets/original/textures/compact-256/tex-64-5051e2a66ed6-256.webp",
+      "bytes": 5714,
+      "sha256": "f600d8b0d8b589e4cbc051dd41859b9aac99c72eb1a1798965e2ddb299f6e88d"
+    },
+    {
+      "file": "assets/original/textures/compact-256/tex-66-797ee99492fa-256.webp",
+      "bytes": 6154,
+      "sha256": "d1e8f2270d619b0d815ba941a5ca59ce7c67229f5eb486a372f480a9e60a6a22"
+    },
+    {
+      "file": "assets/original/textures/compact-256/tex-67-6f68a02f90f5-256.webp",
+      "bytes": 3440,
+      "sha256": "0fd4cf25db37d0cccccd9f699ef2aa36fdeec81cef4c87b4520e4dfb6dae6114"
+    },
+    {
+      "file": "assets/original/textures/compact-256/tex-68-3b1f2b5f4a41-256.webp",
+      "bytes": 3804,
+      "sha256": "7548f46bed517791e80234861979329dd39fefceb1ae4c7a7a404f86c8fcad0e"
+    },
+    {
+      "file": "assets/original/textures/compact-256/tex-69-9f31f9ba002f-256.webp",
+      "bytes": 6428,
+      "sha256": "9b7e1a35bc5f82ccd2c4084c927753e816154f2ae7568e89c55cd5640536f52b"
+    },
+    {
+      "file": "assets/original/textures/compact-256/tex-7-32c906a5a813-256.webp",
+      "bytes": 13882,
+      "sha256": "68d629c8df6ba2605517a39201422e5ae3fd29e0c7d005ffacc31b8bb3f58d8d"
+    },
+    {
+      "file": "assets/original/textures/compact-256/tex-71-aa92efcad2b2-256.webp",
+      "bytes": 48166,
+      "sha256": "ae5382d40108f4ab57592cdc66ba23ecdd336d04e658e9ea5a435113f683ce06"
+    },
+    {
+      "file": "assets/original/textures/compact-256/tex-72-041aa092e086-256.webp",
+      "bytes": 4080,
+      "sha256": "e3535730594029dfe63813422b0953b57c2470b5eeb85bc2ddfb035f05d1acc3"
+    },
+    {
+      "file": "assets/original/textures/compact-256/tex-74-228d504b7bcf-256.webp",
+      "bytes": 87236,
+      "sha256": "0b8de0af89b865cddd2854a93d8e301376b37207b412db4e6e77b15345fe3d4e"
+    },
+    {
+      "file": "assets/original/textures/compact-256/tex-76-ca40c610165d-256.webp",
+      "bytes": 15126,
+      "sha256": "c5a2b01ce3de68181c0fc8b3fdcd1caa1a386637ee2d250a370a6f7577a3cb9c"
+    },
+    {
+      "file": "assets/original/textures/compact-256/tex-77-9c1aeb1ba042-256.webp",
+      "bytes": 3736,
+      "sha256": "e490983a05752eaa95cbd69bcdd6f6a28b72320ded5f57454d41a95511ec9080"
+    },
+    {
+      "file": "assets/original/textures/compact-256/tex-79-63f591501fc3-256.webp",
+      "bytes": 17910,
+      "sha256": "232b5df65b26a7f0e279f5f79ef2b95bf94edbf49f2c4cf5ea4be52841929587"
+    },
+    {
+      "file": "assets/original/textures/compact-256/tex-81-2c70a7dc2227-256.webp",
+      "bytes": 2060,
+      "sha256": "ecd8f793c3c83d0c655f8cde33d1e070a5ef6c9c65b8fbeb38398029c4b953dc"
+    },
+    {
+      "file": "assets/original/textures/compact-256/tex-83-d594c8b3cb7e-256.webp",
+      "bytes": 6262,
+      "sha256": "1fb7a13e25c10b33af07006845e7e1f09a773b1163445958a888ecf69262e0dd"
+    },
+    {
+      "file": "assets/original/textures/compact-256/tex-85-0e01480d910b-256.webp",
+      "bytes": 10096,
+      "sha256": "6da88b54e2ce40e615eeae72881c4203a89dbc4ef4c185ccfe9314270699458e"
+    },
+    {
+      "file": "assets/original/textures/compact-256/tex-87-0b05ec45d3fd-256.webp",
+      "bytes": 18626,
+      "sha256": "eea671b4d9e76ab54407236c91057e25544b367f6ae17b96184de18ca41b0ea8"
+    },
+    {
+      "file": "assets/original/textures/compact-256/tex-89-3a50aedc7d04-256.webp",
+      "bytes": 11978,
+      "sha256": "d1bd334e3ebc08f0038bb0ff53dfaa4402c93f3b4036fa295f04dbeaaec209d8"
+    },
+    {
+      "file": "assets/original/textures/compact-256/tex-9-4dab0bac70ef-256.webp",
+      "bytes": 23828,
+      "sha256": "aeb83e99d55c058f2276b9623cca75b9491988741611bc6166ed562fe0857987"
+    },
+    {
+      "file": "assets/original/textures/compact-256/tex-90-abde3bd2af80-256.webp",
+      "bytes": 16570,
+      "sha256": "040c38a83848a0b1425fc6287a848231bb00b5a3274ec4e581bcac967a0cc645"
+    },
+    {
+      "file": "assets/original/textures/compact-256/tex-91-b199739374c8-256.webp",
+      "bytes": 3504,
+      "sha256": "554535441b6dc02af55ce5f2b6caa2eab7907e957bb0a1c2cca3f03be44fbbd0"
+    },
+    {
+      "file": "assets/original/textures/compact-256/tex-93-0c00a1e0f245-256.webp",
+      "bytes": 88272,
+      "sha256": "f950a0d548a759ded6e1f5a43847c63b754d2dd0f0613620f3ddede508772c94"
+    },
+    {
+      "file": "assets/original/textures/compact-256/tex-95-390844ee8d15-256.webp",
+      "bytes": 1962,
+      "sha256": "67dd63f23b31fc57306a7331908ab1ddb22c3ceac12e6bd01034b5174bc2a851"
+    },
+    {
+      "file": "assets/original/textures/compact-256/tex-97-31abce38e6be-256.webp",
+      "bytes": 10000,
+      "sha256": "6dc44ba9c646eaf0adcd426b8762027cffb45b5000500ac8604ed0bbc28fcfb9"
+    },
+    {
+      "file": "assets/original/textures/compact-256/tex-98-5d7c3cdb5910-256.webp",
+      "bytes": 5996,
+      "sha256": "bcca435b5f0a1193ef10319d32135af82dc01f687b7b33dbea74dec40ffe428b"
     }
   ]
 }
