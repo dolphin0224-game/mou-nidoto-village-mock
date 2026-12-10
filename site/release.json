@@ -1,54 +1,54 @@
 {
-  "id": "night-return-20261210",
-  "builtAt": "2026-12-10T03:20:06.381Z",
+  "id": "night-direction-20261210",
+  "builtAt": "2026-12-10T03:50:53.707Z",
   "runtimeSchemaVersion": 2,
   "runtimeBundle": {
-    "file": "assets/index-CHT98nTW.js",
+    "file": "assets/index-C904EgFt.js",
     "bytes": 18569,
-    "sha256": "22c6ba4dba7729512e86df492d559a331e29d16a055e41f2c07ad7999c6cea4c"
+    "sha256": "ef793cf760cfbab506aad36803057fc1afb9d9f2be545bb3ff914da56e235bb8"
   },
   "runtimeBundles": [
     {
-      "file": "assets/index-CHT98nTW.js",
+      "file": "assets/index-C904EgFt.js",
       "bytes": 18569,
-      "sha256": "22c6ba4dba7729512e86df492d559a331e29d16a055e41f2c07ad7999c6cea4c"
+      "sha256": "ef793cf760cfbab506aad36803057fc1afb9d9f2be545bb3ff914da56e235bb8"
     },
     {
-      "file": "assets/main-Dv0_pwrT.js",
-      "bytes": 4749114,
-      "sha256": "be2e61fa3c7eeddd3408c7f8b28ba522abc7050cf241a772323a027b74e3a875"
+      "file": "assets/main-D_xHieSC.js",
+      "bytes": 4764898,
+      "sha256": "0f56193626c23f48e8c7dc52368351240757823b5036c596750f63aaf7e9284d"
     }
   ],
   "runtimeAssets": [
     {
-      "file": "assets/index-CHT98nTW.js",
+      "file": "assets/index-C904EgFt.js",
       "bytes": 18569,
-      "sha256": "22c6ba4dba7729512e86df492d559a331e29d16a055e41f2c07ad7999c6cea4c"
+      "sha256": "ef793cf760cfbab506aad36803057fc1afb9d9f2be545bb3ff914da56e235bb8"
     },
     {
-      "file": "assets/index-DezVFinX.css",
-      "bytes": 19837,
-      "sha256": "30538a1efd99a703e83ed86bb6d3d71212e02f666ac102de031c7c85710ff90f"
+      "file": "assets/index-DBTz-orS.css",
+      "bytes": 20552,
+      "sha256": "b11fe06259e833935d20cbfdd29577a3295ade3d9ec2001cc4d36bf69eb64ee5"
     },
     {
-      "file": "assets/main-Dv0_pwrT.js",
-      "bytes": 4749114,
-      "sha256": "be2e61fa3c7eeddd3408c7f8b28ba522abc7050cf241a772323a027b74e3a875"
+      "file": "assets/main-D_xHieSC.js",
+      "bytes": 4764898,
+      "sha256": "0f56193626c23f48e8c7dc52368351240757823b5036c596750f63aaf7e9284d"
     }
   ],
   "runtimeEntryPoints": [
     {
       "kind": "script",
-      "file": "assets/index-CHT98nTW.js"
+      "file": "assets/index-C904EgFt.js"
     },
     {
       "kind": "stylesheet",
-      "file": "assets/index-DezVFinX.css"
+      "file": "assets/index-DBTz-orS.css"
     }
   ],
   "comparison": "quality-review/",
   "platform": "PC keyboard and mouse",
-  "source": "Night journey and solitary bus return",
+  "source": "Night chapter direction, original audio and interaction polish",
   "collaboratorBackground": {
     "sourceRevision": "bcd602c6",
     "assets": [

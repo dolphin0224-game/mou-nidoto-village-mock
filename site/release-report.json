@@ -1,15 +1,15 @@
 {
-  "id": "night-return-20261210",
+  "id": "night-direction-20261210",
   "deployment_status": "validated-for-publication",
-  "game_url": "https://dolphin0224-game.github.io/mou-nidoto-village-mock/?v=night-return-20261210",
+  "game_url": "https://dolphin0224-game.github.io/mou-nidoto-village-mock/?v=night-direction-20261210",
   "changes": [
-    "少女発見から宿の夕餉、夜の祠への歩行、廃村探索、高台の巨大な眼、主人公と運転手だけのバスへの回帰を接続。"
+    "夜の章の101項目を点検し97項目を反映。夕餉から回帰までの芝居、オリジナル音響、廃村の手掛かり、操作・試遊導線を更新。"
   ],
   "verification": [
-    "本番ビルドと既存・更新テスト690件。ローカルPC操作で少女との会話からバスを降りるまで通し確認。"
+    "本番ビルドと既存・更新テスト696件。ローカルPC操作で少女との会話からバスを降りるまで通し確認。"
   ],
   "unresolved": [
-    "台詞は字幕。スマホ実機と全アソビの回帰は未実施。"
+    "新録音声、食事の専用手付け、寝返り、全住宅の経年内装は範囲外。iPhone実機は未検証。"
   ],
   "notification": "not-sent"
 }
