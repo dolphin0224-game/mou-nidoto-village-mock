@@ -1,19 +1,18 @@
 {
-  "id": "day-one-pc-20261212",
+  "id": "unity-day-one-20261213",
   "deployment_status": "validated-for-publication",
-  "game_url": "https://dolphin0224-game.github.io/mou-nidoto-village-mock/?v=day-one-pc-20261212",
-  "chapter_url": "https://dolphin0224-game.github.io/mou-nidoto-village-mock/?v=day-one-pc-20261212&chapter=night-return",
-  "source_commit": "a954f0dd5a9e618916135ca55978fb2e3992577b",
+  "game_url": "https://dolphin0224-game.github.io/mou-nidoto-village-mock/?v=unity-day-one-20261213",
+  "chapter_url": "https://dolphin0224-game.github.io/mou-nidoto-village-mock/?v=unity-day-one-20261213&chapter=night-return",
+  "source_commit": "32b49aa4bf43fb19c273d17addcbdd86157f7c2d",
   "changes": [
-    "初日の寄り道3経路、手帳での聞き直し、廃村からバスへの回帰演出、PC操作と会話表示を更新。",
-    "笛2種、器、弦の音を追加。川岸と教室の背景を維持。"
+    "Unity Timelineで編集した初日の演出を反映。広場の警告、夕食、廃村の宿を仲間の約束でつないだ。",
+    "バスでの髪の揺れとPCで荷物を置いた後の視点復帰を修正。背景と通常のポストプロセスを維持。"
   ],
   "verification": [
-    "764 tests passed. Chrome desktop 1280x720: final build Ren/Shiori from title through loop, Hina classroom, shrine save reload, cave and inn, chapter preview save isolation, muted cues and blocked audio fallback. Hina and Ryo full routes tested before last presentation changes."
+    "787 automated tests passed. Unity export verified across 42 scenes. Chrome desktop, separate checkpoints for bus, guest luggage, square, supper, night departure and ruins through return."
   ],
   "unresolved": [
-    "スマートフォン実機は今回の検証対象外。",
-    "初回描画時の停止や一部の会話の立ち姿に改善余地あり。"
+    "スマートフォン実機と全分岐の連続再走は今回の確認範囲外。"
   ],
   "notification": "not-sent"
 }

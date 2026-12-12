@@ -1,22 +1,27 @@
 {
-  "id": "day-one-pc-20261212",
-  "builtAt": "2026-12-12T14:54:43.638Z",
+  "id": "unity-day-one-20261213",
+  "builtAt": "2026-12-12T22:28:27.534Z",
   "runtimeSchemaVersion": 2,
   "runtimeBundle": {
-    "file": "assets/index-CFfaf3Lf.js",
-    "bytes": 20008,
-    "sha256": "1f78d11da1f8be7d6ff749141cb24463bbefe7c8c987fdf35afddeeae78e4301"
+    "file": "assets/index-D-aVk1Xf.js",
+    "bytes": 20183,
+    "sha256": "371e221d1821e314b69f4ac349b3096640f45c51a579dd830bd89632dcb81ff3"
   },
   "runtimeBundles": [
     {
-      "file": "assets/index-CFfaf3Lf.js",
-      "bytes": 20008,
-      "sha256": "1f78d11da1f8be7d6ff749141cb24463bbefe7c8c987fdf35afddeeae78e4301"
+      "file": "assets/index-D-aVk1Xf.js",
+      "bytes": 20183,
+      "sha256": "371e221d1821e314b69f4ac349b3096640f45c51a579dd830bd89632dcb81ff3"
     },
     {
-      "file": "assets/main-BZw2G4AV.js",
-      "bytes": 4945114,
-      "sha256": "1a554e70f6e89188d49bc4742f6a5f268020594185797239afcb1bb71a9ad6f8"
+      "file": "assets/main-C417hK52.js",
+      "bytes": 5477397,
+      "sha256": "01fd56398b535afc34411b0ae9037237bbeeca5df1abd626c04f4c4d46b365a5"
+    },
+    {
+      "file": "assets/preview-CDKR29jy.js",
+      "bytes": 910,
+      "sha256": "d0bbdd28e793a15d73d3994ff7f824caaf19eeb105328c780a6eb14c7f07293e"
     }
   ],
   "runtimeAssets": [
@@ -26,20 +31,25 @@
       "sha256": "9a5cc6542f98eca40060ad17b0daa54a558b428648126a97c941f133b4c448b7"
     },
     {
-      "file": "assets/index-CFfaf3Lf.js",
-      "bytes": 20008,
-      "sha256": "1f78d11da1f8be7d6ff749141cb24463bbefe7c8c987fdf35afddeeae78e4301"
+      "file": "assets/index-D-aVk1Xf.js",
+      "bytes": 20183,
+      "sha256": "371e221d1821e314b69f4ac349b3096640f45c51a579dd830bd89632dcb81ff3"
     },
     {
-      "file": "assets/main-BZw2G4AV.js",
-      "bytes": 4945114,
-      "sha256": "1a554e70f6e89188d49bc4742f6a5f268020594185797239afcb1bb71a9ad6f8"
+      "file": "assets/main-C417hK52.js",
+      "bytes": 5477397,
+      "sha256": "01fd56398b535afc34411b0ae9037237bbeeca5df1abd626c04f4c4d46b365a5"
+    },
+    {
+      "file": "assets/preview-CDKR29jy.js",
+      "bytes": 910,
+      "sha256": "d0bbdd28e793a15d73d3994ff7f824caaf19eeb105328c780a6eb14c7f07293e"
     }
   ],
   "runtimeEntryPoints": [
     {
       "kind": "script",
-      "file": "assets/index-CFfaf3Lf.js"
+      "file": "assets/index-D-aVk1Xf.js"
     },
     {
       "kind": "stylesheet",
@@ -48,7 +58,7 @@
   ],
   "comparison": "quality-review/",
   "platform": "PC keyboard and mouse",
-  "source": "VillageWebMock PC day one and loop return",
+  "source": "VillageWebMock PC day one, Unity Timeline performance and loop return",
   "collaboratorBackground": {
     "sourceRevision": "bcd602c6",
     "assets": [
@@ -124,7 +134,7 @@
       }
     ]
   },
-  "sourceCommit": "a954f0dd5a9e618916135ca55978fb2e3992577b",
+  "sourceCommit": "32b49aa4bf43fb19c273d17addcbdd86157f7c2d",
   "collaboratorAsset": {
     "file": "assets/collab-refresh-20261210/refresh.glb.gz",
     "bytes": 2107523,
