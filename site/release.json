@@ -1,22 +1,22 @@
 {
-  "id": "day1-touch-clue-20261210",
-  "builtAt": "2026-12-10T09:57:18.890Z",
+  "id": "river-school-20261212",
+  "builtAt": "2026-12-12T09:14:46.090Z",
   "runtimeSchemaVersion": 2,
   "runtimeBundle": {
-    "file": "assets/index-Dmi2zt7h.js",
+    "file": "assets/index-DyCsPLer.js",
     "bytes": 20008,
-    "sha256": "756aa0090dd90fc9564f1fae8c91c5f1fcadb4e159b934bbbd7ed6a82e975254"
+    "sha256": "f3d190c8b05c26df93833a7ad98f0d9af98a2dc7dc9086605281615b724f848c"
   },
   "runtimeBundles": [
     {
-      "file": "assets/index-Dmi2zt7h.js",
+      "file": "assets/index-DyCsPLer.js",
       "bytes": 20008,
-      "sha256": "756aa0090dd90fc9564f1fae8c91c5f1fcadb4e159b934bbbd7ed6a82e975254"
+      "sha256": "f3d190c8b05c26df93833a7ad98f0d9af98a2dc7dc9086605281615b724f848c"
     },
     {
-      "file": "assets/main-7iPyOxTo.js",
-      "bytes": 4917003,
-      "sha256": "0ef2202f61ecc869b3df47bd27809f438bfdea4385689ab3f8aa9b03a4f9b097"
+      "file": "assets/main-aE0ENqRe.js",
+      "bytes": 4921081,
+      "sha256": "8b4856712f3ce6ff5c8c70a3b1d70cbed15d678d2e1c6ee898814fe45de44339"
     }
   ],
   "runtimeAssets": [
@@ -26,20 +26,20 @@
       "sha256": "2fa0a87022a859dd5acc18e4fd7f62ef8294e903daef05f2052c2c8052c6d172"
     },
     {
-      "file": "assets/index-Dmi2zt7h.js",
+      "file": "assets/index-DyCsPLer.js",
       "bytes": 20008,
-      "sha256": "756aa0090dd90fc9564f1fae8c91c5f1fcadb4e159b934bbbd7ed6a82e975254"
+      "sha256": "f3d190c8b05c26df93833a7ad98f0d9af98a2dc7dc9086605281615b724f848c"
     },
     {
-      "file": "assets/main-7iPyOxTo.js",
-      "bytes": 4917003,
-      "sha256": "0ef2202f61ecc869b3df47bd27809f438bfdea4385689ab3f8aa9b03a4f9b097"
+      "file": "assets/main-aE0ENqRe.js",
+      "bytes": 4921081,
+      "sha256": "8b4856712f3ce6ff5c8c70a3b1d70cbed15d678d2e1c6ee898814fe45de44339"
     }
   ],
   "runtimeEntryPoints": [
     {
       "kind": "script",
-      "file": "assets/index-Dmi2zt7h.js"
+      "file": "assets/index-DyCsPLer.js"
     },
     {
       "kind": "stylesheet",
@@ -48,7 +48,7 @@
   ],
   "comparison": "quality-review/",
   "platform": "PC keyboard and mouse",
-  "source": "Preserve one-tap story opening in the night chapter",
+  "source": "VillageWebMock riverbank and classrooms",
   "collaboratorBackground": {
     "sourceRevision": "bcd602c6",
     "assets": [
@@ -124,7 +124,7 @@
       }
     ]
   },
-  "sourceCommit": "2f050dd5c8a90079ceaccb1606e80e8571320c37",
+  "sourceCommit": "da8f24dc549352582c5a42bd29e8c24751ecdf05",
   "collaboratorAsset": {
     "file": "assets/collab-refresh-20261210/refresh.glb.gz",
     "bytes": 2107523,
@@ -1428,6 +1428,18 @@
       "file": "assets/original/textures/compact-256/small-textures-ab9cd9d40e6a5564.pack",
       "bytes": 437366,
       "sha256": "ab9cd9d40e6a55643392f24719e629df8f01ef3149b97f8182a7b47c6991491c"
+    }
+  ],
+  "riverSchoolAssets": [
+    {
+      "file": "assets/collab-river-school-20261212/river-school.glb.gz",
+      "bytes": 2689557,
+      "sha256": "231e0bb9c8f972a76ea91fd615b7d0556bfbbdda656a3abfd39a2a363b767969"
+    },
+    {
+      "file": "assets/collab-river-school-20261212/river-gravel.jpg",
+      "bytes": 103925,
+      "sha256": "e69ed24bd835fa7a4eb87ddd3acdad321a595d877207fa4a81305e239c1c436c"
     }
   ]
 }

@@ -1,18 +1,18 @@
 {
-  "id": "day1-touch-clue-20261210",
+  "id": "river-school-20261212",
   "deployment_status": "validated-for-publication",
-  "game_url": "https://dolphin0224-game.github.io/mou-nidoto-village-mock/?v=day1-touch-clue-20261210",
-  "chapter_url": "https://dolphin0224-game.github.io/mou-nidoto-village-mock/?v=day1-touch-clue-20261210&chapter=night-return",
+  "game_url": "https://dolphin0224-game.github.io/mou-nidoto-village-mock/?v=river-school-20261212",
+  "chapter_url": "https://dolphin0224-game.github.io/mou-nidoto-village-mock/?v=river-school-20261212&chapter=night-return",
   "changes": [
-    "広場の警告に、少女と葵が見上げて提灯一基が暗くなるカットを追加。既存の寄り道会話を維持。スマホ表示で少女の輪郭が点になる問題と省メモリ画質の起動を改善。手掛かりを開くタップが直後に画面を閉じる挙動を修正。"
+    "川岸の木立・岩・砂利と学校の中央廊下・左右の教室を反映。物語の掲示と出入口を新しい配置に合わせた。"
   ],
   "verification": [
-    "同じローカル模擬4G・省メモリ条件で、画像パックなし43.56・43.81秒、あり42.02・42.05秒。背景リクエスト157件から97件、展開画像28.70MBを維持。",
-    "737自動テスト。本編を新規開始し、凌との寄り道から回帰後の歩行まで同じセーブで通過。白い布を開くタップで画面が残り、明示的に次を選ぶと閉じることをタッチ相当で確認。"
+    "737 tests passed. PC Chrome local production build: both classrooms, Hina clue, return to yard, riverbank walk, hide and unhide."
   ],
   "unresolved": [
     "スマートフォン実機での連続通しは未確認。",
     "通常画質で廃村の客室や回帰のバスを初めて表示すると大きな停止が残る。"
   ],
-  "notification": "not-sent"
+  "notification": "not-sent",
+  "source_commit": "da8f24dc549352582c5a42bd29e8c24751ecdf05"
 }
