@@ -1,9 +1,12 @@
 # Initial-day scene assets
 
-These files are scoped to the night chapter and return coach, under `assets/day1-polish`.
+These files are scoped to the first-day outing, night chapter and return coach, under `assets/day1-polish`.
 
 | Shipped file | Source | Treatment |
 | --- | --- | --- |
+| `woodwind-call.wav`, `woodwind-broken.wav` | [Versilian Studios Chamber Orchestra 2 CE, Flute](https://github.com/sgossner/VSCO-2-CE/tree/440300901dfe9275fd84e0b7763af1f8443ae62e/Woodwinds/Flute) ([CC0](https://github.com/sgossner/VSCO-2-CE/blob/440300901dfe9275fd84e0b7763af1f8443ae62e/LICENSE)) | Original three-note phrase and shortened variant, `tools/render-day-one-flute.py` |
+| `bowl-set-down.wav` | Original synthesis, no samples | Ceramic resonance with wood contact, `tools/render-day-one-pottery.py` |
+| `lantern-strings.wav` | Original synthesis, no samples | Plucked strings, `tools/render-day-one-strings.py` |
 | `supper-crockery.wav` | Kenney RPG Audio, `metalPot2.ogg` | Mono PCM, 24 kHz |
 | `cloth-fold.wav` | Kenney RPG Audio, `cloth3.ogg` | Mono PCM, 24 kHz |
 | `old-door.wav` | Kenney RPG Audio, `doorOpen_2.ogg` | Mono PCM, 24 kHz |

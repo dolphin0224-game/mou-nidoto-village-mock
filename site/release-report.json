@@ -1,18 +1,19 @@
 {
-  "id": "river-school-20261212",
+  "id": "day-one-pc-20261212",
   "deployment_status": "validated-for-publication",
-  "game_url": "https://dolphin0224-game.github.io/mou-nidoto-village-mock/?v=river-school-20261212",
-  "chapter_url": "https://dolphin0224-game.github.io/mou-nidoto-village-mock/?v=river-school-20261212&chapter=night-return",
+  "game_url": "https://dolphin0224-game.github.io/mou-nidoto-village-mock/?v=day-one-pc-20261212",
+  "chapter_url": "https://dolphin0224-game.github.io/mou-nidoto-village-mock/?v=day-one-pc-20261212&chapter=night-return",
+  "source_commit": "a954f0dd5a9e618916135ca55978fb2e3992577b",
   "changes": [
-    "川岸の木立・岩・砂利と学校の中央廊下・左右の教室を反映。物語の掲示と出入口を新しい配置に合わせた。"
+    "初日の寄り道3経路、手帳での聞き直し、廃村からバスへの回帰演出、PC操作と会話表示を更新。",
+    "笛2種、器、弦の音を追加。川岸と教室の背景を維持。"
   ],
   "verification": [
-    "737 tests passed. PC Chrome local production build: both classrooms, Hina clue, return to yard, riverbank walk, hide and unhide."
+    "764 tests passed. Chrome desktop 1280x720: final build Ren/Shiori from title through loop, Hina classroom, shrine save reload, cave and inn, chapter preview save isolation, muted cues and blocked audio fallback. Hina and Ryo full routes tested before last presentation changes."
   ],
   "unresolved": [
-    "スマートフォン実機での連続通しは未確認。",
-    "通常画質で廃村の客室や回帰のバスを初めて表示すると大きな停止が残る。"
+    "スマートフォン実機は今回の検証対象外。",
+    "初回描画時の停止や一部の会話の立ち姿に改善余地あり。"
   ],
-  "notification": "not-sent",
-  "source_commit": "da8f24dc549352582c5a42bd29e8c24751ecdf05"
+  "notification": "not-sent"
 }

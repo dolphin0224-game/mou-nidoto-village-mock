@@ -1,54 +1,54 @@
 {
-  "id": "river-school-20261212",
-  "builtAt": "2026-12-12T09:14:46.090Z",
+  "id": "day-one-pc-20261212",
+  "builtAt": "2026-12-12T14:54:43.638Z",
   "runtimeSchemaVersion": 2,
   "runtimeBundle": {
-    "file": "assets/index-DyCsPLer.js",
+    "file": "assets/index-CFfaf3Lf.js",
     "bytes": 20008,
-    "sha256": "f3d190c8b05c26df93833a7ad98f0d9af98a2dc7dc9086605281615b724f848c"
+    "sha256": "1f78d11da1f8be7d6ff749141cb24463bbefe7c8c987fdf35afddeeae78e4301"
   },
   "runtimeBundles": [
     {
-      "file": "assets/index-DyCsPLer.js",
+      "file": "assets/index-CFfaf3Lf.js",
       "bytes": 20008,
-      "sha256": "f3d190c8b05c26df93833a7ad98f0d9af98a2dc7dc9086605281615b724f848c"
+      "sha256": "1f78d11da1f8be7d6ff749141cb24463bbefe7c8c987fdf35afddeeae78e4301"
     },
     {
-      "file": "assets/main-aE0ENqRe.js",
-      "bytes": 4921081,
-      "sha256": "8b4856712f3ce6ff5c8c70a3b1d70cbed15d678d2e1c6ee898814fe45de44339"
+      "file": "assets/main-BZw2G4AV.js",
+      "bytes": 4945114,
+      "sha256": "1a554e70f6e89188d49bc4742f6a5f268020594185797239afcb1bb71a9ad6f8"
     }
   ],
   "runtimeAssets": [
     {
-      "file": "assets/index-C1N1c5N2.css",
-      "bytes": 21785,
-      "sha256": "2fa0a87022a859dd5acc18e4fd7f62ef8294e903daef05f2052c2c8052c6d172"
+      "file": "assets/index-C1Nh4zZ_.css",
+      "bytes": 27230,
+      "sha256": "9a5cc6542f98eca40060ad17b0daa54a558b428648126a97c941f133b4c448b7"
     },
     {
-      "file": "assets/index-DyCsPLer.js",
+      "file": "assets/index-CFfaf3Lf.js",
       "bytes": 20008,
-      "sha256": "f3d190c8b05c26df93833a7ad98f0d9af98a2dc7dc9086605281615b724f848c"
+      "sha256": "1f78d11da1f8be7d6ff749141cb24463bbefe7c8c987fdf35afddeeae78e4301"
     },
     {
-      "file": "assets/main-aE0ENqRe.js",
-      "bytes": 4921081,
-      "sha256": "8b4856712f3ce6ff5c8c70a3b1d70cbed15d678d2e1c6ee898814fe45de44339"
+      "file": "assets/main-BZw2G4AV.js",
+      "bytes": 4945114,
+      "sha256": "1a554e70f6e89188d49bc4742f6a5f268020594185797239afcb1bb71a9ad6f8"
     }
   ],
   "runtimeEntryPoints": [
     {
       "kind": "script",
-      "file": "assets/index-DyCsPLer.js"
+      "file": "assets/index-CFfaf3Lf.js"
     },
     {
       "kind": "stylesheet",
-      "file": "assets/index-C1N1c5N2.css"
+      "file": "assets/index-C1Nh4zZ_.css"
     }
   ],
   "comparison": "quality-review/",
   "platform": "PC keyboard and mouse",
-  "source": "VillageWebMock riverbank and classrooms",
+  "source": "VillageWebMock PC day one and loop return",
   "collaboratorBackground": {
     "sourceRevision": "bcd602c6",
     "assets": [
@@ -124,7 +124,7 @@
       }
     ]
   },
-  "sourceCommit": "da8f24dc549352582c5a42bd29e8c24751ecdf05",
+  "sourceCommit": "a954f0dd5a9e618916135ca55978fb2e3992577b",
   "collaboratorAsset": {
     "file": "assets/collab-refresh-20261210/refresh.glb.gz",
     "bytes": 2107523,
@@ -183,13 +183,33 @@
     },
     {
       "file": "assets/day1-polish/SOURCES.md",
-      "bytes": 4209,
-      "sha256": "83518382c13275bf0dfc57c36cd4d2c4abe57488b5c7e3143d3a2080678d511b"
+      "bytes": 4854,
+      "sha256": "59941396dc02f5a80997682817246632255844bfbc347711d449a88be3bb31d6"
     },
     {
       "file": "assets/day1-polish/supper-crockery.wav",
       "bytes": 45092,
       "sha256": "c52641f71da1546226c160753d1d8c4f524d53ee81a1f477d585443d1a8ca761"
+    },
+    {
+      "file": "assets/day1-polish/bowl-set-down.wav",
+      "bytes": 64044,
+      "sha256": "76026525eeeabda50b53b79c3147f83a3a0908baf438b168ffc387c9ced2cd36"
+    },
+    {
+      "file": "assets/day1-polish/lantern-strings.wav",
+      "bytes": 147884,
+      "sha256": "10b5c13ed4b665bad658467a96621fa587c80b06aafec96a212fdac0ac18f230"
+    },
+    {
+      "file": "assets/day1-polish/woodwind-call.wav",
+      "bytes": 108044,
+      "sha256": "696b416780da2376928281814e1c468697a4df85ea3536776005710c5dfbbc5f"
+    },
+    {
+      "file": "assets/day1-polish/woodwind-broken.wav",
+      "bytes": 62444,
+      "sha256": "56a5e04d85672c3741fefdb508c05535b9a27780e9ef1cd801d1b79512d57e26"
     }
   ],
   "lightTextureAssets": [
