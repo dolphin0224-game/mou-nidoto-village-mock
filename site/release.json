@@ -1,22 +1,22 @@
 {
-  "id": "day-one-performance-20261213",
-  "builtAt": "2026-12-13T09:11:52.007Z",
+  "id": "day-one-performance-20261213-r2",
+  "builtAt": "2026-12-13T09:16:18.093Z",
   "runtimeSchemaVersion": 2,
   "runtimeBundle": {
-    "file": "assets/index-eZ9_qEK-.js",
+    "file": "assets/index-D1Jau0KF.js",
     "bytes": 21538,
-    "sha256": "1ff7c9a393f09f354ca49f0270b111f73664ef8cc6f9698126e4bbafaf082dc5"
+    "sha256": "0ceb88802b0ceb593949c08d8384b3d553d9d7693595c3da9964c2113795dcf2"
   },
   "runtimeBundles": [
     {
-      "file": "assets/index-eZ9_qEK-.js",
+      "file": "assets/index-D1Jau0KF.js",
       "bytes": 21538,
-      "sha256": "1ff7c9a393f09f354ca49f0270b111f73664ef8cc6f9698126e4bbafaf082dc5"
+      "sha256": "0ceb88802b0ceb593949c08d8384b3d553d9d7693595c3da9964c2113795dcf2"
     },
     {
-      "file": "assets/main-DCNrXgoO.js",
+      "file": "assets/main-CE16n3KP.js",
       "bytes": 5838440,
-      "sha256": "700c0ee049f0c570cb83b8fa18d0cac0014a7ac2e03b7311ba002a8653854245"
+      "sha256": "4fc3b7e675719006c3edbe6908d3f895849bb9916ebc03bfc67860c383b4c3fc"
     },
     {
       "file": "assets/preview-Bq66znX4.js",
@@ -31,14 +31,14 @@
       "sha256": "73df21e0bf3fbcb169293767864d141a33a8c828c103708de476a520ce30ea16"
     },
     {
-      "file": "assets/index-eZ9_qEK-.js",
+      "file": "assets/index-D1Jau0KF.js",
       "bytes": 21538,
-      "sha256": "1ff7c9a393f09f354ca49f0270b111f73664ef8cc6f9698126e4bbafaf082dc5"
+      "sha256": "0ceb88802b0ceb593949c08d8384b3d553d9d7693595c3da9964c2113795dcf2"
     },
     {
-      "file": "assets/main-DCNrXgoO.js",
+      "file": "assets/main-CE16n3KP.js",
       "bytes": 5838440,
-      "sha256": "700c0ee049f0c570cb83b8fa18d0cac0014a7ac2e03b7311ba002a8653854245"
+      "sha256": "4fc3b7e675719006c3edbe6908d3f895849bb9916ebc03bfc67860c383b4c3fc"
     },
     {
       "file": "assets/preview-Bq66znX4.js",
@@ -49,7 +49,7 @@
   "runtimeEntryPoints": [
     {
       "kind": "script",
-      "file": "assets/index-eZ9_qEK-.js"
+      "file": "assets/index-D1Jau0KF.js"
     },
     {
       "kind": "stylesheet",
@@ -134,7 +134,7 @@
       }
     ]
   },
-  "sourceCommit": "4848811ac6efa96f14f8fb18a49a86d44702f7d8",
+  "sourceCommit": "078779cf7668b7920a28e5eed6066ccf97226a70",
   "collaboratorAsset": {
     "file": "assets/collab-refresh-20261210/refresh.glb.gz",
     "bytes": 2107523,

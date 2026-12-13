@@ -1,15 +1,15 @@
 {
-  "id": "day-one-performance-20261213",
+  "id": "day-one-performance-20261213-r2",
   "deployment_status": "validated-for-publication",
-  "game_url": "https://dolphin0224-game.github.io/mou-nidoto-village-mock/?v=day-one-performance-20261213",
-  "chapter_url": "https://dolphin0224-game.github.io/mou-nidoto-village-mock/?v=day-one-performance-20261213&chapter=night-return",
-  "source_commit": "4848811ac6efa96f14f8fb18a49a86d44702f7d8",
+  "game_url": "https://dolphin0224-game.github.io/mou-nidoto-village-mock/?v=day-one-performance-20261213-r2",
+  "chapter_url": "https://dolphin0224-game.github.io/mou-nidoto-village-mock/?v=day-one-performance-20261213-r2&chapter=night-return",
+  "source_commit": "078779cf7668b7920a28e5eed6066ccf97226a70",
   "changes": [
     "初日の演技、表情、夕食での写真の約束、祠と空席の演出を更新。",
-    "PCでの会話操作、帰路と食卓への案内、寄り道と音響を改善。川岸と教室の背景は維持。"
+    "PCでの会話操作、帰路と食卓への案内、寄り道と音響を改善。地図で宿の玄関から右手に案内。タブ用の月のアイコンを追加。川岸と教室の背景は維持。"
   ],
   "verification": [
-    "PC local QA: 888 tests passed. 49 Unity scenes. Full Hina playthrough on revision 48. Additional outings and return bus on 49, square to loop via alternate choices on 50, revised supper directions through seating on 51."
+    "PC local QA: 888 tests passed. 49 Unity scenes. Full Hina playthrough on revision 48. Additional outings and return bus on 49, square to loop via alternate choices on 50, revised supper directions through seating on 51. In r2 the map and HUD were checked through to the dinner interaction."
   ],
   "unresolved": [
     "初回表示で停止が残る。スマートフォン実機と全分岐の連続プレイは未検証。"
