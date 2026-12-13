@@ -5,8 +5,11 @@ These files are scoped to the first-day outing, night chapter and return coach, 
 | Shipped file | Source | Treatment |
 | --- | --- | --- |
 | `woodwind-call.wav`, `woodwind-broken.wav` | [Versilian Studios Chamber Orchestra 2 CE, Flute](https://github.com/sgossner/VSCO-2-CE/tree/440300901dfe9275fd84e0b7763af1f8443ae62e/Woodwinds/Flute) ([CC0](https://github.com/sgossner/VSCO-2-CE/blob/440300901dfe9275fd84e0b7763af1f8443ae62e/LICENSE)) | Original three-note phrase and shortened variant, `tools/render-day-one-flute.py` |
+| `five-names.m4a`, `one-chair.m4a`, `one-desk.m4a`, `rice-half.m4a`, `count-again.m4a`, `no-answer.m4a` | Original score recorded with [VCSL](https://github.com/sgossner/VCSL/tree/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/Chordophones) by Versilian Studios, [CC0](https://github.com/sgossner/VCSL/blob/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/LICENSE) | Piano and folk harp. tools/render-reply.mjs, 24 kHz stereo AAC |
+| `heel-0.wav` to `heel-2.wav`, `heel-4.wav`, `heel-6.wav` | [Kenney RPG Audio](https://kenney.nl/assets/rpg-audio), CC0, footstep00–02.ogg, footstep04.ogg, footstep06.ogg | Band-limited heel layer at 24 kHz for PC free walking, tools/bake-heel.mjs |
 | `bowl-set-down.wav` | Original synthesis, no samples | Ceramic resonance with wood contact, `tools/render-day-one-pottery.py` |
 | `lantern-strings.wav` | Original synthesis, no samples | Plucked strings, `tools/render-day-one-strings.py` |
+| `rice-crust.wav`, `wood-pair.wav`, `rest-sticks.wav` | [Kenney RPG Audio](https://kenney.nl/assets/rpg-audio), CC0, `chop.ogg`, `cloth1.ogg`, `metalClick.ogg`, `metalPot3.ogg` and original synthesis | Individually edited transients and wooden resonances mixed at 32 kHz, tools/bake-supper-foley.mjs |
 | `supper-crockery.wav` | Kenney RPG Audio, `metalPot2.ogg` | Mono PCM, 24 kHz |
 | `cloth-fold.wav` | Kenney RPG Audio, `cloth3.ogg` | Mono PCM, 24 kHz |
 | `old-door.wav` | Kenney RPG Audio, `doorOpen_2.ogg` | Mono PCM, 24 kHz |
@@ -43,6 +46,24 @@ GLB ZIP has SHA-256 `64ca5ab4a92c9da079c5e88ca509391b0a58a24ccf2a1307b16e2f0fc6b
 - [Quaternius Universal Animation Library](https://quaternius.com/packs/universalanimationlibrary.html)
 - [KinemIQ GLB exports at revision 6a6edb5](https://huggingface.co/datasets/Kinemiq/free-game-animations/tree/6a6edb5)
 
+## Re-rendering the two classmates’ theme
+
+At the VCSL revision above, put these WAVs in one directory. Run `node tools/render-reply.mjs <directory> [ffmpeg path]` in VillageWebMock. No film score or recording of an existing song was used.
+* Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_{D2,F#2,A#2,D3,E3,A#3,D4,E4,A#4}_v1_rr1_Player.wav
+* Composite Chordophones/Folk Harp/EWHarp_Normal_{D3,A#3,D4,E4,A#4,C5}_v2_RR1.wav
+
 ## Iris prompt
 
 Create a single square 1024x1024 original CGI flat material texture for the iris surface of a cosmic apparition in a game. Straight-on unlit albedo texture viewed orthographic with no perspective, no lighting, NO centered black pupil; a separate shader will provide the pupil, glint and dark aperture. This is a MATTE iris macro specimen, dark copper brown, desaturated cool pewter fibres interleaved with black-red creases, natural irregular radial weathering like fibres in an iris, striking outer darker limbic ring, vein-like fine details distributed in irregular sections. Central radial origin precisely at (50%,50%), growing organically all the way toward the outer edges with visually continuous opaque background. Squared image filled to borders, with the outer dark ring seen around radius 46% of image width. Apply subtle asymmetry in densities and colors that reads clearly at 60 pixels. Single texture tile. No eye outline, no sclera, no eyelids, no eyebrows, no anatomy beyond this material, no graphic dots, no text or labels, no palette samples, no logo, no reflection nor highlights, no bright neon, no external franchise references. Detailed AAA-style photographed material quality, earthy physical surface. The colors must stay dark and nuanced rather than bright orange.
+
+- approach.jpg / promise.jpg — 2026-12-13、ゲーム内のバスと既存キャストから撮ったPC起動画面用スチル。Unityの演出データを本編のプレビューで読み、カメラのみ撮影用に変更。外部画像の追加なし。既存資産と同じプロジェクト内利用に限る。撮影記録は day1-performance-20261213/coverB と cover-poses.json を参照。
+
+## 2026-12-13　室内での歩行と戸
+
+- [Kenney RPG Audio](https://kenney.nl/assets/rpg-audio)（[作者配布元](https://opengameart.org/content/50-rpg-sound-effects)、CC0 1.0）から doorOpen_2、cloth4、cloth3、bookPlace3、bookPlace1、bookClose、chop、metalLatch の一部分を利用。前工程で取得済みの同じアーカイブの OGG フォルダを使用した。
+- tools/bake-room-foley.mjs で擦過音とガラス・木部の共鳴を自作し、元の音の速度、長さ、周波数を変えて合成。inn-rail.wav、paper-rail.wav、school-rail.wav、reed-0.wav、reed-1.wav。24 kHz、16 bit、モノラル。建物別の短い反射音は src/indoor-hearing.js が合成し、実際の空間の録音ではない。
+
+## 12月13日　風鈴と短冊
+
+- glass-rim.wav と wind-strip.wav は tools/bake-breeze.mjs で生成した独自の効果音。外部録音なし。32 kHz 16 bit モノラル。二つのずれた共振、接触時の雑音、短冊の擦過と木の部屋の初期反射を計算。建具の共振を強調した別案は使用していない。
+- Unityの「音」で受付、客室、教室、廃村の宿に配置。ガラスと短冊はそれぞれ単独で調整できる。公開物に第三者の映像や劇伴は含めない。

@@ -1,59 +1,59 @@
 {
-  "id": "unity-day-one-20261213",
-  "builtAt": "2026-12-12T22:28:27.534Z",
+  "id": "day-one-performance-20261213",
+  "builtAt": "2026-12-13T09:11:52.007Z",
   "runtimeSchemaVersion": 2,
   "runtimeBundle": {
-    "file": "assets/index-D-aVk1Xf.js",
-    "bytes": 20183,
-    "sha256": "371e221d1821e314b69f4ac349b3096640f45c51a579dd830bd89632dcb81ff3"
+    "file": "assets/index-eZ9_qEK-.js",
+    "bytes": 21538,
+    "sha256": "1ff7c9a393f09f354ca49f0270b111f73664ef8cc6f9698126e4bbafaf082dc5"
   },
   "runtimeBundles": [
     {
-      "file": "assets/index-D-aVk1Xf.js",
-      "bytes": 20183,
-      "sha256": "371e221d1821e314b69f4ac349b3096640f45c51a579dd830bd89632dcb81ff3"
+      "file": "assets/index-eZ9_qEK-.js",
+      "bytes": 21538,
+      "sha256": "1ff7c9a393f09f354ca49f0270b111f73664ef8cc6f9698126e4bbafaf082dc5"
     },
     {
-      "file": "assets/main-C417hK52.js",
-      "bytes": 5477397,
-      "sha256": "01fd56398b535afc34411b0ae9037237bbeeca5df1abd626c04f4c4d46b365a5"
+      "file": "assets/main-DCNrXgoO.js",
+      "bytes": 5838440,
+      "sha256": "700c0ee049f0c570cb83b8fa18d0cac0014a7ac2e03b7311ba002a8653854245"
     },
     {
-      "file": "assets/preview-CDKR29jy.js",
-      "bytes": 910,
-      "sha256": "d0bbdd28e793a15d73d3994ff7f824caaf19eeb105328c780a6eb14c7f07293e"
+      "file": "assets/preview-Bq66znX4.js",
+      "bytes": 974,
+      "sha256": "302e34e7b2e747695b7c174359017f86c3f670b2a9513344ff1531d28031c41b"
     }
   ],
   "runtimeAssets": [
     {
-      "file": "assets/index-C1Nh4zZ_.css",
-      "bytes": 27230,
-      "sha256": "9a5cc6542f98eca40060ad17b0daa54a558b428648126a97c941f133b4c448b7"
+      "file": "assets/index-BygmRXyd.css",
+      "bytes": 37012,
+      "sha256": "73df21e0bf3fbcb169293767864d141a33a8c828c103708de476a520ce30ea16"
     },
     {
-      "file": "assets/index-D-aVk1Xf.js",
-      "bytes": 20183,
-      "sha256": "371e221d1821e314b69f4ac349b3096640f45c51a579dd830bd89632dcb81ff3"
+      "file": "assets/index-eZ9_qEK-.js",
+      "bytes": 21538,
+      "sha256": "1ff7c9a393f09f354ca49f0270b111f73664ef8cc6f9698126e4bbafaf082dc5"
     },
     {
-      "file": "assets/main-C417hK52.js",
-      "bytes": 5477397,
-      "sha256": "01fd56398b535afc34411b0ae9037237bbeeca5df1abd626c04f4c4d46b365a5"
+      "file": "assets/main-DCNrXgoO.js",
+      "bytes": 5838440,
+      "sha256": "700c0ee049f0c570cb83b8fa18d0cac0014a7ac2e03b7311ba002a8653854245"
     },
     {
-      "file": "assets/preview-CDKR29jy.js",
-      "bytes": 910,
-      "sha256": "d0bbdd28e793a15d73d3994ff7f824caaf19eeb105328c780a6eb14c7f07293e"
+      "file": "assets/preview-Bq66znX4.js",
+      "bytes": 974,
+      "sha256": "302e34e7b2e747695b7c174359017f86c3f670b2a9513344ff1531d28031c41b"
     }
   ],
   "runtimeEntryPoints": [
     {
       "kind": "script",
-      "file": "assets/index-D-aVk1Xf.js"
+      "file": "assets/index-eZ9_qEK-.js"
     },
     {
       "kind": "stylesheet",
-      "file": "assets/index-C1Nh4zZ_.css"
+      "file": "assets/index-BygmRXyd.css"
     }
   ],
   "comparison": "quality-review/",
@@ -134,7 +134,7 @@
       }
     ]
   },
-  "sourceCommit": "32b49aa4bf43fb19c273d17addcbdd86157f7c2d",
+  "sourceCommit": "4848811ac6efa96f14f8fb18a49a86d44702f7d8",
   "collaboratorAsset": {
     "file": "assets/collab-refresh-20261210/refresh.glb.gz",
     "bytes": 2107523,
@@ -193,8 +193,8 @@
     },
     {
       "file": "assets/day1-polish/SOURCES.md",
-      "bytes": 4854,
-      "sha256": "59941396dc02f5a80997682817246632255844bfbc347711d449a88be3bb31d6"
+      "bytes": 7955,
+      "sha256": "c2fc220736cd0d4eb4aaa90b4e30e0acb6a091877107b8a830f0361df4332e04"
     },
     {
       "file": "assets/day1-polish/supper-crockery.wav",
@@ -220,6 +220,121 @@
       "file": "assets/day1-polish/woodwind-broken.wav",
       "bytes": 62444,
       "sha256": "56a5e04d85672c3741fefdb508c05535b9a27780e9ef1cd801d1b79512d57e26"
+    },
+    {
+      "file": "assets/day1-polish/approach.jpg",
+      "bytes": 610769,
+      "sha256": "2f8e79cfb0e831151654ec619a0cf755e66981c57530a485214739aa5a033f09"
+    },
+    {
+      "file": "assets/day1-polish/count-again.m4a",
+      "bytes": 30868,
+      "sha256": "843a0d08b160c333b72b666013a452b4e00d23197708492f039a11f07bdb6ae6"
+    },
+    {
+      "file": "assets/day1-polish/five-names.m4a",
+      "bytes": 46630,
+      "sha256": "7501521fb718bf365fc7578feceb2584ece77f669dad1a76fb2ed77f364bb9e0"
+    },
+    {
+      "file": "assets/day1-polish/glass-rim.wav",
+      "bytes": 186284,
+      "sha256": "92bd2bfb984f40f0397016705abffdb6779e16a4495e9df42afd730bcca8b74d"
+    },
+    {
+      "file": "assets/day1-polish/heel-0.wav",
+      "bytes": 9308,
+      "sha256": "22cc5916d39d9883a570f26f3a6687e85aba877c77ade345c86527f554f31ca7"
+    },
+    {
+      "file": "assets/day1-polish/heel-1.wav",
+      "bytes": 9308,
+      "sha256": "3dda95a4e66d218894e01917ef8209ce8d6b0ad59c750eb89821ca2eef71cb45"
+    },
+    {
+      "file": "assets/day1-polish/heel-2.wav",
+      "bytes": 9260,
+      "sha256": "c41b754494d6c1fe0b06dd72cd8e5661a227ba4023efd5f6920ee1cc19876132"
+    },
+    {
+      "file": "assets/day1-polish/heel-4.wav",
+      "bytes": 10316,
+      "sha256": "a2ea9aa8ecea153062676bd3a61e526106dfd5795c8d6d0af84c4822e261f385"
+    },
+    {
+      "file": "assets/day1-polish/heel-6.wav",
+      "bytes": 10316,
+      "sha256": "a79a8d14efd519b38cb58b1b876853422f9da5c2edf26820082a98df98a35ace"
+    },
+    {
+      "file": "assets/day1-polish/inn-rail.wav",
+      "bytes": 47564,
+      "sha256": "68dc84062d37dfcca34af861b172949c1ea9956d8353a7f1df968169dd367861"
+    },
+    {
+      "file": "assets/day1-polish/no-answer.m4a",
+      "bytes": 48736,
+      "sha256": "aca733f17ccf1116b907708a8255133bf7f7f540dba4176fbfe7523b6469572d"
+    },
+    {
+      "file": "assets/day1-polish/one-chair.m4a",
+      "bytes": 44669,
+      "sha256": "8b6e4a8c43d4e61ef125b0cd0fe62c42a02982b4de62ef953c18f86717d4177b"
+    },
+    {
+      "file": "assets/day1-polish/one-desk.m4a",
+      "bytes": 47894,
+      "sha256": "43e8cd1bb9cbe342c04be0b67c90bacc535817f1fa3a09336e728668d4da2484"
+    },
+    {
+      "file": "assets/day1-polish/paper-rail.wav",
+      "bytes": 39884,
+      "sha256": "a4528a82b64a991282f0061ffb9073835ecac00c077799ed5275f8e92981556a"
+    },
+    {
+      "file": "assets/day1-polish/promise.jpg",
+      "bytes": 308742,
+      "sha256": "809962d7e4269d0a126b6796cb79299a8dfa301b891fb73979ce783c211dc881"
+    },
+    {
+      "file": "assets/day1-polish/reed-0.wav",
+      "bytes": 17756,
+      "sha256": "8e26f6f8a703d29bafc474ef0017bc67cfd3e328f5663208113f7b291b8eb87b"
+    },
+    {
+      "file": "assets/day1-polish/reed-1.wav",
+      "bytes": 17756,
+      "sha256": "ff421452c6b7bb30e0be6fd0b60080413f0cc81025ded5525bcd2e6583b68f43"
+    },
+    {
+      "file": "assets/day1-polish/rest-sticks.wav",
+      "bytes": 44844,
+      "sha256": "8f82a76c8bc9fb1efddc11e24b88448ad795e81c5ce7c222ac90b4c5e416c026"
+    },
+    {
+      "file": "assets/day1-polish/rice-crust.wav",
+      "bytes": 44844,
+      "sha256": "b287560f2445c60f182a006b2721235a922bebf08ffd58f8cd0b12c1f24190ec"
+    },
+    {
+      "file": "assets/day1-polish/rice-half.m4a",
+      "bytes": 52517,
+      "sha256": "266c52e7567ada4f0087d6bb78725fec148e25795dd1e6dbbb4f9d72766b31dd"
+    },
+    {
+      "file": "assets/day1-polish/school-rail.wav",
+      "bytes": 50924,
+      "sha256": "0bccbf514eb8327c728e981e46f35e816ee8d26cf5abbe2e869fc979b1e65d73"
+    },
+    {
+      "file": "assets/day1-polish/wind-strip.wav",
+      "bytes": 138924,
+      "sha256": "e1b78ce9db659d39272b9745c6191b3d1b799f1bf0a20f8a6958d24da24d0253"
+    },
+    {
+      "file": "assets/day1-polish/wood-pair.wav",
+      "bytes": 44844,
+      "sha256": "5d55838889190d9e08e50b525506aa055f5425a75e1ed4c7dac52d263549e114"
     }
   ],
   "lightTextureAssets": [
