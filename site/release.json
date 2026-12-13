@@ -1,64 +1,74 @@
 {
-  "id": "day-one-performance-20261213-r2",
-  "builtAt": "2026-12-13T09:16:18.093Z",
+  "id": "day-one-atmosphere-20261214",
+  "builtAt": "2026-12-13T22:54:18.823Z",
   "runtimeSchemaVersion": 2,
   "runtimeBundle": {
-    "file": "assets/index-D1Jau0KF.js",
+    "file": "assets/index-GFq5g7Ga.js",
     "bytes": 21538,
-    "sha256": "0ceb88802b0ceb593949c08d8384b3d553d9d7693595c3da9964c2113795dcf2"
+    "sha256": "515082f07857c75bf89e61fdd88acc2db101d32dcf20d03adefca913fe623e21"
   },
   "runtimeBundles": [
     {
-      "file": "assets/index-D1Jau0KF.js",
+      "file": "assets/index-GFq5g7Ga.js",
       "bytes": 21538,
-      "sha256": "0ceb88802b0ceb593949c08d8384b3d553d9d7693595c3da9964c2113795dcf2"
+      "sha256": "515082f07857c75bf89e61fdd88acc2db101d32dcf20d03adefca913fe623e21"
     },
     {
-      "file": "assets/main-CE16n3KP.js",
-      "bytes": 5838440,
-      "sha256": "4fc3b7e675719006c3edbe6908d3f895849bb9916ebc03bfc67860c383b4c3fc"
+      "file": "assets/main-9K97kLuN.js",
+      "bytes": 6039916,
+      "sha256": "8815303360487364e56d29eb39bb65fd267f55a0f6f191b6b7db0d7c532dc222"
     },
     {
       "file": "assets/preview-Bq66znX4.js",
       "bytes": 974,
       "sha256": "302e34e7b2e747695b7c174359017f86c3f670b2a9513344ff1531d28031c41b"
+    },
+    {
+      "file": "assets/ridge-worker-BiGAw4zH.js",
+      "bytes": 85203,
+      "sha256": "1a6f65d688f7c212da45edf7f943429c751bfd27ae36b2477628b0fd40520ed4"
     }
   ],
   "runtimeAssets": [
     {
-      "file": "assets/index-BygmRXyd.css",
-      "bytes": 37012,
-      "sha256": "73df21e0bf3fbcb169293767864d141a33a8c828c103708de476a520ce30ea16"
+      "file": "assets/index-BD89CmGa.css",
+      "bytes": 37362,
+      "sha256": "d6a28b0d1ede9a02b20086eaf23a141ea973d4dd4cfc223c02930cf5480132af"
     },
     {
-      "file": "assets/index-D1Jau0KF.js",
+      "file": "assets/index-GFq5g7Ga.js",
       "bytes": 21538,
-      "sha256": "0ceb88802b0ceb593949c08d8384b3d553d9d7693595c3da9964c2113795dcf2"
+      "sha256": "515082f07857c75bf89e61fdd88acc2db101d32dcf20d03adefca913fe623e21"
     },
     {
-      "file": "assets/main-CE16n3KP.js",
-      "bytes": 5838440,
-      "sha256": "4fc3b7e675719006c3edbe6908d3f895849bb9916ebc03bfc67860c383b4c3fc"
+      "file": "assets/main-9K97kLuN.js",
+      "bytes": 6039916,
+      "sha256": "8815303360487364e56d29eb39bb65fd267f55a0f6f191b6b7db0d7c532dc222"
     },
     {
       "file": "assets/preview-Bq66znX4.js",
       "bytes": 974,
       "sha256": "302e34e7b2e747695b7c174359017f86c3f670b2a9513344ff1531d28031c41b"
+    },
+    {
+      "file": "assets/ridge-worker-BiGAw4zH.js",
+      "bytes": 85203,
+      "sha256": "1a6f65d688f7c212da45edf7f943429c751bfd27ae36b2477628b0fd40520ed4"
     }
   ],
   "runtimeEntryPoints": [
     {
       "kind": "script",
-      "file": "assets/index-D1Jau0KF.js"
+      "file": "assets/index-GFq5g7Ga.js"
     },
     {
       "kind": "stylesheet",
-      "file": "assets/index-BygmRXyd.css"
+      "file": "assets/index-BD89CmGa.css"
     }
   ],
   "comparison": "quality-review/",
   "platform": "PC keyboard and mouse",
-  "source": "VillageWebMock PC day one, Unity Timeline performance and loop return",
+  "source": "VillageWebMock PC day one, valley atmosphere, Unity Timeline and loop return",
   "collaboratorBackground": {
     "sourceRevision": "bcd602c6",
     "assets": [
@@ -134,7 +144,7 @@
       }
     ]
   },
-  "sourceCommit": "078779cf7668b7920a28e5eed6066ccf97226a70",
+  "sourceCommit": "3ee2e196668db091e2976bfdb636b8c651a6d467",
   "collaboratorAsset": {
     "file": "assets/collab-refresh-20261210/refresh.glb.gz",
     "bytes": 2107523,
@@ -335,6 +345,16 @@
       "file": "assets/day1-polish/wood-pair.wav",
       "bytes": 44844,
       "sha256": "5d55838889190d9e08e50b525506aa055f5425a75e1ed4c7dac52d263549e114"
+    },
+    {
+      "file": "assets/audio/higurashi.ogg",
+      "bytes": 274160,
+      "sha256": "eef59a2d4149b6238caf8a1e6900813ff7ed2573faa6a61f13befe406623c9ab"
+    },
+    {
+      "file": "CREDITS.md",
+      "bytes": 2490,
+      "sha256": "f64771c22be1423cc2f28991672ad77bafa44c49a6f6719628ee86b5152ef4bf"
     }
   ],
   "lightTextureAssets": [

@@ -1,18 +1,19 @@
 {
-  "id": "day-one-performance-20261213-r2",
+  "id": "day-one-atmosphere-20261214",
   "deployment_status": "validated-for-publication",
-  "game_url": "https://dolphin0224-game.github.io/mou-nidoto-village-mock/?v=day-one-performance-20261213-r2",
-  "chapter_url": "https://dolphin0224-game.github.io/mou-nidoto-village-mock/?v=day-one-performance-20261213-r2&chapter=night-return",
-  "source_commit": "078779cf7668b7920a28e5eed6066ccf97226a70",
+  "game_url": "https://dolphin0224-game.github.io/mou-nidoto-village-mock/?v=day-one-atmosphere-20261214",
+  "chapter_url": "https://dolphin0224-game.github.io/mou-nidoto-village-mock/?v=day-one-atmosphere-20261214&chapter=night-return",
+  "source_commit": "3ee2e196668db091e2976bfdb636b8c651a6d467",
   "changes": [
-    "初日の演技、表情、夕食での写真の約束、祠と空席の演出を更新。",
-    "PCでの会話操作、帰路と食卓への案内、寄り道と音響を改善。地図で宿の玄関から右手に案内。タブ用の月のアイコンを追加。川岸と教室の背景は維持。"
+    "時刻と物語に合わせて空、光、谷霧、陰影、提灯、障子、地面の反射と夕方の虫の音を調整。",
+    "初日の会話と表情、食事から夜道、廃村の宿、再乗車の演出と操作案内を更新。",
+    "川岸と教室のブラウザー用データを維持。共同側44751ff2と変換元e2030b16で村マップのGitツリーが一致。"
   ],
   "verification": [
-    "PC local QA: 888 tests passed. 49 Unity scenes. Full Hina playthrough on revision 48. Additional outings and return bus on 49, square to loop via alternate choices on 50, revised supper directions through seating on 51. In r2 the map and HUD were checked through to the dinner interaction."
+    "PC: 1048 tests. Unity Timeline 49 scenes. Hina route through loop on A97. A99 changes limited to dawn and late lanterns. A99 QA: 56 matching views, 480 times, plaza and night trail, resumed festival at 22:00."
   ],
   "unresolved": [
-    "初回表示で停止が残る。スマートフォン実機と全分岐の連続プレイは未検証。"
+    "初回表示の停止、広場での負荷、深夜の村人の滞留。最終版の全経路・スマホ実機は未検証。"
   ],
   "notification": "not-sent"
 }

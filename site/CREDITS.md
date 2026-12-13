@@ -20,3 +20,8 @@
 - ノーマル会話の日常モーション5種：Mesh2Motion / CC0。https://mesh2motion.org/
 
 - 初日の夜の追加効果音は Kenney、qubodup、guitargeorge-2 の CC0 素材を使用。初日の素材一覧は assets/day1-polish/SOURCES.md。
+
+## 山の夕暮れ
+
+- ヒグラシの録音は Σ64 による [Tanna japonensis v01.ogg](https://commons.wikimedia.org/wiki/File:Tanna_japonensis_v01.ogg) を使用。2011年7月17日に神奈川県川崎市麻生区で収録。[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+- 本作で26〜59秒を抜粋し、風の低域と高域を調整。フェード、モノラル化、32 kHzへの変換、Ogg Vorbis再圧縮を施し、再生時に音量と定位を調整しています。
