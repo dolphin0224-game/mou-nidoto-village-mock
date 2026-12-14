@@ -1,19 +1,19 @@
 {
-  "id": "day-one-atmosphere-20261214",
+  "id": "unity-village-20261215",
   "deployment_status": "validated-for-publication",
-  "game_url": "https://dolphin0224-game.github.io/mou-nidoto-village-mock/?v=day-one-atmosphere-20261214",
-  "chapter_url": "https://dolphin0224-game.github.io/mou-nidoto-village-mock/?v=day-one-atmosphere-20261214&chapter=night-return",
-  "source_commit": "3ee2e196668db091e2976bfdb636b8c651a6d467",
+  "game_url": "https://dolphin0224-game.github.io/mou-nidoto-village-mock/?v=unity-village-20261215",
+  "chapter_url": "https://dolphin0224-game.github.io/mou-nidoto-village-mock/?v=unity-village-20261215&chapter=night-return",
+  "background_url": "https://dolphin0224-game.github.io/mou-nidoto-village-mock/collab-background/?v=unity-village-20261215",
+  "source_commit": "54e62cdbe0e98831728cace770f51cf2c22343a0",
   "changes": [
-    "時刻と物語に合わせて空、光、谷霧、陰影、提灯、障子、地面の反射と夕方の虫の音を調整。",
-    "初日の会話と表情、食事から夜道、廃村の宿、再乗車の演出と操作案内を更新。",
-    "川岸と教室のブラウザー用データを維持。共同側44751ff2と変換元e2030b16で村マップのGitツリーが一致。"
+    "Unityの村シーンから屋外の背景確認版を再出力。7地点、時刻、廃村と二度目の朝の光を確認できます。",
+    "本編の屋外照明と色調をUnityの設定から読み込み、地面の素材と宿坂・畑周辺5棟を更新。"
   ],
   "verification": [
-    "PC: 1048 tests. Unity Timeline 49 scenes. Hina route through loop on A97. A99 changes limited to dawn and late lanterns. A99 QA: 56 matching views, 480 times, plaza and night trail, resumed festival at 22:00."
+    "993 PC tests, Unity preview at 7 locations, local browser startup, inn slope and background walk views."
   ],
   "unresolved": [
-    "初回表示の停止、広場での負荷、深夜の村人の滞留。最終版の全経路・スマホ実機は未検証。"
+    "ブラウザ本編の地形、物語の出入口、室内は部分移植です。描画方式による違いがあります。全編通しとスマホ実機は未検証です。"
   ],
   "notification": "not-sent"
 }
