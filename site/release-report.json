@@ -1,19 +1,19 @@
 {
-  "id": "unity-story-20261215",
+  "id": "ruin-fix-20261216",
   "deployment_status": "validated-for-publication",
-  "game_url": "https://dolphin0224-game.github.io/mou-nidoto-village-mock/?v=unity-story-20261215",
-  "chapter_url": "https://dolphin0224-game.github.io/mou-nidoto-village-mock/?v=unity-story-20261215&chapter=night-return",
-  "background_url": "https://dolphin0224-game.github.io/mou-nidoto-village-mock/collab-background/?v=unity-story-20261215",
-  "source_commit": "b658d1da3c7dc349f483a9c0d191861966104afb",
+  "game_url": "https://dolphin0224-game.github.io/mou-nidoto-village-mock/?v=ruin-fix-20261216",
+  "chapter_url": "https://dolphin0224-game.github.io/mou-nidoto-village-mock/?v=ruin-fix-20261216&chapter=night-return",
+  "background_url": "https://dolphin0224-game.github.io/mou-nidoto-village-mock/collab-background/?v=ruin-fix-20261216",
+  "source_commit": "87d0e1e06405f0f65512c0b7017d2aeafc42601b",
   "changes": [
-    "本編と背景試歩で同じUnityの屋外シーン、地形、灯火、木橋を使用。",
-    "静止バスを演出用バスに置き換え、住宅と商店の操作点、廃村の演出を調整。"
+    "廃村建物の変形後に面の向きを高精度で再計算。",
+    "ブルームの前に異常な色の拡散を防止。"
   ],
   "verification": [
-    "996 tests, Rapier crossing in both directions and residential approaches, Chrome PC story vs review at spot 4, map and bridge to square."
+    "PC Chrome, farm west/east walk and two turns, 72 m. Light full HDR, large dark frames 755/1197 before and 0/1201 after. Normal HDR 0/1200 after. 998 tests passed."
   ],
   "unresolved": [
-    "屋内と施設の階段や街路の一部の判定は本編独自です。全編通しとスマホ実機は未検証です。"
+    "全編通しとスマホ実機は未検証です。"
   ],
   "notification": "not-sent"
 }
