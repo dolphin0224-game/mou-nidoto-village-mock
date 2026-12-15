@@ -1,22 +1,22 @@
 {
-  "id": "unity-village-20261215",
-  "builtAt": "2026-12-14T23:53:08.734Z",
+  "id": "unity-story-20261215",
+  "builtAt": "2026-12-15T00:29:54.104Z",
   "runtimeSchemaVersion": 2,
   "runtimeBundle": {
-    "file": "assets/index-IU4ryEOk.js",
+    "file": "assets/index-Ck_h4Uk7.js",
     "bytes": 21538,
-    "sha256": "fbff2b0fe58ff1ac8246a3d80824d535eabbff827f20c85825724301fd23e8f5"
+    "sha256": "ff7af6422893b7568dfb03f33be8509c066ff72b650ae5f5f8f166588df3898b"
   },
   "runtimeBundles": [
     {
-      "file": "assets/index-IU4ryEOk.js",
+      "file": "assets/index-Ck_h4Uk7.js",
       "bytes": 21538,
-      "sha256": "fbff2b0fe58ff1ac8246a3d80824d535eabbff827f20c85825724301fd23e8f5"
+      "sha256": "ff7af6422893b7568dfb03f33be8509c066ff72b650ae5f5f8f166588df3898b"
     },
     {
-      "file": "assets/main-CNI0qXRy.js",
-      "bytes": 6045061,
-      "sha256": "268d932f96daa4a2495fbd2826bf428ec3d7f87f5efb46f4d55de244c2eaf67d"
+      "file": "assets/main-BKn1qr2A.js",
+      "bytes": 6060585,
+      "sha256": "286aa0d82ebb7be27a8f7c0191e7b38970fba1255e3739b00060ca1766da933f"
     },
     {
       "file": "assets/preview-Bq66znX4.js",
@@ -29,9 +29,9 @@
       "sha256": "1a6f65d688f7c212da45edf7f943429c751bfd27ae36b2477628b0fd40520ed4"
     },
     {
-      "file": "collab-background/assets/index-D7pNJ8Pl.js",
-      "bytes": 2988746,
-      "sha256": "5507c6645900abb615559a6ec03fac0453a5d9d4f8050afb10d91b1af7869051"
+      "file": "collab-background/assets/index-DiFDwc24.js",
+      "bytes": 2990651,
+      "sha256": "cbaab06415489d6c9e40928a2990e0a6cbe4037c3ef706d1602fc13b6f627b6e"
     }
   ],
   "runtimeAssets": [
@@ -41,14 +41,14 @@
       "sha256": "d6a28b0d1ede9a02b20086eaf23a141ea973d4dd4cfc223c02930cf5480132af"
     },
     {
-      "file": "assets/index-IU4ryEOk.js",
+      "file": "assets/index-Ck_h4Uk7.js",
       "bytes": 21538,
-      "sha256": "fbff2b0fe58ff1ac8246a3d80824d535eabbff827f20c85825724301fd23e8f5"
+      "sha256": "ff7af6422893b7568dfb03f33be8509c066ff72b650ae5f5f8f166588df3898b"
     },
     {
-      "file": "assets/main-CNI0qXRy.js",
-      "bytes": 6045061,
-      "sha256": "268d932f96daa4a2495fbd2826bf428ec3d7f87f5efb46f4d55de244c2eaf67d"
+      "file": "assets/main-BKn1qr2A.js",
+      "bytes": 6060585,
+      "sha256": "286aa0d82ebb7be27a8f7c0191e7b38970fba1255e3739b00060ca1766da933f"
     },
     {
       "file": "assets/preview-Bq66znX4.js",
@@ -66,15 +66,15 @@
       "sha256": "d12042617a88ecf1d838b377d371b55de88fdd9cebf4f5c40f1ccc55de1bbec4"
     },
     {
-      "file": "collab-background/assets/index-D7pNJ8Pl.js",
-      "bytes": 2988746,
-      "sha256": "5507c6645900abb615559a6ec03fac0453a5d9d4f8050afb10d91b1af7869051"
+      "file": "collab-background/assets/index-DiFDwc24.js",
+      "bytes": 2990651,
+      "sha256": "cbaab06415489d6c9e40928a2990e0a6cbe4037c3ef706d1602fc13b6f627b6e"
     }
   ],
   "runtimeEntryPoints": [
     {
       "kind": "script",
-      "file": "assets/index-IU4ryEOk.js"
+      "file": "assets/index-Ck_h4Uk7.js"
     },
     {
       "kind": "stylesheet",
@@ -159,7 +159,7 @@
       }
     ]
   },
-  "sourceCommit": "54e62cdbe0e98831728cace770f51cf2c22343a0",
+  "sourceCommit": "b658d1da3c7dc349f483a9c0d191861966104afb",
   "collaboratorAsset": {
     "file": "assets/collab-refresh-20261210/refresh.glb.gz",
     "bytes": 2107523,
@@ -1627,7 +1627,10 @@
     "sceneHash": "78faed34ab2afe0c11f034e8fc8aa83b",
     "sceneSha256": "b70dd939258e2a13dfd8b5f6c09241e6cc6ece62a516b27b5fb01a515efc26ee",
     "placements": 29518,
-    "storyHomes": 5,
+    "storyHomes": 11,
+    "storyPlacements": 29497,
+    "animatedBusParts": 21,
+    "planks": 107,
     "assets": [
       {
         "file": "assets/unity-homes/33d33f04afb08ecb.jpg",
@@ -2476,8 +2479,8 @@
       },
       {
         "file": "collab-background/index.html",
-        "bytes": 1388,
-        "sha256": "35f34203c09699e04e9272f8ca6fa423bbd91b1af69968134c9dad9d023b5760"
+        "bytes": 1385,
+        "sha256": "961204d3d553579afae69cefa1f8dfafd620ab1847e85d9aa368e093fe46ae60"
       }
     ]
   }

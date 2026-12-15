@@ -1,19 +1,19 @@
 {
-  "id": "unity-village-20261215",
+  "id": "unity-story-20261215",
   "deployment_status": "validated-for-publication",
-  "game_url": "https://dolphin0224-game.github.io/mou-nidoto-village-mock/?v=unity-village-20261215",
-  "chapter_url": "https://dolphin0224-game.github.io/mou-nidoto-village-mock/?v=unity-village-20261215&chapter=night-return",
-  "background_url": "https://dolphin0224-game.github.io/mou-nidoto-village-mock/collab-background/?v=unity-village-20261215",
-  "source_commit": "54e62cdbe0e98831728cace770f51cf2c22343a0",
+  "game_url": "https://dolphin0224-game.github.io/mou-nidoto-village-mock/?v=unity-story-20261215",
+  "chapter_url": "https://dolphin0224-game.github.io/mou-nidoto-village-mock/?v=unity-story-20261215&chapter=night-return",
+  "background_url": "https://dolphin0224-game.github.io/mou-nidoto-village-mock/collab-background/?v=unity-story-20261215",
+  "source_commit": "b658d1da3c7dc349f483a9c0d191861966104afb",
   "changes": [
-    "Unityの村シーンから屋外の背景確認版を再出力。7地点、時刻、廃村と二度目の朝の光を確認できます。",
-    "本編の屋外照明と色調をUnityの設定から読み込み、地面の素材と宿坂・畑周辺5棟を更新。"
+    "本編と背景試歩で同じUnityの屋外シーン、地形、灯火、木橋を使用。",
+    "静止バスを演出用バスに置き換え、住宅と商店の操作点、廃村の演出を調整。"
   ],
   "verification": [
-    "993 PC tests, Unity preview at 7 locations, local browser startup, inn slope and background walk views."
+    "996 tests, Rapier crossing in both directions and residential approaches, Chrome PC story vs review at spot 4, map and bridge to square."
   ],
   "unresolved": [
-    "ブラウザ本編の地形、物語の出入口、室内は部分移植です。描画方式による違いがあります。全編通しとスマホ実機は未検証です。"
+    "屋内と施設の階段や街路の一部の判定は本編独自です。全編通しとスマホ実機は未検証です。"
   ],
   "notification": "not-sent"
 }
