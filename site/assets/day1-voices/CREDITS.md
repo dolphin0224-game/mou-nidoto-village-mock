@@ -32,3 +32,12 @@ M2 以外の上記モデルには [Aivis Common Model License 1.0](https://githu
 夜道の呼びかけ（road-coax、road-distant）はまおの声に反響を加えました。足跡を見つける声と宿への呼びかけなどの葵のテイクはにせ、屋台で分け合う提案をする蓮は収録台帳の offer-share です。
 
 ファイルを移す場合はこの表示と収録台帳も一緒に移してください。
+
+## 12月18日　桔梗　夕食から廃村の宿まで
+
+`still/*.m4a` の27本は上表の葵、陽菜、凌、栞、蓮と同じ5モデルを使った日本語合成音声です。本人の実演収録は含みません。凌の該当ファイルおよび加工元テイクにも上記のクレジットと [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) を適用します。
+
+`tools/bellflower/sources.json` には採用元37本の話者ID、よみ、速度、表現、ハッシュを、`recordings.json` には合成後の各カットの明細を残しました。語や文の組み替え、息の成分の加工、間と音程・音量の調整、帯域処理、リミッター、AAC化を行っています。空間の響きは本編側で加えます。
+
+開発中は VillageWebMock で `node tools/bellflower/render.mjs <プロジェクト外の作業フォルダー> <ffmpeg.exeのパス> --check` を実行すると、同じ変換環境で音声と口形データを照合できます。照合には37本の FLAC と同じエンコーダーが必要です。モデルや外部APIの呼び出しはありません。通常の編集は Unity Timeline の音響と口形のクリップで行います。
+

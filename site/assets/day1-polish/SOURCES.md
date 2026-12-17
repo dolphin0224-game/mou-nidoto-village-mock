@@ -83,3 +83,12 @@ wick-breath.wav は tools/bake-paper-hush.mjs と tools/room-foley.mjs で紙の
 ## 12月17日　森の祠
 
 touch-stone.wav と stone-rend.wav は tools/bake-stone-rend.mjs を使った新規の合成音。指と石が触れてから、石の割れ、地鳴り、小さな破片と余韻へと音を移す。tools/room-foley.mjs で初期反射を加えた。モノラル、32 kHz、16 bit。外部サンプルは含まない。40_shrineContact の音響クリップで時刻、音量、左右の移動、フェードを調整できる。
+
+## 12月18日　桔梗
+
+`kikyo/` の AAC 17本は `tools/render-bellflower.mjs` で制作。写真を撮る夕食から誰もいない宿への組曲には上記 VCSL の Kawai と Folk Harp の単音を使用。crust、face、smile、fifth-place、paper、echo、no-one、out-of-frame の8曲はオリジナル。夕食では連弾する旋律から、帰着時に返事の音を一つずつ抜いています。
+
+chopstick、kitchen、lens、page、shard、sleeve、tatami、through-stone、west-window の9本は上記の Kenney RPG Audio（cloth1.ogg、metalPot2.ogg、bookPlace3.ogg）、Stek59 と teadrinker の風、既存の bowl-set-down、glass-rim、rest-sticks、wind-strip、shutter、paper-rail と独自合成を組み合わせています。楽器・追加の原音とも上記の CC0 の出典を参照。4空間のインパルス応答は `src/direction/acoustics.js` による独自合成です。
+
+音源を作り直す場合は前掲の VCSL の WAV と3本の OGG を同じフォルダーに置き、VillageWebMock で `node tools/render-bellflower.mjs <原音フォルダー> <ffmpeg.exeのパス>`。再生位置、音の距離、残響は Unity Timeline の音響クリップを使用します。桔梗の切り絵と3Dの花・花片も本作のために制作しました。参考画像自体は含みません。
+

@@ -1,24 +1,24 @@
 {
-  "id": "day-one-five-20261218",
+  "id": "kikyo-20261218",
   "deployment_status": "validated-for-publication",
-  "game_url": "https://dolphin0224-game.github.io/mou-nidoto-village-mock/?v=day-one-five-20261218",
-  "chapter_url": "https://dolphin0224-game.github.io/mou-nidoto-village-mock/?v=day-one-five-20261218&chapter=night-return",
-  "background_url": "https://dolphin0224-game.github.io/mou-nidoto-village-mock/collab-background/?v=day-one-five-20261218",
-  "source_commit": "c2ce79d6f71c18a3817c0d193b5594120e9a8a88",
+  "game_url": "https://dolphin0224-game.github.io/mou-nidoto-village-mock/?v=kikyo-20261218",
+  "chapter_url": "https://dolphin0224-game.github.io/mou-nidoto-village-mock/?v=kikyo-20261218&chapter=night-return",
+  "background_url": "https://dolphin0224-game.github.io/mou-nidoto-village-mock/collab-background/?v=kikyo-20261218",
+  "source_commit": "fd71dd6dccb6e00dcd53de775ee072853df1235b",
   "changes": [
-    "共同制作のUnity背景を本編に同期。村口・学校・宿を歩く場面と、仲間の立ち位置や会話へのつながりを調整。",
-    "最初のバスから二度目のバスまで視線、身振り、カメラ、音声と効果音を調整。",
-    "五人で撮る写真の選択を、廃村で宿に戻る場面まで引き継ぐ。祠の崩壊、提灯と瞳の演出を更新。"
+    "宿の夕食から廃村の客室まで、人物のやり取りと視線、手の動き、声、台詞、音の響きを再構成。",
+    "五人で撮った写真を手帳でめくれるようにした。選んだ表情によって、裏書きと廃宿での呼びかけが変わる。",
+    "夜道の光、障子の陰影と桔梗の青を生かす構図、切り絵の字幕を追加。共同制作の背景配置は維持。"
   ],
   "verification": [
-    "PC版で初日の進行と写真の両選択を検証。最終調整後に校庭、寄り道と夕食前の移動を再確認。",
-    "Unity Timeline 56シーケンスの再読込とシーク、ブラウザ版1201テストを確認。",
-    "配布用ビルドとUnity背景の配置51,764件を照合。"
+    "夕食前の宿外から廃村の宿で操作が戻るまで、写真と鳥居での選択をそれぞれ変えた2経路をPCで記録。",
+    "Unity Timeline 11場面を改修。再読込と本編の照合、ブラウザ版1214テストと画面効果6件を確認。",
+    "Unity背景の配置51,764件と本編ビルド、更新した音声44ファイルを照合。"
   ],
   "unresolved": [
-    "PC向け。スマートフォンは今回の検証対象外。",
-    "初回の読み込みや移動時の停止、旋回中の人物の重なりは引き続き改善対象。",
-    "Unityの描画とブラウザ側の描画には差があります。"
+    "PC向け。スマートフォンは未検証。",
+    "声は合成音声。撮影写真の画像は同じタブ内の1枚で、撮影前のスキップなどで残らない場合があります。",
+    "初回の読み込みと移動時の停止は引き続き改善対象。"
   ],
   "notification": "not-sent"
 }

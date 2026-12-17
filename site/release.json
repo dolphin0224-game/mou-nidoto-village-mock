@@ -1,27 +1,27 @@
 {
-  "id": "day-one-five-20261218",
-  "builtAt": "2026-12-17T17:51:53.151Z",
+  "id": "kikyo-20261218",
+  "builtAt": "2026-12-17T21:11:00.548Z",
   "runtimeSchemaVersion": 2,
   "runtimeBundle": {
-    "file": "assets/index-Viyj8nE3.js",
-    "bytes": 21551,
-    "sha256": "edc97557bf0ed34625c8c6082db908ce0056824a335ac7eae672454d7ad095da"
+    "file": "assets/index-btGDGrqq.js",
+    "bytes": 21692,
+    "sha256": "d491fa62c0fc160d77bf258419c645f5f7440f4e9143b12620711ade730634a3"
   },
   "runtimeBundles": [
     {
-      "file": "assets/index-Viyj8nE3.js",
-      "bytes": 21551,
-      "sha256": "edc97557bf0ed34625c8c6082db908ce0056824a335ac7eae672454d7ad095da"
+      "file": "assets/index-btGDGrqq.js",
+      "bytes": 21692,
+      "sha256": "d491fa62c0fc160d77bf258419c645f5f7440f4e9143b12620711ade730634a3"
     },
     {
-      "file": "assets/main-B14DbUYj.js",
-      "bytes": 6649644,
-      "sha256": "ee2efcce2b083221566288448bd6b2d520bc1e066344944c53268cb6f403a24f"
+      "file": "assets/main-DQwgy3jg.js",
+      "bytes": 6760833,
+      "sha256": "e8875077e74129e08d7d8ecddcd485282dffb9b9a75ea6784f701714c83875d7"
     },
     {
-      "file": "assets/preview-4xl29cPT.js",
+      "file": "assets/preview-B27Zf3g4.js",
       "bytes": 1119,
-      "sha256": "60f1ebaa6f4abff736a10a22cf05955bcef625e6d74af5fbc450cd65aa482e9d"
+      "sha256": "44078ce723a93ec6603b47708b9191227851537e525f9fef2ff20a4c057fe3ac"
     },
     {
       "file": "assets/ridge-worker-BiGAw4zH.js",
@@ -36,24 +36,29 @@
   ],
   "runtimeAssets": [
     {
-      "file": "assets/index-CGDPnhcU.css",
-      "bytes": 46137,
-      "sha256": "0439adaba69991b917e9ae61da54e4acdff1f0c298a8c5d8e5216b23d398de8f"
+      "file": "assets/index-BMxyf0vt.css",
+      "bytes": 46698,
+      "sha256": "c02b6c2820c120e71a99ab23bbee516ad95816923551365f1a324966f0ef11ac"
     },
     {
-      "file": "assets/index-Viyj8nE3.js",
-      "bytes": 21551,
-      "sha256": "edc97557bf0ed34625c8c6082db908ce0056824a335ac7eae672454d7ad095da"
+      "file": "assets/index-btGDGrqq.js",
+      "bytes": 21692,
+      "sha256": "d491fa62c0fc160d77bf258419c645f5f7440f4e9143b12620711ade730634a3"
     },
     {
-      "file": "assets/main-B14DbUYj.js",
-      "bytes": 6649644,
-      "sha256": "ee2efcce2b083221566288448bd6b2d520bc1e066344944c53268cb6f403a24f"
+      "file": "assets/main-BD2eA9gm.css",
+      "bytes": 30167,
+      "sha256": "81db600d6fb4ae3ed0e93d47058a108cead3d43202593d8d99528a550d2b9a0e"
     },
     {
-      "file": "assets/preview-4xl29cPT.js",
+      "file": "assets/main-DQwgy3jg.js",
+      "bytes": 6760833,
+      "sha256": "e8875077e74129e08d7d8ecddcd485282dffb9b9a75ea6784f701714c83875d7"
+    },
+    {
+      "file": "assets/preview-B27Zf3g4.js",
       "bytes": 1119,
-      "sha256": "60f1ebaa6f4abff736a10a22cf05955bcef625e6d74af5fbc450cd65aa482e9d"
+      "sha256": "44078ce723a93ec6603b47708b9191227851537e525f9fef2ff20a4c057fe3ac"
     },
     {
       "file": "assets/ridge-worker-BiGAw4zH.js",
@@ -74,16 +79,16 @@
   "runtimeEntryPoints": [
     {
       "kind": "script",
-      "file": "assets/index-Viyj8nE3.js"
+      "file": "assets/index-btGDGrqq.js"
     },
     {
       "kind": "stylesheet",
-      "file": "assets/index-CGDPnhcU.css"
+      "file": "assets/index-BMxyf0vt.css"
     }
   ],
   "comparison": "quality-review/",
   "platform": "PC keyboard and mouse",
-  "source": "Unity VillageMock_Atmosphere01, 56 Timeline sequences, web story, first loop and outdoor lighting",
+  "source": "Kikyo: 11 of 56 Unity Timeline sequences updated, dinner and return, shared Unity village preserved",
   "collaboratorBackground": {
     "sourceRevision": "bcd602c6",
     "assets": [
@@ -159,7 +164,7 @@
       }
     ]
   },
-  "sourceCommit": "c2ce79d6f71c18a3817c0d193b5594120e9a8a88",
+  "sourceCommit": "fd71dd6dccb6e00dcd53de775ee072853df1235b",
   "collaboratorAsset": {
     "file": "assets/collab-refresh-20261210/refresh.glb.gz",
     "bytes": 2107523,
@@ -178,8 +183,8 @@
     },
     {
       "file": "assets/day1-polish/SOURCES.md",
-      "bytes": 9789,
-      "sha256": "878a2a4bf45cc02e72f1eb53caeb924ab8dba3ed7be064ba1a9415034ae3ac85"
+      "bytes": 11134,
+      "sha256": "e9c83bd578405dba7bf5d9648d16bc4ff2730f16196ada1a2ed0c19f615992ca"
     },
     {
       "file": "assets/day1-polish/approach.jpg",
@@ -270,6 +275,91 @@
       "file": "assets/day1-polish/iris-fibres.webp",
       "bytes": 27160,
       "sha256": "fd52237a3483012a7c36399b90236aecb722ddb0d15feca88cfaeb5740944131"
+    },
+    {
+      "file": "assets/day1-polish/kikyo/chopstick.m4a",
+      "bytes": 7878,
+      "sha256": "d5677dbb7378276187796af972a9d77c817f6c14a2657af5f2ff5ef5f042304c"
+    },
+    {
+      "file": "assets/day1-polish/kikyo/crust.m4a",
+      "bytes": 102603,
+      "sha256": "668da9cbd29a655344666c841ad5350176971615189ed0dcf4d8dd40d816917e"
+    },
+    {
+      "file": "assets/day1-polish/kikyo/echo.m4a",
+      "bytes": 45088,
+      "sha256": "2da1e757e8a22c472f52d7697fe86c2b5d9a3b943e17a5dbbc0ec1ef71a2ecb1"
+    },
+    {
+      "file": "assets/day1-polish/kikyo/face.m4a",
+      "bytes": 65966,
+      "sha256": "5c07f6fd78cedd011c3d1a558096ce6c3885703f7589494f9bdca7f70c12511b"
+    },
+    {
+      "file": "assets/day1-polish/kikyo/fifth-place.m4a",
+      "bytes": 88927,
+      "sha256": "db51c93f9636f254a5216234901f410a9f70c63408fc6bedea341f655065ce9d"
+    },
+    {
+      "file": "assets/day1-polish/kikyo/kitchen.m4a",
+      "bytes": 115964,
+      "sha256": "3ace7221f63ac0ffd40cc78418ccc454b5678adf8a79e3415d83eb5390120593"
+    },
+    {
+      "file": "assets/day1-polish/kikyo/lens.m4a",
+      "bytes": 14689,
+      "sha256": "ce71b6d0dd87586aa17a4dbbe85380e82a9f28c563db50a972375d55c085dac6"
+    },
+    {
+      "file": "assets/day1-polish/kikyo/no-one.m4a",
+      "bytes": 57458,
+      "sha256": "b8d721f659d2831b08738b2d5f0dfe2621280a0b349bf4aa158242899e943d76"
+    },
+    {
+      "file": "assets/day1-polish/kikyo/out-of-frame.m4a",
+      "bytes": 44673,
+      "sha256": "92ab4a2a04938acbb842d95721ead11087239ab1a3173e27e597d9cefb4f8f35"
+    },
+    {
+      "file": "assets/day1-polish/kikyo/page.m4a",
+      "bytes": 9919,
+      "sha256": "4f7f8806ef1f6361c5655640b493cf261a4ed764d7886cdec2bf8d3ef7973deb"
+    },
+    {
+      "file": "assets/day1-polish/kikyo/paper.m4a",
+      "bytes": 42178,
+      "sha256": "f5420f917dbd290d096c4d041f0180a96996a07afaaf56521a405b4238127917"
+    },
+    {
+      "file": "assets/day1-polish/kikyo/shard.m4a",
+      "bytes": 16142,
+      "sha256": "8d4833286b115d6c7764817c134d6d5cdf78ca07a008bfde6a0ac2651da4e4fc"
+    },
+    {
+      "file": "assets/day1-polish/kikyo/sleeve.m4a",
+      "bytes": 7599,
+      "sha256": "4a5d7f9efcbd66cd0ecd473d895bc6303e5890f8b8b7b0e67283a32b8cd18e98"
+    },
+    {
+      "file": "assets/day1-polish/kikyo/smile.m4a",
+      "bytes": 69468,
+      "sha256": "bc7293daef33214df276143e3fdda24f1e6425b4fe751213761af0b884bbae38"
+    },
+    {
+      "file": "assets/day1-polish/kikyo/tatami.m4a",
+      "bytes": 13434,
+      "sha256": "819edebbda8adb90d0cb3ab47952c6f6203a04ad44eea3ddddc9f0903430fb28"
+    },
+    {
+      "file": "assets/day1-polish/kikyo/through-stone.m4a",
+      "bytes": 45607,
+      "sha256": "26646876e78306aa95af68b0fd7f50940cb6693d1f0f1ab229959c0b5ce3f129"
+    },
+    {
+      "file": "assets/day1-polish/kikyo/west-window.m4a",
+      "bytes": 122293,
+      "sha256": "c9a13e8509339efd5640c0ec405bc7f1981f31978e6d8c9b92e0f97e274f0e23"
     },
     {
       "file": "assets/day1-polish/lantern-street.m4a",
@@ -408,8 +498,8 @@
     },
     {
       "file": "assets/day1-voices/CREDITS.md",
-      "bytes": 4216,
-      "sha256": "81a84057d7b6783794cf9b37ae566f48ed7c1d1ed279aeacc8a9d55e1b147113"
+      "bytes": 5447,
+      "sha256": "9b405793d6be72d7a13106abbe7905022b1977fc9f8c9bde87c9eeb243ad0391"
     },
     {
       "file": "assets/day1-voices/alone-name.m4a",
@@ -923,8 +1013,8 @@
     },
     {
       "file": "assets/day1-voices/recordings.json",
-      "bytes": 75555,
-      "sha256": "25cdc02fc8e76ecd4bd56dcb8d0fabc746c6ad9182510e1c2d4eb75e959de717"
+      "bytes": 120552,
+      "sha256": "59d65646220f90093678c5686db562d8c4206bd2f1f74511f11399a9b128a529"
     },
     {
       "file": "assets/day1-voices/rice-kept.m4a",
@@ -1055,6 +1145,141 @@
       "file": "assets/day1-voices/still-here.m4a",
       "bytes": 35090,
       "sha256": "1bf43309cfa5fde6f6c4c961f4f2797d3b9976bdfb758c4a8d86438b2d2977f5"
+    },
+    {
+      "file": "assets/day1-voices/still/answer-me.m4a",
+      "bytes": 28414,
+      "sha256": "1c0719fa86bd271d76bddf5b241497fdfe9720dd9eab1d65c11da21f59cf2156"
+    },
+    {
+      "file": "assets/day1-voices/still/bigger-half.m4a",
+      "bytes": 34075,
+      "sha256": "a06feb1996de45495743435f6e50148ad940b013b72f216188d14f94c921ec89"
+    },
+    {
+      "file": "assets/day1-voices/still/blue-bowl.m4a",
+      "bytes": 30849,
+      "sha256": "18ad111e8dd8fb8dbba6128643386d4b8d2bbc3d7388e1238ec7e8f9dee27424"
+    },
+    {
+      "file": "assets/day1-voices/still/child-hand.m4a",
+      "bytes": 33269,
+      "sha256": "994e10e9653e5f83d56f516b41d596e0adb176a5df857f879988bd7f5cdb385a"
+    },
+    {
+      "file": "assets/day1-voices/still/come-closer.m4a",
+      "bytes": 41413,
+      "sha256": "753c05f92d56818515fa47c8c0077e0443f53b11f5a431298173e0e243a44eb9"
+    },
+    {
+      "file": "assets/day1-voices/still/empty-beds.m4a",
+      "bytes": 76767,
+      "sha256": "aa083d9dcd22f9e16d60611df95328c838464812cd5dcb9473ac169674a2e031"
+    },
+    {
+      "file": "assets/day1-voices/still/half-asleep.m4a",
+      "bytes": 23986,
+      "sha256": "c691713c24a6e6dad93429b4e391e4bed8a4dc94d0343b1ef35593fe5aae8e9c"
+    },
+    {
+      "file": "assets/day1-voices/still/half-each.m4a",
+      "bytes": 33472,
+      "sha256": "bcb4b626cd6d6fa2f7e1ae69760d9d1360e505da81d559ac4234a1b73490056e"
+    },
+    {
+      "file": "assets/day1-voices/still/home-yet.m4a",
+      "bytes": 45184,
+      "sha256": "d75d15284d17f06d878bbae3a27953d3461f162f00b01c38ac4701bc7ad9574a"
+    },
+    {
+      "file": "assets/day1-voices/still/inside-stone.m4a",
+      "bytes": 27062,
+      "sha256": "3b5653e26f3b98f742d28ed8a6b2f00cfeed558cb2a5f4a43c9322457a226757"
+    },
+    {
+      "file": "assets/day1-voices/still/last-agreement.m4a",
+      "bytes": 41076,
+      "sha256": "4bc79930afc5e67d45d26d6ac3fa3281fced910064f04513fd8ca3727694ae78"
+    },
+    {
+      "file": "assets/day1-voices/still/last-guest.m4a",
+      "bytes": 70766,
+      "sha256": "b1c62fc95e87735d1fd8d726535ee3c39565f0ee3b3820bee25eea10931d6989"
+    },
+    {
+      "file": "assets/day1-voices/still/look-straight.m4a",
+      "bytes": 41550,
+      "sha256": "71e52106dff29e1ed9be8695b13879a49c382284ba150c660d2cc16bf32bc711"
+    },
+    {
+      "file": "assets/day1-voices/still/lost-cheek.m4a",
+      "bytes": 41215,
+      "sha256": "d758dba07521418f69a2ea9d9ff8388a1b6398ef628a62894f4ef57cd57591ea"
+    },
+    {
+      "file": "assets/day1-voices/still/lost-smile.m4a",
+      "bytes": 41288,
+      "sha256": "d1cea0e8594435fa5a4a260d30309a8e171cac4547abc84421c67964ba86a208"
+    },
+    {
+      "file": "assets/day1-voices/still/low-third.m4a",
+      "bytes": 33981,
+      "sha256": "b6860fccaf3caa2e0123d97c6a3a5bfa0502024f5ec4cee90a9a5b00f5d3f1fa"
+    },
+    {
+      "file": "assets/day1-voices/still/make-dimple.m4a",
+      "bytes": 33824,
+      "sha256": "531d6eee3024274fb39a649a08c6f1ecfc1bd9227e43b38fa816b3ba6ba37288"
+    },
+    {
+      "file": "assets/day1-voices/still/meeting-place.m4a",
+      "bytes": 58782,
+      "sha256": "32c95cafc735897072df983776411b8e9d61fb1c3fcac4ddbaaace8e5f3b5bd2"
+    },
+    {
+      "file": "assets/day1-voices/still/old-roots.m4a",
+      "bytes": 41228,
+      "sha256": "fdec31a9cb2868692558a63a141274526a0932b8169a35aedc77bc2d02ed54f1"
+    },
+    {
+      "file": "assets/day1-voices/still/on-your-cheek.m4a",
+      "bytes": 38956,
+      "sha256": "342f9f842c126d2bd3a7088cbaf72cf85a0944924957af8abc019354caf41cd5"
+    },
+    {
+      "file": "assets/day1-voices/still/only-low.m4a",
+      "bytes": 41353,
+      "sha256": "adbbaf5eb544d56d8dfb2bd9f81dbec5e93d4424768a45310b826cd853efabc1"
+    },
+    {
+      "file": "assets/day1-voices/still/rice-kept.m4a",
+      "bytes": 38577,
+      "sha256": "0536895652d833cd7e59453152e85989c1196b4da23b1986829bf2a7f019bc39"
+    },
+    {
+      "file": "assets/day1-voices/still/road-doubt.m4a",
+      "bytes": 42479,
+      "sha256": "139f85631a91923a9f35671d46695e2e34d570ae4b5eb58a0bc1c1484b0879b9"
+    },
+    {
+      "file": "assets/day1-voices/still/sleep-soft.m4a",
+      "bytes": 37537,
+      "sha256": "3f0057184dc3c16043ea6acad920b9277678f697d6369e186cfc066897e018a3"
+    },
+    {
+      "file": "assets/day1-voices/still/use-timer.m4a",
+      "bytes": 38944,
+      "sha256": "2f0623492412566794a836aac78b9127b6099508a47de3065fde7b12edb0a42f"
+    },
+    {
+      "file": "assets/day1-voices/still/which-face.m4a",
+      "bytes": 25539,
+      "sha256": "3f330872f81f768f0b8e1535861152cc7dd69b766e2864c0b23b67b84de31260"
+    },
+    {
+      "file": "assets/day1-voices/still/you-laughed.m4a",
+      "bytes": 39636,
+      "sha256": "614fe771c6208a7b55448a342287e0faa17499f2fd19af08299a38221d6b5e1d"
     },
     {
       "file": "assets/day1-voices/stone-question.m4a",
@@ -3389,5 +3614,5 @@
       }
     ]
   },
-  "verifiedCommit": "0799e9484105d0ab9a88fe7c5c9550de15b7d67a"
+  "verifiedCommit": "5857ddeb338bdefc8e1c813133a313837ddede09"
 }

@@ -1,16 +1,16 @@
 {
-  "id": "day-one-five-20261218",
-  "sourceRevision": "c2ce79d6f71c18a3817c0d193b5594120e9a8a88",
+  "id": "kikyo-20261218",
+  "sourceRevision": "fd71dd6dccb6e00dcd53de775ee072853df1235b",
   "sceneHash": "fd5ea9978bdfc54e3b1abfe7a15e53c2",
   "placements": 51764,
-  "game_url": "https://dolphin0224-game.github.io/mou-nidoto-village-mock/collab-background/?v=day-one-five-20261218",
+  "game_url": "https://dolphin0224-game.github.io/mou-nidoto-village-mock/collab-background/?v=kikyo-20261218",
   "changes": [
-    "共同制作のUnity背景を本編に同期。村口・学校・宿を歩く場面と、仲間の立ち位置や会話へのつながりを調整。"
+    "夜道の光、障子の陰影と桔梗の青を生かす構図、切り絵の字幕を追加。共同制作の背景配置は維持。"
   ],
   "verification": [
-    "配布用ビルドとUnity背景の配置51,764件を照合。"
+    "Unity背景の配置51,764件と本編ビルド、更新した音声44ファイルを照合。"
   ],
   "unresolved": [
-    "Unityの描画とブラウザ側の描画には差があります。"
+    "初回の読み込みと移動時の停止は引き続き改善対象。"
   ]
 }
