@@ -1,5 +1,5 @@
 {
-  "sceneHash": "78faed34ab2afe0c11f034e8fc8aa83b",
+  "sceneHash": "fd5ea9978bdfc54e3b1abfe7a15e53c2",
   "houses": [
     {
       "id": "fieldNeighbour",
@@ -167,7 +167,7 @@
       ]
     },
     {
-      "id": "innNeighbourUpperEast",
+      "id": "innNeighbourUpperWest",
       "matrix": [
         1.0199999809265137,
         0,
@@ -181,9 +181,9 @@
         0,
         1.159999966621399,
         0,
-        -49,
-        14.428640365600586,
-        -87,
+        -75,
+        15.15673542022705,
+        -88,
         1
       ],
       "parts": [
@@ -220,61 +220,6 @@
           "material": 7
         }
       ]
-    },
-    {
-      "id": "innNeighbourUpperWest",
-      "matrix": [
-        1.0199999809265137,
-        0,
-        0,
-        0,
-        0,
-        1.0399999618530273,
-        0,
-        0,
-        0,
-        0,
-        1.159999966621399,
-        0,
-        -75,
-        15.15673542022705,
-        -88,
-        1
-      ],
-      "parts": [
-        {
-          "mesh": 32,
-          "material": 10
-        },
-        {
-          "mesh": 33,
-          "material": 1
-        },
-        {
-          "mesh": 34,
-          "material": 2
-        },
-        {
-          "mesh": 35,
-          "material": 3
-        },
-        {
-          "mesh": 36,
-          "material": 4
-        },
-        {
-          "mesh": 37,
-          "material": 5
-        },
-        {
-          "mesh": 38,
-          "material": 6
-        },
-        {
-          "mesh": 39,
-          "material": 7
-        }
-      ]
     }
   ],
   "materials": [
@@ -282,6 +227,7 @@
       "name": "Plaster94_3",
       "map": "86b88cd140ab42c2.jpg",
       "normal": "33d33f04afb08ecb.jpg",
+      "shader": "VillageAtmosphere/Wall94",
       "tiles": [],
       "color": [
         1,
@@ -299,6 +245,7 @@
       ],
       "roughness": 0.9649999737739563,
       "cutoff": 0,
+      "innLighting": [],
       "terrain": false,
       "twoSided": false,
       "vertexColor": false,
@@ -309,6 +256,7 @@
       "name": "Rubble57_3",
       "map": "5cc4f58aed78d46a.jpg",
       "normal": "451322860b3a1230.jpg",
+      "shader": "Universal Render Pipeline/Lit",
       "tiles": [],
       "color": [
         0.5,
@@ -326,6 +274,7 @@
       ],
       "roughness": 0.8999999761581421,
       "cutoff": 0,
+      "innLighting": [],
       "terrain": false,
       "twoSided": false,
       "vertexColor": false,
@@ -336,6 +285,7 @@
       "name": "M_DryHouseWood96",
       "map": "a8e40d30f4739390.jpg",
       "normal": "792da738a8418820.jpg",
+      "shader": "VillageAtmosphere/DryHouseWood96",
       "tiles": [],
       "color": [
         1,
@@ -353,6 +303,7 @@
       ],
       "roughness": 0.9649999737739563,
       "cutoff": 0,
+      "innLighting": [],
       "terrain": false,
       "twoSided": false,
       "vertexColor": false,
@@ -363,6 +314,7 @@
       "name": "M40_ShojiPaper",
       "map": "d91d00ad4985b942.jpg",
       "normal": "576d38dd286f617a.jpg",
+      "shader": "Universal Render Pipeline/Lit",
       "tiles": [],
       "color": [
         1.5,
@@ -380,6 +332,7 @@
       ],
       "roughness": 0.9599999785423279,
       "cutoff": 0,
+      "innLighting": [],
       "terrain": false,
       "twoSided": true,
       "vertexColor": false,
@@ -390,6 +343,7 @@
       "name": "M31_Tile",
       "map": "d139dc86780352ac.jpg",
       "normal": "85b851f4b77eca8f.jpg",
+      "shader": "Universal Render Pipeline/Lit",
       "tiles": [],
       "color": [
         1,
@@ -407,6 +361,7 @@
       ],
       "roughness": 0.15000000596046448,
       "cutoff": 0,
+      "innLighting": [],
       "terrain": false,
       "twoSided": true,
       "vertexColor": false,
@@ -417,6 +372,7 @@
       "name": "Rubble57_0",
       "map": "5cc4f58aed78d46a.jpg",
       "normal": "451322860b3a1230.jpg",
+      "shader": "Universal Render Pipeline/Lit",
       "tiles": [],
       "color": [
         0.8399999141693115,
@@ -434,6 +390,7 @@
       ],
       "roughness": 0.8999999761581421,
       "cutoff": 0,
+      "innLighting": [],
       "terrain": false,
       "twoSided": false,
       "vertexColor": false,
@@ -444,6 +401,7 @@
       "name": "Rubble57_1",
       "map": "5cc4f58aed78d46a.jpg",
       "normal": "451322860b3a1230.jpg",
+      "shader": "Universal Render Pipeline/Lit",
       "tiles": [],
       "color": [
         0.949999988079071,
@@ -461,6 +419,7 @@
       ],
       "roughness": 0.8999999761581421,
       "cutoff": 0,
+      "innLighting": [],
       "terrain": false,
       "twoSided": false,
       "vertexColor": false,
@@ -471,6 +430,7 @@
       "name": "Rubble57_2",
       "map": "5cc4f58aed78d46a.jpg",
       "normal": "451322860b3a1230.jpg",
+      "shader": "Universal Render Pipeline/Lit",
       "tiles": [],
       "color": [
         0.6599999666213989,
@@ -488,6 +448,7 @@
       ],
       "roughness": 0.8999999761581421,
       "cutoff": 0,
+      "innLighting": [],
       "terrain": false,
       "twoSided": false,
       "vertexColor": false,
@@ -498,6 +459,7 @@
       "name": "Plaster94_1",
       "map": "86b88cd140ab42c2.jpg",
       "normal": "33d33f04afb08ecb.jpg",
+      "shader": "VillageAtmosphere/Wall94",
       "tiles": [],
       "color": [
         1,
@@ -515,33 +477,7 @@
       ],
       "roughness": 0.9649999737739563,
       "cutoff": 0,
-      "terrain": false,
-      "twoSided": false,
-      "vertexColor": false,
-      "transparent": false,
-      "worldUv": false
-    },
-    {
-      "name": "Plaster94_2",
-      "map": "86b88cd140ab42c2.jpg",
-      "normal": "33d33f04afb08ecb.jpg",
-      "tiles": [],
-      "color": [
-        1,
-        1,
-        1,
-        1
-      ],
-      "repeat": [
-        0.9900000095367432,
-        0.9900000095367432
-      ],
-      "shift": [
-        3.4260001182556152,
-        4.633999824523926
-      ],
-      "roughness": 0.9649999737739563,
-      "cutoff": 0,
+      "innLighting": [],
       "terrain": false,
       "twoSided": false,
       "vertexColor": false,
@@ -552,6 +488,7 @@
       "name": "Plaster94_0",
       "map": "86b88cd140ab42c2.jpg",
       "normal": "33d33f04afb08ecb.jpg",
+      "shader": "VillageAtmosphere/Wall94",
       "tiles": [],
       "color": [
         1,
@@ -569,6 +506,7 @@
       ],
       "roughness": 0.9649999737739563,
       "cutoff": 0,
+      "innLighting": [],
       "terrain": false,
       "twoSided": false,
       "vertexColor": false,
@@ -1073,142 +1011,6 @@
     {
       "block": 0,
       "offset": 4077666,
-      "vertices": 2511,
-      "indices": 2976,
-      "wide": false,
-      "min": [
-        -3.8582117557525635,
-        0.018287278711795807,
-        -2.3547959327697754
-      ],
-      "span": [
-        7.71426796913147,
-        0.301086001098156,
-        4.708356142044067
-      ]
-    },
-    {
-      "block": 0,
-      "offset": 4128816,
-      "vertices": 2673,
-      "indices": 3168,
-      "wide": false,
-      "min": [
-        -3.858013391494751,
-        0.021053850650787354,
-        -2.354782819747925
-      ],
-      "span": [
-        7.713639497756958,
-        0.3011721968650818,
-        4.709671497344971
-      ]
-    },
-    {
-      "block": 0,
-      "offset": 4183266,
-      "vertices": 4779,
-      "indices": 5664,
-      "wide": false,
-      "min": [
-        -3.8579013347625732,
-        0.019153838977217674,
-        -2.3545525074005127
-      ],
-      "span": [
-        7.7165491580963135,
-        0.30143352784216404,
-        4.709625482559204
-      ]
-    },
-    {
-      "block": 0,
-      "offset": 4280616,
-      "vertices": 42,
-      "indices": 60,
-      "wide": false,
-      "min": [
-        -3.75,
-        0.3199999928474426,
-        -2.25
-      ],
-      "span": [
-        7.5,
-        3.7999998927116394,
-        4.5
-      ]
-    },
-    {
-      "block": 0,
-      "offset": 4281492,
-      "vertices": 96,
-      "indices": 132,
-      "wide": false,
-      "min": [
-        -3.8299999237060547,
-        0,
-        -2.3299999237060547
-      ],
-      "span": [
-        7.659999847412109,
-        0.3400000035762787,
-        4.659999847412109
-      ]
-    },
-    {
-      "block": 0,
-      "offset": 4283484,
-      "vertices": 3024,
-      "indices": 4536,
-      "wide": false,
-      "min": [
-        -4.179999828338623,
-        0.2923250198364258,
-        -2.700016736984253
-      ],
-      "span": [
-        8.359999656677246,
-        4.009626865386963,
-        6.030343532562256
-      ]
-    },
-    {
-      "block": 0,
-      "offset": 4346988,
-      "vertices": 96,
-      "indices": 144,
-      "wide": false,
-      "min": [
-        -2.868000030517578,
-        0.3400000035762787,
-        -2.3259999752044678
-      ],
-      "span": [
-        5.352999925613403,
-        2.1314999163150787,
-        4.710999965667725
-      ]
-    },
-    {
-      "block": 0,
-      "offset": 4349004,
-      "vertices": 37488,
-      "indices": 67392,
-      "wide": false,
-      "min": [
-        -4.205999851226807,
-        2.5417141914367676,
-        -2.7049999237060547
-      ],
-      "span": [
-        8.41599988937378,
-        2.0232858657836914,
-        6.004999876022339
-      ]
-    },
-    {
-      "block": 0,
-      "offset": 5158572,
       "vertices": 3078,
       "indices": 3648,
       "wide": false,
@@ -1225,7 +1027,7 @@
     },
     {
       "block": 0,
-      "offset": 5221272,
+      "offset": 4140366,
       "vertices": 2754,
       "indices": 3264,
       "wide": false,
@@ -1242,7 +1044,7 @@
     },
     {
       "block": 0,
-      "offset": 5277372,
+      "offset": 4196466,
       "vertices": 3645,
       "indices": 4320,
       "wide": false,

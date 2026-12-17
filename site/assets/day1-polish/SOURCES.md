@@ -67,3 +67,19 @@ Create a single square 1024x1024 original CGI flat material texture for the iris
 
 - glass-rim.wav と wind-strip.wav は tools/bake-breeze.mjs で生成した独自の効果音。外部録音なし。32 kHz 16 bit モノラル。二つのずれた共振、接触時の雑音、短冊の擦過と木の部屋の初期反射を計算。建具の共振を強調した別案は使用していない。
 - Unityの「音」で受付、客室、教室、廃村の宿に配置。ガラスと短冊はそれぞれ単独で調整できる。公開物に第三者の映像や劇伴は含めない。
+
+## 12月17日　鳥居から聞く時計台
+
+tower-bell.wav は tools/bake-valley-bell.mjs で生成。外部の録音・サンプル・モデルなし。32 kHz、16 bit、モノラル。打点の雑音、わずかに音程の異なる共振と高い音が先に消えていく様子、屋根や対岸からの反射を合成。Unity Timeline の 53_villageGate（時計台）の音響トラックから開始、速度、左右、音量を調整できる。
+
+## 12月17日　五人の試し撮り
+
+self-timer.wav と shutter.wav は tools/bake-camera.mjs で生成。32 kHz、16 bit、モノラル。タイマーの立ち上がりと減衰、二つの幕の擦れとばねの戻りを合成した。tools/room-foley.mjs の初期反射と雑音を使用。外部録音や既存機器のサンプルは含まない。音源頭の80ミリ秒は再生準備用。38_innSupper と 41_ruinsSearch の Unity Timeline 音響トラックから配置、音量、パン、速度を編集できる。
+
+## 12月17日　広場の消灯
+
+wick-breath.wav は tools/bake-paper-hush.mjs と tools/room-foley.mjs で紙の収縮、糸と木枠の接触、空気の動きを合成した。外部サンプルなし。32 kHz、16 bit、モノラル。19・26・33・37の各 Unity Timeline の「提灯｜紙が鳴り糸が緩む」から時刻、音量、パン、速度を変更できる。
+
+## 12月17日　森の祠
+
+touch-stone.wav と stone-rend.wav は tools/bake-stone-rend.mjs を使った新規の合成音。指と石が触れてから、石の割れ、地鳴り、小さな破片と余韻へと音を移す。tools/room-foley.mjs で初期反射を加えた。モノラル、32 kHz、16 bit。外部サンプルは含まない。40_shrineContact の音響クリップで時刻、音量、左右の移動、フェードを調整できる。

@@ -1,0 +1,2068 @@
+[
+  {
+    "name": "alone-name",
+    "sha256": "e5b305ddd9cef15a51bc169c55129a23ad6e25c415a0339e4a95bf06539adfc2",
+    "seconds": 1.979,
+    "role": "aoi",
+    "speaker": 1937616896,
+    "reading": "なあ……ひな？",
+    "speed": 0.891,
+    "expression": 0.815,
+    "pace": 1.08,
+    "filter": "highpass=f=76,atempo=0.985,volume=-2.267dB,alimiter=limit=0.795:attack=4:release=95:level=disabled:latency=1,pan=stereo|c0=c0|c1=c0"
+  },
+  {
+    "name": "another-door",
+    "sha256": "b20b4af2423092c9d17ad20b3b0915fa325e6f18f3834f028888f94759f95a3a",
+    "seconds": 3.351,
+    "role": "ren",
+    "speaker": 2029042369,
+    "reading": "ありがとうございます。よし。次も、聞きに行こう。",
+    "speed": 1.047,
+    "expression": 0.895,
+    "pace": 1.11,
+    "filter": "highpass=f=76,atempo=1.01,volume=0.446dB,alimiter=limit=0.795:attack=4:release=95:level=disabled:latency=1,pan=stereo|c0=c0|c1=c0"
+  },
+  {
+    "name": "answer-me",
+    "sha256": "e7475cdf6774a6216bf6f6e9c535a589f1883de5a9f44119d6d8e602e2b569db",
+    "seconds": 2.585,
+    "role": "aoi",
+    "speaker": 1937616896,
+    "reading": "ひな！……聞こえる？　返事してっ！",
+    "speed": 1.087,
+    "expression": 1.27,
+    "pace": 1.111,
+    "filter": "highpass=f=76,atempo=1.085,volume=2.213dB,alimiter=limit=0.795:attack=4:release=95:level=disabled:latency=1,pan=stereo|c0=c0|c1=c0"
+  },
+  {
+    "name": "ask-about-song",
+    "sha256": "acd44475cc5a37920959ca4b9f489f383adcda38461600c9385f6be43647b986",
+    "seconds": 4.515,
+    "role": "shiori",
+    "speaker": 1325133120,
+    "reading": "広場のほうから、歌が聞こえた。村の人に、聞いてみない？",
+    "speed": 1.109,
+    "expression": 0.88,
+    "pace": 1.064,
+    "filter": "highpass=f=76,atempo=1.083,volume=-0.092dB,alimiter=limit=0.795:attack=4:release=95:level=disabled:latency=1,pan=stereo|c0=c0|c1=c0"
+  },
+  {
+    "name": "ask-them",
+    "sha256": "73ec80f2d017446c34e0a3c14ae26210ecbdc58ba02c1e4a1f3081fb2e755212",
+    "seconds": 3.568,
+    "role": "ren",
+    "speaker": 2029042369,
+    "reading": "そうだな。あの辺りで働いてる人なら、知ってるかも。",
+    "speed": 1.023,
+    "expression": 0.94,
+    "pace": 1.113,
+    "filter": "highpass=f=76,atempo=1.007,volume=-0.566dB,alimiter=limit=0.795:attack=4:release=95:level=disabled:latency=1,pan=stereo|c0=c0|c1=c0"
+  },
+  {
+    "name": "asking-again",
+    "sha256": "5c1a071b0ec4a3b1c24ea32ccfd815cbed008e0eb18f20e16e8c2263be7dc331",
+    "seconds": 3.077,
+    "role": "ren",
+    "speaker": 2029042369,
+    "reading": "あの、提灯の歌、こちらでも歌いますか？",
+    "speed": 1.109,
+    "expression": 0.953,
+    "pace": 1.111,
+    "filter": "highpass=f=76,volume=0.517dB,alimiter=limit=0.795:attack=4:release=95:level=disabled:latency=1,pan=stereo|c0=c0|c1=c0"
+  },
+  {
+    "name": "before-duty",
+    "sha256": "fcfd0a7388184e61d8760b2096498e35e80de7b5195b79e4486cdaf0d75300ab",
+    "seconds": 5.261,
+    "role": "girl",
+    "speaker": 1878365378,
+    "reading": "うん。でも、あれだけは、当番の子が来る前に灯るの。今日も。",
+    "speed": 1.089,
+    "expression": 0.882,
+    "pace": 1.128,
+    "filter": "highpass=f=76,atempo=1.08,volume=3.106dB,alimiter=limit=0.795:attack=4:release=95:level=disabled:latency=1,pan=stereo|c0=c0|c1=c0"
+  },
+  {
+    "name": "before-sunset",
+    "sha256": "c8ab82e891bf9177edd3578ef9e000e16e4ca5f02abfd643865a636cf1588679",
+    "seconds": 4.333,
+    "role": "ren",
+    "speaker": 2029042369,
+    "reading": "そう。明日の夕方までに、村の人に、聞いてみたいことがある。",
+    "speed": 1.029,
+    "expression": 0.928,
+    "pace": 1.11,
+    "filter": "highpass=f=76,volume=1.034dB,alimiter=limit=0.795:attack=4:release=95:level=disabled:latency=1,pan=stereo|c0=c0|c1=c0"
+  },
+  {
+    "name": "behind-cloud",
+    "sha256": "2623093beaadd9820f530cb917e7bd2afc3b53d36d3ad6ae3c9fd6017e88247a",
+    "seconds": 1.846,
+    "role": "aoi",
+    "speaker": 1937616896,
+    "reading": "……なんか、いる。",
+    "speed": 1.059,
+    "expression": 0.957,
+    "pace": 1.097,
+    "filter": "highpass=f=76,atempo=1.09,highpass=f=158,lowpass=f=7900,volume=1.119dB,alimiter=limit=0.795:attack=4:release=95:level=disabled:latency=1,pan=stereo|c0=c0|c1=c0"
+  },
+  {
+    "name": "bigger-half",
+    "sha256": "bd80a5a9e40314146f5790a8ed53fd8cccd2b9abfaa4d6fe59742eba0c2949e1",
+    "seconds": 2.594,
+    "role": "hina",
+    "speaker": 888753761,
+    "reading": "じゃあ……大きい方、もらうね。",
+    "speed": 1.117,
+    "expression": 0.916,
+    "pace": 1.18,
+    "filter": "highpass=f=76,atempo=1.015,volume=-0.876dB,alimiter=limit=0.795:attack=4:release=95:level=disabled:latency=1,pan=stereo|c0=c0|c1=c0"
+  },
+  {
+    "name": "blue-bowl",
+    "sha256": "cb6338c07bab34bbdcbdd518ddf063e02e67d541b5984ee3115186e0b38a6a2a",
+    "seconds": 1.697,
+    "role": "hina",
+    "speaker": 888753764,
+    "reading": "あおいには、青いの！",
+    "speed": 1.035,
+    "expression": 0.934,
+    "pace": 1.115,
+    "filter": "highpass=f=76,volume=-0.656dB,alimiter=limit=0.795:attack=4:release=95:level=disabled:latency=1,pan=stereo|c0=c0|c1=c0"
+  },
+  {
+    "name": "borrow-school",
+    "sha256": "b1b52e62b1a99ac9a8cffbcd40fafa1efa8f9dee189fa97479e8509d1721ba6d",
+    "seconds": 3.738,
+    "role": "hina",
+    "speaker": 888753761,
+    "reading": "ね、あの学校、二人だけで貸し切りだったりして。",
+    "speed": 1.05,
+    "expression": 1.084,
+    "pace": 1.074,
+    "filter": "highpass=f=76,atempo=1.082,volume=1.158dB,alimiter=limit=0.795:attack=4:release=95:level=disabled:latency=1,pan=stereo|c0=c0|c1=c0"
+  },
+  {
+    "name": "both-verses",
+    "sha256": "0f1151e0f01a4ec227237465bbbc210d4ff1b319b8f64dd8135b15910ca0912a",
+    "seconds": 3.303,
+    "role": "shiori",
+    "speaker": 1325133120,
+    "reading": "ううん。ここ、書いてある。あおいも見て。",
+    "speed": 1.079,
+    "expression": 0.879,
+    "pace": 1.178,
+    "filter": "highpass=f=76,atempo=1.015,volume=-1.921dB,alimiter=limit=0.795:attack=4:release=95:level=disabled:latency=1,pan=stereo|c0=c0|c1=c0"
+  },
+  {
+    "name": "call-shiori",
+    "sha256": "1ebce563b9c5b59ec036aa6a370af5509238bd9a68cf268a2e9734095284b65d",
+    "seconds": 1.807,
+    "role": "ren",
+    "speaker": 2029042369,
+    "reading": "だったよね、しおり？",
+    "speed": 1.005,
+    "expression": 0.83,
+    "pace": 1.12,
+    "filter": "highpass=f=76,volume=-0.677dB,alimiter=limit=0.795:attack=4:release=95:level=disabled:latency=1,pan=stereo|c0=c0|c1=c0"
+  },
+  {
+    "name": "chalk-memory",
+    "sha256": "205c9d14c93504095223e5f0cdb27c011b0c2ea8a786d88a3b3bfcf55f19ca0e",
+    "seconds": 5.765,
+    "role": "hina",
+    "speaker": 888753761,
+    "reading": "黒板にあった当番表、覚えてる？　ここのちょうちん、学校の子たちが運んだんだよ。",
+    "speed": 1.083,
+    "expression": 0.924,
+    "pace": 1.134,
+    "filter": "highpass=f=76,atempo=1.113,volume=0.754dB,alimiter=limit=0.795:attack=4:release=95:level=disabled:latency=1,pan=stereo|c0=c0|c1=c0"
+  },
+  {
+    "name": "child-hand",
+    "sha256": "1c3f2b569499afedcafe6bd32b3416f649a8c62cb2e840db835b59432d55753c",
+    "seconds": 2.347,
+    "role": "aoi",
+    "speaker": 1937616896,
+    "reading": "小さい手。……助けて、って？",
+    "speed": 1.068,
+    "expression": 0.912,
+    "pace": 1.178,
+    "filter": "highpass=f=76,atempo=1.102,volume=0.403dB,alimiter=limit=0.795:attack=4:release=95:level=disabled:latency=1,pan=stereo|c0=c0|c1=c0"
+  },
+  {
+    "name": "clock-five",
+    "sha256": "e8dd1c6eb4227ed50f47907dc35ae86f1699004c1be17af8c1111e9e2a1d647d",
+    "seconds": 2.819,
+    "role": "ryo",
+    "speaker": 1368642336,
+    "reading": "いち、に、よし！　五人いるな。",
+    "speed": 1.102,
+    "expression": 0.981,
+    "pace": 1.17,
+    "filter": "highpass=f=76,atempo=1.06,volume=3.207dB,alimiter=limit=0.795:attack=4:release=95:level=disabled:latency=1,pan=stereo|c0=c0|c1=c0"
+  },
+  {
+    "name": "clock-heart",
+    "sha256": "ffd07aef992191db1bfb4b2299d14d706adb3b137cb478e4a50761cac34bcf83",
+    "seconds": 3.589,
+    "role": "aoi",
+    "speaker": 1937616896,
+    "reading": "お待たせ！　鐘の音、ここだと胸まで響くね。",
+    "speed": 1.112,
+    "expression": 0.958,
+    "pace": 1.061,
+    "filter": "highpass=f=76,atempo=1.094,volume=2.897dB,alimiter=limit=0.795:attack=4:release=95:level=disabled:latency=1,pan=stereo|c0=c0|c1=c0"
+  },
+  {
+    "name": "club",
+    "sha256": "e1ff45b0710683227522a5deec7b9fd7dc7aacf360f8cf6f1d7a531b88c68b14",
+    "seconds": 4.395,
+    "role": "aoi",
+    "speaker": 1937616896,
+    "reading": "みんよう研究部。……寝てたけど、そこは覚えてるよ。",
+    "speed": 0.95,
+    "expression": 1.03,
+    "pace": 1.12,
+    "filter": "highpass=f=76,volume=2.355dB,alimiter=limit=0.795:attack=4:release=95:level=disabled:latency=1,pan=stereo|c0=c0|c1=c0"
+  },
+  {
+    "name": "come-closer",
+    "sha256": "e1507f364c33ef8580b3fffc852e4e3ad13fd759aa2014d152d38db62063efef",
+    "seconds": 2.65,
+    "role": "shiori",
+    "speaker": 1325133120,
+    "reading": "わたしも？ ……みんな、寄って、寄って！",
+    "speed": 1.157,
+    "expression": 0.87,
+    "pace": 1.122,
+    "filter": "highpass=f=76,atempo=1.138,volume=-0.303dB,alimiter=limit=0.795:attack=4:release=95:level=disabled:latency=1,pan=stereo|c0=c0|c1=c0"
+  },
+  {
+    "name": "corn-friends",
+    "sha256": "991eb06c03d15c03fbdffab56604b648ad06b4d60478837913f88e85d529abe6",
+    "seconds": 3.367,
+    "role": "ren",
+    "speaker": 2029042369,
+    "reading": "ひな、そこ一番好きだろ。……ほら、半分こ。",
+    "speed": 1.148,
+    "expression": 0.924,
+    "pace": 1.1,
+    "filter": "highpass=f=76,atempo=1.025,volume=1.053dB,alimiter=limit=0.795:attack=4:release=95:level=disabled:latency=1,pan=stereo|c0=c0|c1=c0"
+  },
+  {
+    "name": "corn-grip",
+    "sha256": "a08972378372a8a5ec5c53dc9f633da6accb49bda045bd1020934e60b586566b",
+    "seconds": 3.582,
+    "role": "vendor",
+    "speaker": 2029042371,
+    "reading": "はい、お待たせ。熱いからね。こっちの、はしを持って。",
+    "speed": 1.074,
+    "expression": 0.979,
+    "pace": 1.145,
+    "filter": "highpass=f=76,volume=-0.931dB,alimiter=limit=0.795:attack=4:release=95:level=disabled:latency=1,pan=stereo|c0=c0|c1=c0"
+  },
+  {
+    "name": "corn-share",
+    "sha256": "57f812b2d966a2760defa954c07016029ed233cf8d7b3bb1ff8453fab2f42099",
+    "seconds": 4.01,
+    "role": "hina",
+    "speaker": 888753761,
+    "reading": "私たちも五人で、一本どう？　焦げたとこは、あおいのね！",
+    "speed": 1.137,
+    "expression": 0.951,
+    "pace": 1.079,
+    "filter": "highpass=f=76,atempo=1.163,volume=-0.404dB,alimiter=limit=0.795:attack=4:release=95:level=disabled:latency=1,pan=stereo|c0=c0|c1=c0"
+  },
+  {
+    "name": "corner-of-board",
+    "sha256": "e5b5b54b78df287c77a7e7c5deeaedf9386b77547ea7a8b12a04f8ce480df918",
+    "seconds": 4.474,
+    "role": "hina",
+    "speaker": 888753761,
+    "reading": "あっ、黒板のすみ！　ねぇ、放課後の当番、なにすると思う？",
+    "speed": 1.099,
+    "expression": 1.082,
+    "pace": 1.093,
+    "filter": "highpass=f=76,atempo=1.077,volume=2.332dB,alimiter=limit=0.795:attack=4:release=95:level=disabled:latency=1,pan=stereo|c0=c0|c1=c0"
+  },
+  {
+    "name": "count-five",
+    "sha256": "f4f7670078e3239b7127ec0cf1f9b98fd17ebe803e32264aabcc22733774f9de",
+    "seconds": 3.087,
+    "role": "ryo",
+    "speaker": 1368642336,
+    "reading": "ご。よし、石段を上って、宿を探そう。",
+    "speed": 1.05,
+    "expression": 0.76,
+    "pace": 1.07,
+    "filter": "highpass=f=76,atempo=0.978,volume=-0.079dB,alimiter=limit=0.795:attack=4:release=95:level=disabled:latency=1,pan=stereo|c0=c0|c1=c0"
+  },
+  {
+    "name": "count-four",
+    "sha256": "233d4e8ce3a820a7c707788a8eac78e387b8059f0058e46a9ae8875d928c1c9e",
+    "seconds": 3.468,
+    "role": "ryo",
+    "speaker": 1368642336,
+    "reading": "一、二、三、四。あおい、忘れ物ないか？",
+    "speed": 1.029,
+    "expression": 0.742,
+    "pace": 1.02,
+    "filter": "highpass=f=76,atempo=1.103,volume=2.905dB,alimiter=limit=0.795:attack=4:release=95:level=disabled:latency=1,pan=stereo|c0=c0|c1=c0"
+  },
+  {
+    "name": "count-self",
+    "sha256": "244127b3a91339c5b3f1a1edffa67776f5b6ec37173bd87509747a1d28ea1d2b",
+    "seconds": 2.223,
+    "role": "aoi",
+    "speaker": 1937616896,
+    "reading": "りょう、自分を数えてないよ。",
+    "speed": 1.04,
+    "expression": 0.89,
+    "pace": 1.14,
+    "filter": "highpass=f=76,atempo=1.14,volume=-0.731dB,alimiter=limit=0.795:attack=4:release=95:level=disabled:latency=1,pan=stereo|c0=c0|c1=c0"
+  },
+  {
+    "name": "did-you-hear",
+    "sha256": "15bfd3e7ef032d6032b5b026ee7ab1a643d0a6a3af8d33a7fca1cec2a07524fd",
+    "seconds": 3.273,
+    "role": "ren",
+    "speaker": 2029042369,
+    "reading": "眠る……？　しおり、さっきもそうだっけ？",
+    "speed": 1.016,
+    "expression": 0.926,
+    "pace": 1.142,
+    "filter": "highpass=f=76,atempo=1.013,volume=0.518dB,alimiter=limit=0.795:attack=4:release=95:level=disabled:latency=1,pan=stereo|c0=c0|c1=c0"
+  },
+  {
+    "name": "dusk-duty",
+    "sha256": "9b3393c44e0e9be83ddcb67adf5e85225c36ba1ad9307a66f40f9c91b202be62",
+    "seconds": 3.085,
+    "role": "hina",
+    "speaker": 888753761,
+    "reading": "あ、もう夕方。ちょうちん、並んだかな。",
+    "speed": 1.114,
+    "expression": 1.084,
+    "pace": 1.138,
+    "filter": "highpass=f=76,atempo=1.068,volume=-0.578dB,alimiter=limit=0.795:attack=4:release=95:level=disabled:latency=1,pan=stereo|c0=c0|c1=c0"
+  },
+  {
+    "name": "duty-lantern",
+    "sha256": "571e871127db217a8f61827876622615c8b6bbbfe89d50052299b6147519d712",
+    "seconds": 4.838,
+    "role": "hina",
+    "speaker": 888753761,
+    "reading": "あの子、教室の当番表にあったちょうちん、運んでる。時計台のかな。",
+    "speed": 1.119,
+    "expression": 0.932,
+    "pace": 1.107,
+    "filter": "highpass=f=76,atempo=1.08,volume=0.245dB,alimiter=limit=0.795:attack=4:release=95:level=disabled:latency=1,pan=stereo|c0=c0|c1=c0"
+  },
+  {
+    "name": "duty-question",
+    "sha256": "46375c8b531a2c44f9810155b1305575557b21c9a9b1c759defeb467a849d1b8",
+    "seconds": 5.116,
+    "role": "hina",
+    "speaker": 888753761,
+    "reading": "学校の、当番表、見たよ。あのちょうちんも、誰かが運んできたんだよね？",
+    "speed": 1.102,
+    "expression": 0.907,
+    "pace": 1.131,
+    "filter": "highpass=f=76,atempo=1.1,volume=2.767dB,alimiter=limit=0.795:attack=4:release=95:level=disabled:latency=1,pan=stereo|c0=c0|c1=c0"
+  },
+  {
+    "name": "empty-beds",
+    "sha256": "0433a9e4fdbb40812327899e477ded8411ad9da3eff627d24ffbd841b4912156",
+    "seconds": 5.102,
+    "role": "aoi",
+    "speaker": 1937616896,
+    "reading": "ひな、起きてって！……しおり、りょう。……おいレン、どこにいるんだよ。",
+    "speed": 1.154,
+    "expression": 0.99,
+    "pace": 1.036,
+    "filter": "highpass=f=76,volume=1.066dB,alimiter=limit=0.795:attack=4:release=95:level=disabled:latency=1,pan=stereo|c0=c0|c1=c0"
+  },
+  {
+    "name": "foot-behind",
+    "sha256": "54d934c69691a594ae68e2bfb035b840401472b6169a17e872a2da680361e951",
+    "seconds": 1.606,
+    "role": "shiori",
+    "speaker": 1325133120,
+    "reading": "れんの後ろからだよ。",
+    "speed": 1.04,
+    "expression": 0.905,
+    "pace": 1.1,
+    "filter": "highpass=f=76,volume=-2.189dB,alimiter=limit=0.795:attack=4:release=95:level=disabled:latency=1,pan=stereo|c0=c0|c1=c0"
+  },
+  {
+    "name": "foot-extra",
+    "sha256": "aa6432139533782d70a602c0bde504be97799ad00e9730b78f53281a92510ed7",
+    "seconds": 1.336,
+    "role": "ryo",
+    "speaker": 1368642336,
+    "reading": "今の一歩、だれ？",
+    "speed": 1.03,
+    "expression": 0.87,
+    "pace": 1.135,
+    "filter": "highpass=f=76,atempo=0.985,volume=-0.287dB,alimiter=limit=0.795:attack=4:release=95:level=disabled:latency=1,pan=stereo|c0=c0|c1=c0"
+  },
+  {
+    "name": "foot-hold",
+    "sha256": "24d9061d0fb4648c2a92dc070779a30f40776c812775dbef1cc9ed7d309f4c0a",
+    "seconds": 2.244,
+    "role": "shiori",
+    "speaker": 1325133120,
+    "reading": "あおい、待って。ちょっとだけ。",
+    "speed": 1.057,
+    "expression": 0.942,
+    "pace": 1.19,
+    "filter": "highpass=f=76,volume=-2.400dB,alimiter=limit=0.795:attack=4:release=95:level=disabled:latency=1,pan=stereo|c0=c0|c1=c0"
+  },
+  {
+    "name": "foot-home",
+    "sha256": "90d83fe0a8b0f21e41c2bf12e7d453e82f4e9a4578924abd26eb832569499cd6",
+    "seconds": 2.305,
+    "role": "shiori",
+    "speaker": 1325133120,
+    "reading": "ううん、いい。私も行く。",
+    "speed": 1.074,
+    "expression": 0.95,
+    "pace": 1.143,
+    "filter": "highpass=f=76,atempo=1.02,volume=-0.116dB,alimiter=limit=0.795:attack=4:release=95:level=disabled:latency=1,pan=stereo|c0=c0|c1=c0"
+  },
+  {
+    "name": "foot-shy",
+    "sha256": "506e3ed85c4e4f2f5b07c0f518c81de81b04203ad2328542d665ed11aae81c15",
+    "seconds": 1.886,
+    "role": "ren",
+    "speaker": 2029042369,
+    "reading": "おれ。石を蹴ったんだ。",
+    "speed": 1.08,
+    "expression": 0.88,
+    "pace": 1.073,
+    "filter": "highpass=f=76,volume=-0.454dB,alimiter=limit=0.795:attack=4:release=95:level=disabled:latency=1,pan=stereo|c0=c0|c1=c0"
+  },
+  {
+    "name": "forgot-step",
+    "sha256": "749e56b2b9e0db357b0193533fa161d1ccae6724e991066ac25ca7e368e756fe",
+    "seconds": 2.24,
+    "role": "aoi",
+    "speaker": 1937616896,
+    "reading": "あ、今ので分かんなくなった。",
+    "speed": 1.08,
+    "expression": 0.964,
+    "pace": 1.09,
+    "filter": "highpass=f=76,atempo=1.073,volume=0.335dB,alimiter=limit=0.795:attack=4:release=95:level=disabled:latency=1,pan=stereo|c0=c0|c1=c0"
+  },
+  {
+    "name": "frame-insist",
+    "sha256": "90b194cfcb932e75ff178a23878267a0171280341c9e76dafcdfd435bc1c38e3",
+    "seconds": 2.389,
+    "role": "aoi",
+    "speaker": 1937616896,
+    "reading": "しおり、また撮る側に回る気でしょ？",
+    "speed": 1.118,
+    "expression": 0.95,
+    "pace": 1.05,
+    "filter": "highpass=f=76,atempo=1.195,volume=-0.820dB,alimiter=limit=0.795:attack=4:release=95:level=disabled:latency=1,pan=stereo|c0=c0|c1=c0"
+  },
+  {
+    "name": "frame-note",
+    "sha256": "d63eaf662a05d7dd3be4c353295aed320b51aa0081d689f03cf151aede8aa1d2",
+    "seconds": 3.445,
+    "role": "shiori",
+    "speaker": 1325133120,
+    "reading": "う、バレたか。じゃ、場所だけ、書いとくね。",
+    "speed": 1.052,
+    "expression": 0.88,
+    "pace": 1.12,
+    "filter": "highpass=f=76,atempo=1.117,volume=-0.960dB,alimiter=limit=0.795:attack=4:release=95:level=disabled:latency=1,pan=stereo|c0=c0|c1=c0"
+  },
+  {
+    "name": "frame-offer",
+    "sha256": "a9583a1f81ee68da6b852dbfa878d54ca7e95c23c643d5c6e877c1fed9b4d8e1",
+    "seconds": 3.189,
+    "role": "shiori",
+    "speaker": 1325133120,
+    "reading": "ここ、みんなで写真撮るのに、いいかも。",
+    "speed": 1.047,
+    "expression": 0.922,
+    "pace": 1.12,
+    "filter": "highpass=f=76,atempo=1.066,volume=-2.185dB,alimiter=limit=0.795:attack=4:release=95:level=disabled:latency=1,pan=stereo|c0=c0|c1=c0"
+  },
+  {
+    "name": "gone-lamp",
+    "sha256": "52743e69185a9bd25c17058e46604cd711949d201c812ea88cf1777a759f46ad",
+    "seconds": 3.802,
+    "role": "aoi",
+    "speaker": 1937616896,
+    "reading": "出ていく時は、まだ灯ってた。……ただいま。",
+    "speed": 1.081,
+    "expression": 0.921,
+    "pace": 1.154,
+    "filter": "highpass=f=76,volume=-1.564dB,alimiter=limit=0.795:attack=4:release=95:level=disabled:latency=1,pan=stereo|c0=c0|c1=c0"
+  },
+  {
+    "name": "gone-pebble",
+    "sha256": "a2827868bc2eb3741979fae3ab59aa722c76c6ce17a9fdff7a9a52beb2d510c8",
+    "seconds": 5.975,
+    "role": "aoi",
+    "speaker": 1937616896,
+    "reading": "ひとつ、ふたつ。……大きいの、無い。りょう、帰りはまかせろって言ったよな。",
+    "speed": 1.118,
+    "expression": 0.917,
+    "pace": 1.079,
+    "filter": "highpass=f=76,atempo=1.002,volume=2.212dB,alimiter=limit=0.795:attack=4:release=95:level=disabled:latency=1,pan=stereo|c0=c0|c1=c0"
+  },
+  {
+    "name": "gone-school",
+    "sha256": "98dea6015b7e37bd28f1c6c518909782bbb21d36d7d44e8d11fb847c7692f90d",
+    "seconds": 4.91,
+    "role": "aoi",
+    "speaker": 1937616896,
+    "reading": "ひな。……ふたりで、とうばんだろ？　……いっしょに、帰ろうよ。",
+    "speed": 1.12,
+    "expression": 0.887,
+    "pace": 1.041,
+    "filter": "highpass=f=76,atempo=1.017,volume=-0.880dB,alimiter=limit=0.795:attack=4:release=95:level=disabled:latency=1,pan=stereo|c0=c0|c1=c0"
+  },
+  {
+    "name": "gone-song",
+    "sha256": "0f2aaa3669eafa7f2e5d0f919406b62dc1e6fec2dff605d0e49c19bb5af4a49b",
+    "seconds": 4.819,
+    "role": "aoi",
+    "speaker": 1937616896,
+    "reading": "あの子が帰るまで。……帰ってきたよ。……もう、消しちゃったの？",
+    "speed": 1.103,
+    "expression": 0.893,
+    "pace": 1.089,
+    "filter": "highpass=f=76,volume=0.059dB,alimiter=limit=0.795:attack=4:release=95:level=disabled:latency=1,pan=stereo|c0=c0|c1=c0"
+  },
+  {
+    "name": "half-each",
+    "sha256": "9e318b219d91ea6305175d832df87024c8b3f49e2e81964e503b9a1da6702ef0",
+    "seconds": 2.278,
+    "role": "aoi",
+    "speaker": 1937616896,
+    "reading": "半分こしよ。ひなも好きだろ？",
+    "speed": 1.122,
+    "expression": 0.972,
+    "pace": 1.082,
+    "filter": "highpass=f=76,atempo=1.095,volume=1.037dB,alimiter=limit=0.795:attack=4:release=95:level=disabled:latency=1,pan=stereo|c0=c0|c1=c0"
+  },
+  {
+    "name": "half-past",
+    "sha256": "9f60d52edb4de316182e585e47438a2d9bb9d8586be70d68034c482e4a202e78",
+    "seconds": 3.423,
+    "role": "driver",
+    "speaker": 1310138977,
+    "reading": "着きましたよ。十二時半、定刻です。降りられますか？",
+    "speed": 1.082,
+    "expression": 0.94,
+    "pace": 1.09,
+    "filter": "highpass=f=76,atempo=1.056,volume=-2.836dB,alimiter=limit=0.795:attack=4:release=95:level=disabled:latency=1,pan=stereo|c0=c0|c1=c0"
+  },
+  {
+    "name": "hand-first",
+    "sha256": "5c0e1e69c034832b8eac477f6038a869c26c20344ec034a59102428b1d0751d4",
+    "seconds": 2.476,
+    "role": "aoi",
+    "speaker": 1937616896,
+    "reading": "ひななら、一番に手をあげるよね。",
+    "speed": 1.1,
+    "expression": 0.969,
+    "pace": 1.106,
+    "filter": "highpass=f=76,atempo=1.126,volume=1.480dB,alimiter=limit=0.795:attack=4:release=95:level=disabled:latency=1,pan=stereo|c0=c0|c1=c0"
+  },
+  {
+    "name": "heian",
+    "sha256": "c19e52fe30400b6cec92b209ca523a0346432804593d32d7420035602b83bd9f",
+    "seconds": 3.276,
+    "role": "ren",
+    "speaker": 2029042369,
+    "reading": "言い伝えは、平安時代から残ってるんだって。",
+    "speed": 0.972,
+    "expression": 0.84,
+    "pace": 1.07,
+    "filter": "highpass=f=76,volume=1.462dB,alimiter=limit=0.795:attack=4:release=95:level=disabled:latency=1,pan=stereo|c0=c0|c1=c0"
+  },
+  {
+    "name": "hello-girl",
+    "sha256": "0ef18668ad99e83a828ee53a29e38e93df3a1ce838b89632f6115b11809d0dd4",
+    "seconds": 3.049,
+    "role": "hina",
+    "speaker": 888753763,
+    "reading": "こんばんは。ひとりで、ちょうちん、見てるの？",
+    "speed": 1.079,
+    "expression": 0.91,
+    "pace": 1.113,
+    "filter": "highpass=f=76,atempo=1.055,volume=0.423dB,alimiter=limit=0.795:attack=4:release=95:level=disabled:latency=1,pan=stereo|c0=c0|c1=c0"
+  },
+  {
+    "name": "here-i-come",
+    "sha256": "1564ce392a745331d987dc109306c840adaa6e3afdbcabda85a623e282b2cc73",
+    "seconds": 2.138,
+    "role": "aoi",
+    "speaker": 1937616896,
+    "reading": "待ってて。今、行くから！",
+    "speed": 1.173,
+    "expression": 1.089,
+    "pace": 1.143,
+    "filter": "highpass=f=76,atempo=1.021,volume=2.424dB,alimiter=limit=0.795:attack=4:release=95:level=disabled:latency=1,pan=stereo|c0=c0|c1=c0"
+  },
+  {
+    "name": "here-with-you",
+    "sha256": "d5d7940d5795721920b25a37e95fe211b0092575a3cc597c2f9e83411090b11b",
+    "seconds": 3.72,
+    "role": "hina",
+    "speaker": 888753764,
+    "reading": "数えなくても、いるって。ね、あの屋台、行こ！",
+    "speed": 1.146,
+    "expression": 0.906,
+    "pace": 1.095,
+    "filter": "highpass=f=76,atempo=1.12,volume=0.656dB,alimiter=limit=0.795:attack=4:release=95:level=disabled:latency=1,pan=stereo|c0=c0|c1=c0"
+  },
+  {
+    "name": "his-other-verse",
+    "sha256": "dec0df813558bc1e156c390f34e598508f1d9821ddaa4b22ccaf4e1d7c312572",
+    "seconds": 2.996,
+    "role": "shiori",
+    "speaker": 1325133120,
+    "reading": "れん、きこえた？　あの家の歌だ。",
+    "speed": 1.04,
+    "expression": 0.95,
+    "pace": 1.06,
+    "filter": "highpass=f=76,atempo=1.02,volume=-2.127dB,alimiter=limit=0.795:attack=4:release=95:level=disabled:latency=1,pan=stereo|c0=c0|c1=c0"
+  },
+  {
+    "name": "home-yet",
+    "sha256": "eea0f3695e78ec65f2cc3f00e6b0a1553e7bd64dbf1fac43cd43bf43c7085642",
+    "seconds": 3.394,
+    "role": "ryo",
+    "speaker": 1368642336,
+    "reading": "時計台の鐘だ。……あの子、家に帰ったかな。",
+    "speed": 1.116,
+    "expression": 0.947,
+    "pace": 1.054,
+    "filter": "highpass=f=76,atempo=0.972,volume=1.718dB,alimiter=limit=0.795:attack=4:release=95:level=disabled:latency=1,pan=stereo|c0=c0|c1=c0"
+  },
+  {
+    "name": "hot-corn",
+    "sha256": "5d8c4fb7f04b676b708ac3fdebe06157dcdc450057543d2a4e7edac810cad39e",
+    "seconds": 3.224,
+    "role": "hina",
+    "speaker": 888753761,
+    "reading": "あっ、焼きとうもろこし！　いい匂いしない？",
+    "speed": 1.098,
+    "expression": 0.926,
+    "pace": 1.108,
+    "filter": "highpass=f=76,atempo=1.017,volume=1.125dB,alimiter=limit=0.795:attack=4:release=95:level=disabled:latency=1,pan=stereo|c0=c0|c1=c0"
+  },
+  {
+    "name": "inn-ask-walk",
+    "sha256": "1bf2a1d27f0a21e6ea5ec91b8aebffb7710c3a869e0d329e412baaeb64855922",
+    "seconds": 4.248,
+    "role": "aoi",
+    "speaker": 1937616896,
+    "reading": "ありがとうございます。荷物を置いたら、少し、村を歩いてもいいですか？",
+    "speed": 1.157,
+    "expression": 0.94,
+    "pace": 1.08,
+    "filter": "highpass=f=76,atempo=1.119,volume=-0.695dB,alimiter=limit=0.795:attack=4:release=95:level=disabled:latency=1,pan=stereo|c0=c0|c1=c0"
+  },
+  {
+    "name": "inn-coming-back",
+    "sha256": "23d61a0f3a0d2c2fc06d38945bae4d2c5029e427aa24fbd9f7b1deaef9ed2180",
+    "seconds": 2.818,
+    "role": "shiori",
+    "speaker": 1325133120,
+    "reading": "はい。みんなで、そろって戻ります。",
+    "speed": 1.091,
+    "expression": 0.931,
+    "pace": 1.092,
+    "filter": "highpass=f=76,volume=0.794dB,alimiter=limit=0.795:attack=4:release=95:level=disabled:latency=1,pan=stereo|c0=c0|c1=c0"
+  },
+  {
+    "name": "inn-lead",
+    "sha256": "953cc85eb9e8df1476e541db2d3d4543a42b72fa74619e122c1d41bba332d33c",
+    "seconds": 3.428,
+    "role": "father",
+    "speaker": 1310138979,
+    "reading": "お部屋は二階です。足元、気をつけて。こちらへ。",
+    "speed": 1.122,
+    "expression": 0.951,
+    "pace": 1.108,
+    "filter": "highpass=f=76,atempo=1.046,volume=-2.738dB,alimiter=limit=0.795:attack=4:release=95:level=disabled:latency=1,pan=stereo|c0=c0|c1=c0"
+  },
+  {
+    "name": "inn-roll-call",
+    "sha256": "ff1049aeca9af744fe48f45ed545647feba92fbe4e0813af071890bfcad17a4c",
+    "seconds": 4.691,
+    "role": "father",
+    "speaker": 1310138978,
+    "reading": "歌を調べに来た学生さんですね。５人、おそろいで。お待ちしてました。",
+    "speed": 1.047,
+    "expression": 0.956,
+    "pace": 1.05,
+    "filter": "highpass=f=76,atempo=1.025,volume=-1.050dB,alimiter=limit=0.795:attack=4:release=95:level=disabled:latency=1,pan=stereo|c0=c0|c1=c0"
+  },
+  {
+    "name": "inn-warning",
+    "sha256": "6bceefbdcb9633c7b7e3c42d225abae1eb010132ca755334ab18c91b27587fac",
+    "seconds": 6.391,
+    "role": "father",
+    "speaker": 1310138978,
+    "reading": "ええ。ただ、木のふだが見えたら、そこまでですよ。日暮れにはお戻りを。夕飯、五人分ですから。",
+    "speed": 1.081,
+    "expression": 0.954,
+    "pace": 1.072,
+    "filter": "highpass=f=76,volume=-2.157dB,alimiter=limit=0.795:attack=4:release=95:level=disabled:latency=1,pan=stereo|c0=c0|c1=c0"
+  },
+  {
+    "name": "inside-stone",
+    "sha256": "ed41d414db054b8d10d8d2e04b490756866ac60c806bde9d0988d7e201309d97",
+    "seconds": 2.682,
+    "role": "aoi",
+    "speaker": 1937616896,
+    "reading": "ひな……？　この石の向こうに、いるの？",
+    "speed": 1.137,
+    "expression": 0.879,
+    "pace": 1.064,
+    "filter": "highpass=f=76,atempo=1.103,volume=-2.585dB,alimiter=limit=0.795:attack=4:release=95:level=disabled:latency=1,pan=stereo|c0=c0|c1=c0"
+  },
+  {
+    "name": "keep-out",
+    "sha256": "e3f0190dc6ad7221d3c9e6a87fed2d456ecdb6e04dcc152e49de865363e10dfa",
+    "seconds": 3.023,
+    "role": "aoi",
+    "speaker": 1937616896,
+    "reading": "夜、呼ばれても、ここから先には行くなって。",
+    "speed": 1.122,
+    "expression": 0.921,
+    "pace": 1.101,
+    "filter": "highpass=f=76,atempo=1.102,volume=-0.039dB,alimiter=limit=0.795:attack=4:release=95:level=disabled:latency=1,pan=stereo|c0=c0|c1=c0"
+  },
+  {
+    "name": "keeping-light",
+    "sha256": "23d4947fa6cb4fda842c737af053c03e918b36418330b9a85dbd6c1efe8f649f",
+    "seconds": 5.305,
+    "role": "shiori",
+    "speaker": 1325133120,
+    "reading": "帰るまでと、眠るまで。どっちも、あかりを消さずに待ってるんだね。",
+    "speed": 1.046,
+    "expression": 0.881,
+    "pace": 1.146,
+    "filter": "highpass=f=76,atempo=1.046,volume=-2.783dB,alimiter=limit=0.795:attack=4:release=95:level=disabled:latency=1,pan=stereo|c0=c0|c1=c0"
+  },
+  {
+    "name": "kogakure",
+    "sha256": "d18d470c8d825cff77e070c2ee8e60dc4eae10b51773c38c4eca08fb6e9a791b",
+    "seconds": 2.049,
+    "role": "shiori",
+    "speaker": 1325133120,
+    "reading": "うん。木隠れの歌。",
+    "speed": 0.98,
+    "expression": 0.91,
+    "pace": 1.1,
+    "filter": "highpass=f=76,volume=1.129dB,alimiter=limit=0.795:attack=4:release=95:level=disabled:latency=1,pan=stereo|c0=c0|c1=c0"
+  },
+  {
+    "name": "lantern-on-the-wind",
+    "sha256": "ed8ed9a4140e8fd91899c34aa76df2b2de0a9c0751ea3bae850e351557390ebc",
+    "seconds": 3.543,
+    "role": "villager",
+    "speaker": 888753763,
+    "reading": "あーのーこーが、ねーむるーまーでー。",
+    "speed": 1.01,
+    "expression": 1.13,
+    "pace": 0.72,
+    "notes": "Village song, last phrase G4 C5 B4 G4 D4 E4 A4. Individual mora timing and TD-PSOLA pitch processing.",
+    "filter": "highpass=f=76,highpass=f=235,lowpass=f=4900,aecho=0.87:0.96:51|118|139|242|332|437:0.21|0.15|0.105|0.12|0.075|0.03,lowpass=f=5200,volume=-0.369dB,alimiter=limit=0.795:attack=4:release=95:level=disabled:latency=1,pan=stereo|c0=c0|c1=c0"
+  },
+  {
+    "name": "last-agreement",
+    "sha256": "3aa5a7047ab1100a3357cf790348724e783e1fd3671cd490735d80f1c585aa8a",
+    "seconds": 2.548,
+    "role": "aoi",
+    "speaker": 1937616896,
+    "reading": "……はぐれたら、時計台の下。",
+    "speed": 1.082,
+    "expression": 0.909,
+    "pace": 1.144,
+    "filter": "highpass=f=76,volume=0.545dB,alimiter=limit=0.795:attack=4:release=95:level=disabled:latency=1,pan=stereo|c0=c0|c1=c0"
+  },
+  {
+    "name": "last-guest",
+    "sha256": "6c4ed6ad077f2e4ed2da1f02d3a0527753766624aa465c6c22b793c85b80e0c6",
+    "seconds": 7.065,
+    "role": "aoi",
+    "speaker": 1937616896,
+    "reading": "あの夏から、もう何年にもなる。今日、宿を閉める。……さっき、五人で、ここに名前を書いたのに。",
+    "speed": 1.206,
+    "expression": 0.956,
+    "pace": 1.04,
+    "filter": "highpass=f=76,volume=-0.083dB,alimiter=limit=0.795:attack=4:release=95:level=disabled:latency=1,pan=stereo|c0=c0|c1=c0"
+  },
+  {
+    "name": "look-straight",
+    "sha256": "3feae77ed073b713a6a88e8f1d5ceecd483e7ae086d32397dc37b3cdf7f8d02c",
+    "seconds": 2.876,
+    "role": "aoi",
+    "speaker": 1937616896,
+    "reading": "全員、真顔。笑ったら、撮り直し。",
+    "speed": 1.115,
+    "expression": 0.957,
+    "pace": 1.085,
+    "filter": "highpass=f=76,atempo=1.097,volume=1.026dB,alimiter=limit=0.795:attack=4:release=95:level=disabled:latency=1,pan=stereo|c0=c0|c1=c0"
+  },
+  {
+    "name": "lost-cheek",
+    "sha256": "6375f67ddee43b274a24ee4903b55f7a08c4800857de31633a319e142b4564a4",
+    "seconds": 3.395,
+    "role": "aoi",
+    "speaker": 1937616896,
+    "reading": "ひな？　……おこげ、もう取れたよ……。",
+    "speed": 1.06,
+    "expression": 0.898,
+    "pace": 1.042,
+    "filter": "highpass=f=76,atempo=1.012,volume=-2.128dB,alimiter=limit=0.795:attack=4:release=95:level=disabled:latency=1,pan=stereo|c0=c0|c1=c0"
+  },
+  {
+    "name": "lost-night",
+    "sha256": "bd0c0d1ed9446fc1edf4b210f0da23660a74e62995ecacda2f30590fb6ac4f01",
+    "seconds": 2.778,
+    "role": "aoi",
+    "speaker": 1937616896,
+    "reading": "呼んだの、……ひなじゃなかったのか？",
+    "speed": 1.092,
+    "expression": 0.886,
+    "pace": 1.113,
+    "filter": "highpass=f=76,volume=-1.415dB,alimiter=limit=0.795:attack=4:release=95:level=disabled:latency=1,pan=stereo|c0=c0|c1=c0"
+  },
+  {
+    "name": "lost-smile",
+    "sha256": "f136dfaa67c4564ec8e3cab8d9e967936f1482eebe2429674735b64b55e55ba5",
+    "seconds": 3.221,
+    "role": "aoi",
+    "speaker": 1937616896,
+    "reading": "いまなら……笑わずに、いられるよ。",
+    "speed": 1.068,
+    "expression": 0.839,
+    "pace": 1.072,
+    "filter": "highpass=f=76,volume=-0.108dB,alimiter=limit=0.795:attack=4:release=95:level=disabled:latency=1,pan=stereo|c0=c0|c1=c0"
+  },
+  {
+    "name": "low-third",
+    "sha256": "239cb11bd232b71a8d58f061c791a5436ac5513d8cf27f0337e1ba7939b24ab8",
+    "seconds": 2.493,
+    "role": "ren",
+    "speaker": 2029042368,
+    "reading": "みっつめ。……さっきも、低かった。",
+    "speed": 1.089,
+    "expression": 0.93,
+    "pace": 1.103,
+    "filter": "highpass=f=76,atempo=1.091,volume=3.577dB,alimiter=limit=0.795:attack=4:release=95:level=disabled:latency=1,pan=stereo|c0=c0|c1=c0"
+  },
+  {
+    "name": "make-dimple",
+    "sha256": "fe96b18b72012ddd63edd22611f70523c30dadfbbf86c7d860e6b63a40db7159",
+    "seconds": 2.403,
+    "role": "aoi",
+    "speaker": 1937616896,
+    "reading": "こうやって。ほら、えくぼ。",
+    "speed": 1.114,
+    "expression": 0.929,
+    "pace": 1.133,
+    "filter": "highpass=f=76,atempo=1.022,volume=1.384dB,alimiter=limit=0.795:attack=4:release=95:level=disabled:latency=1,pan=stereo|c0=c0|c1=c0"
+  },
+  {
+    "name": "meet-all",
+    "sha256": "dee92d69ae2202e915843c9c1117013ab34d8afc01ce2ff2716dba1da8ecd784",
+    "seconds": 3.691,
+    "role": "hina",
+    "speaker": 888753761,
+    "reading": "ねえ、あっちの屋台、行ってみよ。五人で、ね！",
+    "speed": 1.071,
+    "expression": 0.916,
+    "pace": 1.103,
+    "filter": "highpass=f=76,atempo=1.091,volume=1.591dB,alimiter=limit=0.795:attack=4:release=95:level=disabled:latency=1,pan=stereo|c0=c0|c1=c0"
+  },
+  {
+    "name": "meet-by-clock",
+    "sha256": "629816e8f7b817ec317cdd1fc8b82b30793c51d0c0febb14c73040d8ddd5d327",
+    "seconds": 2.314,
+    "role": "aoi",
+    "speaker": 1937616896,
+    "reading": "うん。時計台広場へ行こう。",
+    "speed": 1.081,
+    "expression": 0.875,
+    "pace": 1.093,
+    "filter": "highpass=f=76,atempo=1.023,volume=-0.996dB,alimiter=limit=0.795:attack=4:release=95:level=disabled:latency=1,pan=stereo|c0=c0|c1=c0"
+  },
+  {
+    "name": "meet-entrance",
+    "sha256": "23406cb2d0e24ce55a3d59e2d68949b63e9ef4523419530f85f846826c734e5c",
+    "seconds": 2.604,
+    "role": "ryo",
+    "speaker": 1368642336,
+    "reading": "よし、行こうか。玄関まで戻ろう。",
+    "speed": 1.077,
+    "expression": 0.947,
+    "pace": 1.134,
+    "filter": "highpass=f=76,atempo=1.07,volume=-0.176dB,alimiter=limit=0.795:attack=4:release=95:level=disabled:latency=1,pan=stereo|c0=c0|c1=c0"
+  },
+  {
+    "name": "meet-them",
+    "sha256": "76490582d4cf7d65e5132d9d3fb2e02218a04f3885b3be61cb02ce256a53d2d6",
+    "seconds": 2.843,
+    "role": "aoi",
+    "speaker": 1937616896,
+    "reading": "みんなも待ってるね。広場に戻ろう。",
+    "speed": 1.062,
+    "expression": 0.954,
+    "pace": 1.128,
+    "filter": "highpass=f=76,atempo=1.045,volume=2.075dB,alimiter=limit=0.795:attack=4:release=95:level=disabled:latency=1,pan=stereo|c0=c0|c1=c0"
+  },
+  {
+    "name": "meet-three",
+    "sha256": "9424f719eab6f035f15e7c850bf44badce2558c0f996a91c9f944613cb945df7",
+    "seconds": 3.908,
+    "role": "shiori",
+    "speaker": 1325133120,
+    "reading": "三人で行こう。誰か見かけたら、聞いてみようよ。",
+    "speed": 1.042,
+    "expression": 0.941,
+    "pace": 1.078,
+    "filter": "highpass=f=76,atempo=1.057,volume=-1.259dB,alimiter=limit=0.795:attack=4:release=95:level=disabled:latency=1,pan=stereo|c0=c0|c1=c0"
+  },
+  {
+    "name": "meet-window",
+    "sha256": "a2d8541da4cfc43c59786f30d11550c1d682c9228b9f0b7204baa66ac8b545eb",
+    "seconds": 4.068,
+    "role": "hina",
+    "speaker": 888753761,
+    "reading": "決まり！　窓側の席は私ね。あおいはその隣！",
+    "speed": 1.065,
+    "expression": 0.98,
+    "pace": 1.087,
+    "filter": "highpass=f=76,atempo=1.073,volume=-0.820dB,alimiter=limit=0.795:attack=4:release=95:level=disabled:latency=1,pan=stereo|c0=c0|c1=c0"
+  },
+  {
+    "name": "meeting-place",
+    "sha256": "447b1ece3b2fca73ccffaff7e9620c3d9a60991a349b6a85e33c0022c0779e09",
+    "seconds": 4.617,
+    "role": "shiori",
+    "speaker": 1325133120,
+    "reading": "明日、みんなで写真撮ろ！ はぐれたら、時計台のしたに集合ね。",
+    "speed": 1.128,
+    "expression": 0.982,
+    "pace": 1.081,
+    "filter": "highpass=f=76,atempo=1.067,volume=0.268dB,alimiter=limit=0.795:attack=4:release=95:level=disabled:latency=1,pan=stereo|c0=c0|c1=c0"
+  },
+  {
+    "name": "missing-note",
+    "sha256": "538c12787ccfb6342f803bf99f28a5d60e289b4033d92e8b776bb023fd1f159c",
+    "seconds": 2.542,
+    "role": "aoi",
+    "speaker": 1937616896,
+    "reading": "……みっつめが。……きこえない。",
+    "speed": 1.046,
+    "expression": 0.742,
+    "pace": 1.278,
+    "filter": "highpass=f=76,volume=-2.356dB,alimiter=limit=0.795:attack=4:release=95:level=disabled:latency=1,pan=stereo|c0=c0|c1=c0"
+  },
+  {
+    "name": "missing-verse",
+    "sha256": "876b9a27b782588b36ef81cebd1ea13cb635d870d7a497bd33896ba6dcf6a42d",
+    "seconds": 3.21,
+    "role": "ren",
+    "speaker": 2029042369,
+    "reading": "ほら、あの歌の続き。ずっと気になってて。",
+    "speed": 0.954,
+    "expression": 0.86,
+    "pace": 1.13,
+    "filter": "highpass=f=76,volume=3.733dB,alimiter=limit=0.795:attack=4:release=95:level=disabled:latency=1,pan=stereo|c0=c0|c1=c0"
+  },
+  {
+    "name": "my-promise",
+    "sha256": "f72bae29da84302647ca59e65a9d47cf44ea0c74efe938818f2a44eece37934b",
+    "seconds": 6.525,
+    "role": "aoi",
+    "speaker": 1937616896,
+    "reading": "白い布、越えないよ。約束。明日、またここでね。……ひな、宿に戻ろう。",
+    "speed": 1.075,
+    "expression": 0.894,
+    "pace": 1.118,
+    "filter": "highpass=f=76,atempo=1.116,volume=3.570dB,alimiter=limit=0.795:attack=4:release=95:level=disabled:latency=1,pan=stereo|c0=c0|c1=c0"
+  },
+  {
+    "name": "name-answer",
+    "sha256": "b440a898231f7bfc80a438249d440d4771a21cf2fe174ea81965d6852d41cf6e",
+    "seconds": 3.433,
+    "role": "hina",
+    "speaker": 888753761,
+    "reading": "また呼んでよ。何回でも、返事するから。",
+    "speed": 1.035,
+    "expression": 0.97,
+    "pace": 1.16,
+    "filter": "highpass=f=76,atempo=1.034,volume=-0.708dB,alimiter=limit=0.795:attack=4:release=95:level=disabled:latency=1,pan=stereo|c0=c0|c1=c0"
+  },
+  {
+    "name": "name-giggle",
+    "sha256": "86d6e612a10bb9adc57448cccadfe6b1366c7aca896cfde99e8f0e39ae622306",
+    "seconds": 3.04,
+    "role": "hina",
+    "speaker": 888753761,
+    "reading": "だって、あおいが真顔で、ふふっ。",
+    "speed": 1,
+    "expression": 0.98,
+    "pace": 1.13,
+    "filter": "highpass=f=76,atempo=1.014,volume=1.334dB,alimiter=limit=0.795:attack=4:release=95:level=disabled:latency=1,pan=stereo|c0=c0|c1=c0"
+  },
+  {
+    "name": "name-introduction",
+    "sha256": "3816a435c728358d0931e3031fe0abbaf460718469c59072e04db71a6b49c191",
+    "seconds": 2.517,
+    "role": "aoi",
+    "speaker": 1937616896,
+    "reading": "「ひなです」って、自己紹介された。",
+    "speed": 1.095,
+    "expression": 0.95,
+    "pace": 1.04,
+    "filter": "highpass=f=76,atempo=1.026,volume=1.134dB,alimiter=limit=0.795:attack=4:release=95:level=disabled:latency=1,pan=stereo|c0=c0|c1=c0"
+  },
+  {
+    "name": "name-remember",
+    "sha256": "4bef8b07d92dc4af2c37f71b268e4791a50105548752e5d33fd9fd4d939e265d",
+    "seconds": 4.135,
+    "role": "hina",
+    "speaker": 888753761,
+    "reading": "ねえ、さっきの、ほんとに私のこと、忘れたのかと思った。",
+    "speed": 1.111,
+    "expression": 0.929,
+    "pace": 1.14,
+    "filter": "highpass=f=76,atempo=1.036,volume=0.331dB,alimiter=limit=0.795:attack=4:release=95:level=disabled:latency=1,pan=stereo|c0=c0|c1=c0"
+  },
+  {
+    "name": "notice-girl",
+    "sha256": "0326767ec6eb6e02123a13f167488624993c9f69f10dad6f71e960c49946aeab",
+    "seconds": 4.104,
+    "role": "hina",
+    "speaker": 888753761,
+    "reading": "あれ？　ちょうちんの下に、女の子。ひとりみたいだね。",
+    "speed": 1.087,
+    "expression": 0.913,
+    "pace": 1.128,
+    "filter": "highpass=f=76,atempo=1.105,volume=0.432dB,alimiter=limit=0.795:attack=4:release=95:level=disabled:latency=1,pan=stereo|c0=c0|c1=c0"
+  },
+  {
+    "name": "offer-share",
+    "sha256": "1853e6ba8f8b0e89c891e33d4ea419f5db88a91a422dc23464a6bfda49c0db68",
+    "seconds": 2.864,
+    "role": "ren",
+    "speaker": 2029042369,
+    "reading": "ひな、そこ好きだろ。ふたりで分けようよ。",
+    "speed": 1.055,
+    "expression": 0.95,
+    "pace": 1.06,
+    "filter": "highpass=f=76,atempo=0.973,volume=-0.720dB,alimiter=limit=0.795:attack=4:release=95:level=disabled:latency=1,pan=stereo|c0=c0|c1=c0"
+  },
+  {
+    "name": "old-roots",
+    "sha256": "7745d7b008505d1946e8f84137c0681d2861ab8b638c68945f1ecc3c4005495b",
+    "seconds": 4.524,
+    "role": "aoi",
+    "speaker": 1937616896,
+    "reading": "あの鳥居……さっきは、根っこなんて、どこにも。……みんなは？",
+    "speed": 1.124,
+    "expression": 0.958,
+    "pace": 1.057,
+    "filter": "highpass=f=76,atempo=1.075,volume=-1.103dB,alimiter=limit=0.795:attack=4:release=95:level=disabled:latency=1,pan=stereo|c0=c0|c1=c0"
+  },
+  {
+    "name": "old-song",
+    "sha256": "a7bd5ebd4f00f7830bda8a51e62e661a4124aab5a922b699b728e709d12ff4e8",
+    "seconds": 1.453,
+    "role": "hina",
+    "speaker": 888753761,
+    "reading": "え、せんねん？",
+    "speed": 1.034,
+    "expression": 0.91,
+    "pace": 1.135,
+    "filter": "highpass=f=76,volume=-1.591dB,alimiter=limit=0.795:attack=4:release=95:level=disabled:latency=1,pan=stereo|c0=c0|c1=c0"
+  },
+  {
+    "name": "on-our-own",
+    "sha256": "992bd116e0cdf5101de6c077163fd5ef30715d9274cc6e68e6c1ae0bef487cb6",
+    "seconds": 3.35,
+    "role": "aoi",
+    "speaker": 1937616896,
+    "reading": "じゃあ、今のうちに行こう。広場に戻る前に。",
+    "speed": 1.097,
+    "expression": 0.96,
+    "pace": 1.106,
+    "filter": "highpass=f=76,atempo=1.078,volume=1.205dB,alimiter=limit=0.795:attack=4:release=95:level=disabled:latency=1,pan=stereo|c0=c0|c1=c0"
+  },
+  {
+    "name": "on-return",
+    "sha256": "8c20dcf9335f41ab518ef0a7efe2943d39007504221a4d7f1037747db0b50657",
+    "seconds": 3.161,
+    "role": "hina",
+    "speaker": 888753764,
+    "reading": "ふふっ、帰りは、私が数えるね。",
+    "speed": 1.101,
+    "expression": 1.02,
+    "pace": 1.1,
+    "filter": "highpass=f=76,atempo=1.048,volume=-0.231dB,alimiter=limit=0.795:attack=4:release=95:level=disabled:latency=1,pan=stereo|c0=c0|c1=c0"
+  },
+  {
+    "name": "on-your-cheek",
+    "sha256": "5d9151e43d9ff2f8b651edd54ef066c0b71c44dbd55ba9bae68a8c6d873ee958",
+    "seconds": 2.735,
+    "role": "hina",
+    "speaker": 888753761,
+    "reading": "あ、そこ。おこげ、ついてるよ。",
+    "speed": 1.096,
+    "expression": 0.948,
+    "pace": 1.099,
+    "filter": "highpass=f=76,atempo=1.042,volume=-0.473dB,alimiter=limit=0.795:attack=4:release=95:level=disabled:latency=1,pan=stereo|c0=c0|c1=c0"
+  },
+  {
+    "name": "one-light",
+    "sha256": "d5540404c2cee4404958c7523deed3409f902f351957eed45c02e193ce6252b6",
+    "seconds": 6.083,
+    "role": "shiori",
+    "speaker": 1325133120,
+    "reading": "灯りをひとつ、あの子が……。その先、どの本にも書いてないの。",
+    "speed": 0.925,
+    "expression": 0.885,
+    "pace": 1.11,
+    "filter": "highpass=f=76,volume=-0.806dB,alimiter=limit=0.795:attack=4:release=95:level=disabled:latency=1,pan=stereo|c0=c0|c1=c0"
+  },
+  {
+    "name": "only-low",
+    "sha256": "62e93a3c14748e8f9907501e8771f4d16ee6a86b7ae1e946917c52081387b501",
+    "seconds": 3.121,
+    "role": "aoi",
+    "speaker": 1937616896,
+    "reading": "ほんとだ。……最後の音だけ、低い。",
+    "speed": 1.013,
+    "expression": 0.84,
+    "pace": 1.24,
+    "filter": "highpass=f=76,atempo=1.071,lowpass=f=6800,equalizer=f=400:t=q:w=.7:g=1.2,volume=1.434dB,alimiter=limit=0.795:attack=4:release=95:level=disabled:latency=1,pan=stereo|c0=c0|c1=c0"
+  },
+  {
+    "name": "over-roof",
+    "sha256": "68554319fcd3385216cfd71c2403e1638a0da3d15f6ef1037a6a80c0d424c9e5",
+    "seconds": 2.597,
+    "role": "aoi",
+    "speaker": 1937616896,
+    "reading": "……空から、音が……。",
+    "speed": 1.021,
+    "expression": 0.822,
+    "pace": 1.23,
+    "filter": "highpass=f=76,atempo=1.016,highpass=f=128,lowpass=f=9200,volume=1.553dB,alimiter=limit=0.795:attack=4:release=95:level=disabled:latency=1,pan=stereo|c0=c0|c1=c0"
+  },
+  {
+    "name": "past-the-village",
+    "sha256": "6ad84c6a6fb2b6bc300d78af76eb1494df0bedbd66335fc8d53a7750e06b4309",
+    "seconds": 4.453,
+    "role": "aoi",
+    "speaker": 1937616896,
+    "reading": "いいよ。村のはずれまで、どんな道が続いてるか、見てみよう。",
+    "speed": 1.084,
+    "expression": 0.886,
+    "pace": 1.112,
+    "filter": "highpass=f=76,atempo=1.103,volume=1.101dB,alimiter=limit=0.795:attack=4:release=95:level=disabled:latency=1,pan=stereo|c0=c0|c1=c0"
+  },
+  {
+    "name": "pebble-count",
+    "sha256": "c1a32a48909083ccfb753742499e0af49503b15c8e4949631bae773d6959c8c0",
+    "seconds": 4.803,
+    "role": "ryo",
+    "speaker": 1368642336,
+    "reading": "小さいのがふたつ。おっきいのが、ひとつ。帰りは、こいつが目印な。",
+    "speed": 1.137,
+    "expression": 0.958,
+    "pace": 1.152,
+    "filter": "highpass=f=76,atempo=1.007,volume=1.657dB,alimiter=limit=0.795:attack=4:release=95:level=disabled:latency=1,pan=stereo|c0=c0|c1=c0"
+  },
+  {
+    "name": "pebble-notice",
+    "sha256": "4cdb6945b8e94bf4763e2390df0cdb25a8d8de593f1ad3c6932af8857654887a",
+    "seconds": 3.638,
+    "role": "aoi",
+    "speaker": 1937616896,
+    "reading": "りょう、足もと。……誰かが並べたみたい。",
+    "speed": 1.024,
+    "expression": 0.88,
+    "pace": 1.143,
+    "filter": "highpass=f=76,atempo=1.014,volume=0.611dB,alimiter=limit=0.795:attack=4:release=95:level=disabled:latency=1,pan=stereo|c0=c0|c1=c0"
+  },
+  {
+    "name": "question-by-field",
+    "sha256": "4f4861e9283223f15222889a4807e0134862723adc02964d16546cdebd1e9815",
+    "seconds": 3.657,
+    "role": "shiori",
+    "speaker": 1325133120,
+    "reading": "あの、広場から聞こえた歌。ご存じですか？",
+    "speed": 1.051,
+    "expression": 0.89,
+    "pace": 1.137,
+    "filter": "highpass=f=76,atempo=1.032,volume=-2.042dB,alimiter=limit=0.795:attack=4:release=95:level=disabled:latency=1,pan=stereo|c0=c0|c1=c0"
+  },
+  {
+    "name": "rice-kept",
+    "sha256": "792a889eff626c09530b9d059a42ce48712bd8d5c22c5c7b6fb3635f8f84efb2",
+    "seconds": 2.31,
+    "role": "hina",
+    "speaker": 888753761,
+    "reading": "おこげ、あおいの分。取っといたよ。",
+    "speed": 1.181,
+    "expression": 0.963,
+    "pace": 1.055,
+    "filter": "highpass=f=76,atempo=1.108,volume=-1.231dB,alimiter=limit=0.795:attack=4:release=95:level=disabled:latency=1,pan=stereo|c0=c0|c1=c0"
+  },
+  {
+    "name": "rise-again",
+    "sha256": "bdaf4185f1501627b9f494e2b26c332ca2f0a26de88213ee8f4a768ba5dd4dcc",
+    "seconds": 1.998,
+    "role": "aoi",
+    "speaker": 1937616896,
+    "reading": "……立たなきゃ……。",
+    "speed": 0.979,
+    "expression": 0.715,
+    "pace": 1.25,
+    "hold": {
+      "original": "86cca38daa3c543f6dfb44939c606303ea711f41de23174efc32ffe027f55fce",
+      "cut": 54732,
+      "over": 620,
+      "gap": 8420,
+      "breathStart": 8014
+    },
+    "breath": {
+      "source": "5116b039818f9847a2ee6259028c6cf87b13f2833de957f308d40fc9113d562f",
+      "seed": 728411,
+      "strength": [
+        [
+          0,
+          0.05
+        ],
+        [
+          0.54,
+          0.16
+        ],
+        [
+          0.94,
+          0.33
+        ],
+        [
+          1.042,
+          0.226
+        ],
+        [
+          1.131,
+          0.396
+        ],
+        [
+          1.27,
+          0.126
+        ],
+        [
+          1.37,
+          0.233
+        ],
+        [
+          1.46,
+          0.519
+        ],
+        [
+          1.514,
+          0.36
+        ],
+        [
+          1.678,
+          0.73
+        ]
+      ],
+      "gain": [
+        [
+          0,
+          0.65
+        ],
+        [
+          0.42,
+          0.72
+        ],
+        [
+          0.81,
+          0.58
+        ],
+        [
+          0.931,
+          0.81
+        ],
+        [
+          1.067,
+          0.56
+        ],
+        [
+          1.124,
+          0.443
+        ],
+        [
+          1.24,
+          0.919
+        ],
+        [
+          1.37,
+          0.59
+        ],
+        [
+          1.43,
+          0.545
+        ],
+        [
+          1.505,
+          0.659
+        ],
+        [
+          1.582,
+          0.467
+        ],
+        [
+          1.705,
+          0.21
+        ],
+        [
+          1.849,
+          0.03
+        ]
+      ],
+      "pitch": [
+        [
+          0,
+          1
+        ],
+        [
+          0.87,
+          1
+        ],
+        [
+          1.046,
+          0.978
+        ],
+        [
+          1.129,
+          0.939
+        ],
+        [
+          1.253,
+          0.92
+        ],
+        [
+          1.379,
+          0.995
+        ],
+        [
+          1.464,
+          0.88
+        ],
+        [
+          1.586,
+          0.932
+        ],
+        [
+          1.744,
+          0.824
+        ]
+      ],
+      "whisper": 0.51
+    },
+    "filter": "highpass=f=76,highpass=f=163,lowpass=f=3450,volume=6.444dB,alimiter=limit=0.795:attack=4:release=95:level=disabled:latency=1,pan=stereo|c0=c0|c1=c0"
+  },
+  {
+    "name": "road-coax",
+    "sha256": "4bfebb061a2afb368ecd5b1da22b9d7e26e2e6e5bd12cc3cb37f21e3958b3000",
+    "seconds": 3.115,
+    "role": "hina",
+    "speaker": 888753761,
+    "reading": "あおい。こっち。……早く。",
+    "speed": 0.985,
+    "expression": 0.88,
+    "pace": 1.19,
+    "filter": "highpass=f=76,lowpass=f=6600,aecho=0.885:0.98:51|94|178|241:0.25|0.14|0.086|0.045,volume=2.578dB,alimiter=limit=0.795:attack=4:release=95:level=disabled:latency=1,pan=stereo|c0=c0|c1=c0"
+  },
+  {
+    "name": "road-distant",
+    "sha256": "80fd0920cc5ecf3f231dd01c5794be6d8edff4b0f021d9de10f29020c6679c5d",
+    "seconds": 2.688,
+    "role": "hina",
+    "speaker": 888753761,
+    "reading": "置いてかないでよ。あおい。",
+    "speed": 0.963,
+    "expression": 0.97,
+    "pace": 1.03,
+    "filter": "highpass=f=76,atempo=0.967,lowpass=f=5060,aecho=0.85:0.99:62|105|193|305:0.27|0.15|0.081|0.052,volume=0.228dB,alimiter=limit=0.795:attack=4:release=95:level=disabled:latency=1,pan=stereo|c0=c0|c1=c0"
+  },
+  {
+    "name": "road-doubt",
+    "sha256": "b056c34defe08fbb6be84263ede03bd18e5ec94601e070d5f1dd78fe453fcddc",
+    "seconds": 3.225,
+    "role": "aoi",
+    "speaker": 1937616896,
+    "reading": "ヒナの、声だ。いつのまに外に……",
+    "speed": 1,
+    "expression": 0.95,
+    "pace": 1.15,
+    "filter": "highpass=f=76,atempo=1.04,volume=-1.126dB,alimiter=limit=0.795:attack=4:release=95:level=disabled:latency=1,pan=stereo|c0=c0|c1=c0"
+  },
+  {
+    "name": "road-lantern",
+    "sha256": "f98eb6b86b98559aa4d7ebd21c903ae8919ecd23b8f7b617416f662ebb05bf41",
+    "seconds": 4.579,
+    "role": "ryo",
+    "speaker": 1368642336,
+    "reading": "屋台のわきにも、小石が三つ。森の入り口と、同じ並べ方だ。",
+    "speed": 1.105,
+    "expression": 0.917,
+    "pace": 1.069,
+    "filter": "highpass=f=76,atempo=1.075,volume=1.072dB,alimiter=limit=0.795:attack=4:release=95:level=disabled:latency=1,pan=stereo|c0=c0|c1=c0"
+  },
+  {
+    "name": "road-search",
+    "sha256": "52a2aa4c4e51357c518d677fd51826fd20d3477ba9f8ae9e3477af8a6fb0158d",
+    "seconds": 2.235,
+    "role": "aoi",
+    "speaker": 1937616896,
+    "reading": "ひなっ！　……聞こえる？",
+    "speed": 1.039,
+    "expression": 1.21,
+    "pace": 1.21,
+    "filter": "highpass=f=76,aecho=0.93:0.985:89|184:0.12|0.055,volume=5.446dB,alimiter=limit=0.795:attack=4:release=95:level=disabled:latency=1,pan=stereo|c0=c0|c1=c0"
+  },
+  {
+    "name": "road-tracks",
+    "sha256": "929c58b7a9f49a18995e1c787ee67cb04294ada2464aecffd89fdc2dc9afab21",
+    "seconds": 2.805,
+    "role": "aoi",
+    "speaker": 1937616896,
+    "reading": "……足跡？　ついたばかりだ。",
+    "speed": 1.025,
+    "expression": 0.96,
+    "pace": 1.04,
+    "filter": "highpass=f=76,atempo=1.08,volume=1.821dB,alimiter=limit=0.795:attack=4:release=95:level=disabled:latency=1,pan=stereo|c0=c0|c1=c0"
+  },
+  {
+    "name": "room-fields",
+    "sha256": "11c5d639cb470f062a4e76e67ef1f3beb86206e7253559ea18d4359b0a0c8c62",
+    "seconds": 4.634,
+    "role": "ryo",
+    "speaker": 1368642336,
+    "reading": "俺、東の畑に行くわ。あの道さ、村の外まで続いてんのかな。",
+    "speed": 1.077,
+    "expression": 0.948,
+    "pace": 1.105,
+    "filter": "highpass=f=76,atempo=1.084,volume=2.612dB,alimiter=limit=0.795:attack=4:release=95:level=disabled:latency=1,pan=stereo|c0=c0|c1=c0"
+  },
+  {
+    "name": "room-invite",
+    "sha256": "1b6cc4f5caf2ceffeeaeaa5e3bf8f6d4cc2d316721a3fc79216773f950a07d2b",
+    "seconds": 3.28,
+    "role": "ren",
+    "speaker": 2029042369,
+    "reading": "じゃ、栞には俺がついてくよ。葵は？　誰と行く？",
+    "speed": 1.093,
+    "expression": 0.967,
+    "pace": 1.028,
+    "filter": "highpass=f=76,atempo=1.066,volume=-1.623dB,alimiter=limit=0.795:attack=4:release=95:level=disabled:latency=1,pan=stereo|c0=c0|c1=c0"
+  },
+  {
+    "name": "room-plan",
+    "sha256": "fafeff1411b99c3804629eb7f833762064dff60f89134645d2f53567dff43d6b",
+    "seconds": 2.754,
+    "role": "aoi",
+    "speaker": 1937616896,
+    "reading": "よし。みんな、このあとどうする？",
+    "speed": 1.086,
+    "expression": 0.961,
+    "pace": 1.067,
+    "filter": "highpass=f=76,atempo=1.01,volume=0.748dB,alimiter=limit=0.795:attack=4:release=95:level=disabled:latency=1,pan=stereo|c0=c0|c1=c0"
+  },
+  {
+    "name": "room-summer",
+    "sha256": "d4ebf8c70c7e9a2aa4215024c47aa3060bf537e125ab53fa3f89ba0812fb6e51",
+    "seconds": 4.453,
+    "role": "hina",
+    "speaker": 888753761,
+    "reading": "ね、あおい。休みの学校って、ワクワクしない？　一緒に行こうよ。",
+    "speed": 1.091,
+    "expression": 0.958,
+    "pace": 1.167,
+    "filter": "highpass=f=76,atempo=1.08,volume=0.783dB,alimiter=limit=0.795:attack=4:release=95:level=disabled:latency=1,pan=stereo|c0=c0|c1=c0"
+  },
+  {
+    "name": "room-verse",
+    "sha256": "690515f594bdf393a6e3796e047df724acb769abcb3f3495748f635302e16f06",
+    "seconds": 3.844,
+    "role": "shiori",
+    "speaker": 1325133120,
+    "reading": "私は、あの歌の続き、知ってる人を探したい。",
+    "speed": 1.079,
+    "expression": 0.822,
+    "pace": 1.106,
+    "filter": "highpass=f=76,atempo=1.063,volume=-2.137dB,alimiter=limit=0.795:attack=4:release=95:level=disabled:latency=1,pan=stereo|c0=c0|c1=c0"
+  },
+  {
+    "name": "same-stones",
+    "sha256": "849519019047fdd6343ef35e3f65c1a8cf2b334745fc2814ae055c1fce801592",
+    "seconds": 3.978,
+    "role": "ryo",
+    "speaker": 1368642336,
+    "reading": "二つと、ひとつ。ここにもある。あおい、あの奥。",
+    "speed": 1.075,
+    "expression": 0.962,
+    "pace": 1.082,
+    "filter": "highpass=f=76,atempo=1.047,volume=2.090dB,alimiter=limit=0.795:attack=4:release=95:level=disabled:latency=1,pan=stereo|c0=c0|c1=c0"
+  },
+  {
+    "name": "same-way-home",
+    "sha256": "091c7b7155cc5b9d2aa08653c995d365ce1ca517d03aadde22036d2c171e94bf",
+    "seconds": 4.291,
+    "role": "hina",
+    "speaker": 888753761,
+    "reading": "うん。あおいもね。二人で当番なら、帰りも一緒でしょ？",
+    "speed": 1.112,
+    "expression": 1.056,
+    "pace": 1.097,
+    "filter": "highpass=f=76,atempo=1.053,volume=0.100dB,alimiter=limit=0.795:attack=4:release=95:level=disabled:latency=1,pan=stereo|c0=c0|c1=c0"
+  },
+  {
+    "name": "see-me",
+    "sha256": "6ed2587ea9a7b9797500d4e18af6b7c627b7ad570f9e1daa854fe95d0f892f33",
+    "seconds": 4.798,
+    "role": "hina",
+    "speaker": 888753761,
+    "reading": "ね、私が校庭から手を振ったら、授業中でも気づいてくれる？",
+    "speed": 1.062,
+    "expression": 0.967,
+    "pace": 1.086,
+    "filter": "highpass=f=76,atempo=1.048,volume=-0.840dB,alimiter=limit=0.795:attack=4:release=95:level=disabled:latency=1,pan=stereo|c0=c0|c1=c0"
+  },
+  {
+    "name": "seen-from-sky",
+    "sha256": "e010805bab71dba664d24c3ee2b8743f49257ca16a8a80477a4f11a8dc3bf144",
+    "seconds": 1.237,
+    "role": "aoi",
+    "speaker": 1937616896,
+    "reading": "……みられてる。",
+    "speed": 1.077,
+    "expression": 0.852,
+    "pace": 1.134,
+    "filter": "highpass=f=76,atempo=1.16,highpass=f=133,lowpass=f=7400,volume=4.091dB,alimiter=limit=0.795:attack=4:release=95:level=disabled:latency=1,pan=stereo|c0=c0|c1=c0"
+  },
+  {
+    "name": "silent-end",
+    "sha256": "7f9e4f110553ae5f7fe05a17d377a914cab5c9bb3c12ffbf3ca3d07239938063",
+    "seconds": 6.785,
+    "role": "girl",
+    "speaker": 1878365376,
+    "reading": "そうだよ。でも、最後のいちぎょうだけは、みんな、おんなじ。そこは、誰も歌わないけど。",
+    "speed": 1.06,
+    "expression": 0.992,
+    "pace": 1.155,
+    "filter": "highpass=f=76,atempo=1.112,volume=1.799dB,alimiter=limit=0.795:attack=4:release=95:level=disabled:latency=1,pan=stereo|c0=c0|c1=c0"
+  },
+  {
+    "name": "sleep-soft",
+    "sha256": "54303310ae4715cb0c04f93bc7ee66b96111588248b15fcd9d50124853deb0d1",
+    "seconds": 4.494,
+    "role": "aoi",
+    "speaker": 1937616896,
+    "reading": "ひな。……ごめん、寝てて。玄関まで、見てくるね。",
+    "speed": 1.064,
+    "expression": 0.896,
+    "pace": 1.15,
+    "filter": "highpass=f=76,atempo=1.034,lowpass=f=7850,equalizer=f=2800:t=q:w=1:g=-1.8,volume=1.424dB,alimiter=limit=0.795:attack=4:release=95:level=disabled:latency=1,pan=stereo|c0=c0|c1=c0"
+  },
+  {
+    "name": "song-again",
+    "sha256": "b9488994774085528dc89ce964d6f20f9038189207b5a6c40934a5f935882a88",
+    "seconds": 4.64,
+    "role": "shiori",
+    "speaker": 1325133120,
+    "reading": "うん。続きは、また今度。みんなには時計台広場で話そう。",
+    "speed": 1.099,
+    "expression": 0.86,
+    "pace": 1.172,
+    "filter": "highpass=f=76,atempo=1.099,volume=0.223dB,alimiter=limit=0.795:attack=4:release=95:level=disabled:latency=1,pan=stereo|c0=c0|c1=c0"
+  },
+  {
+    "name": "song-ask",
+    "sha256": "373a292dc64a95277247cd1aa79dbe5a77e4826d7632bac396b7770abf13c96f",
+    "seconds": 3.31,
+    "role": "ren",
+    "speaker": 2029042369,
+    "reading": "どこで聞いたんだろう。村の人にも、聞いてみよう。",
+    "speed": 1.029,
+    "expression": 0.875,
+    "pace": 1.16,
+    "filter": "highpass=f=76,volume=0.868dB,alimiter=limit=0.795:attack=4:release=95:level=disabled:latency=1,pan=stereo|c0=c0|c1=c0"
+  },
+  {
+    "name": "song-dusk",
+    "sha256": "84b59b3f2565ba6b00a6d940cd24912eb19e2c19f0f5c24f481dfaaf07aaa461",
+    "seconds": 2.344,
+    "role": "ren",
+    "speaker": 2029042369,
+    "reading": "もう夕方だ。そろそろ戻ろう。",
+    "speed": 1.102,
+    "expression": 0.902,
+    "pace": 1.09,
+    "filter": "highpass=f=76,atempo=1.018,volume=-1.766dB,alimiter=limit=0.795:attack=4:release=95:level=disabled:latency=1,pan=stereo|c0=c0|c1=c0"
+  },
+  {
+    "name": "song-home",
+    "sha256": "09e2e6d3bc118b52f5920b77da08f80e4ef94df214bd89a9c1b995fb5eaaaff9",
+    "seconds": 5.749,
+    "role": "shiori",
+    "speaker": 1325133120,
+    "reading": "お祭りの歌、聞かせてもらったの。家によって、ちょっとずつ、歌詞が違うんだよ。",
+    "speed": 1.085,
+    "expression": 0.908,
+    "pace": 1.211,
+    "filter": "highpass=f=76,atempo=1.1,volume=-1.323dB,alimiter=limit=0.795:attack=4:release=95:level=disabled:latency=1,pan=stereo|c0=c0|c1=c0"
+  },
+  {
+    "name": "song-memory",
+    "sha256": "574724014d4db7928fffa57a020d17d93499e781fe295391721b1e9e20c1c185",
+    "seconds": 2.034,
+    "role": "aoi",
+    "speaker": 1937616896,
+    "reading": "え、前から知ってたの？",
+    "speed": 1.033,
+    "expression": 0.98,
+    "pace": 1.09,
+    "filter": "highpass=f=76,volume=-1.338dB,alimiter=limit=0.795:attack=4:release=95:level=disabled:latency=1,pan=stereo|c0=c0|c1=c0"
+  },
+  {
+    "name": "song-uncertain",
+    "sha256": "0097922ff22c286db8e0149c607d4c2fd4a031589812e1045d229ba622710ada",
+    "seconds": 3.236,
+    "role": "ren",
+    "speaker": 2029042369,
+    "reading": "違うな。あの歌の先が、思い出せないんだ。",
+    "speed": 1,
+    "expression": 0.88,
+    "pace": 1.1,
+    "filter": "highpass=f=76,volume=-0.346dB,alimiter=limit=0.795:attack=4:release=95:level=disabled:latency=1,pan=stereo|c0=c0|c1=c0"
+  },
+  {
+    "name": "still-here",
+    "sha256": "1bf43309cfa5fde6f6c4c961f4f2797d3b9976bdfb758c4a8d86438b2d2977f5",
+    "seconds": 2.63,
+    "role": "aoi",
+    "speaker": 1937616896,
+    "reading": "……ひな、……まだ……。",
+    "speed": 0.948,
+    "expression": 0.684,
+    "pace": 1.277,
+    "breath": {
+      "source": "6097e8cf2f71ce2f8cc2f9503bbd5805c955542cb1256fdc5617ca8543597587",
+      "seed": 728411,
+      "strength": [
+        [
+          0,
+          0.1
+        ],
+        [
+          0.57,
+          0.16
+        ],
+        [
+          0.84,
+          0.49
+        ],
+        [
+          0.98,
+          0.235
+        ],
+        [
+          1.124,
+          0.21
+        ],
+        [
+          1.29,
+          0.79
+        ],
+        [
+          1.778,
+          0.61
+        ],
+        [
+          1.82,
+          0.305
+        ],
+        [
+          1.932,
+          0.298
+        ],
+        [
+          2.04,
+          0.64
+        ],
+        [
+          2.335,
+          0.97
+        ]
+      ],
+      "gain": [
+        [
+          0,
+          0.91
+        ],
+        [
+          0.72,
+          0.88
+        ],
+        [
+          1.037,
+          0.887
+        ],
+        [
+          1.1,
+          0.424
+        ],
+        [
+          1.2,
+          0.511
+        ],
+        [
+          1.318,
+          0.18
+        ],
+        [
+          1.706,
+          0.177
+        ],
+        [
+          1.866,
+          0.659
+        ],
+        [
+          1.972,
+          0.316
+        ],
+        [
+          2.101,
+          0.43
+        ],
+        [
+          2.236,
+          0.11
+        ],
+        [
+          2.31,
+          0.02
+        ],
+        [
+          2.416,
+          0
+        ]
+      ],
+      "pitch": [
+        [
+          0,
+          1
+        ],
+        [
+          0.85,
+          1
+        ],
+        [
+          1.051,
+          0.971
+        ],
+        [
+          1.234,
+          0.81
+        ],
+        [
+          1.346,
+          0.93
+        ],
+        [
+          1.77,
+          1.065
+        ],
+        [
+          1.976,
+          0.94
+        ],
+        [
+          2.108,
+          0.825
+        ],
+        [
+          2.4,
+          0.81
+        ]
+      ],
+      "whisper": 0.58
+    },
+    "filter": "highpass=f=76,atempo=1.001,highpass=f=168,lowpass=f=3670,volume=4.187dB,alimiter=limit=0.795:attack=4:release=95:level=disabled:latency=1,pan=stereo|c0=c0|c1=c0"
+  },
+  {
+    "name": "stone-question",
+    "sha256": "b8185985211b32d8746e60875aea6a94f46ab53cff4521d0d8c786e98c0c5342",
+    "seconds": 4.261,
+    "role": "ryo",
+    "speaker": 1368642336,
+    "reading": "広場にも、ほこらに行く道と同じ石があった。誰かが置いたのか？",
+    "speed": 1.084,
+    "expression": 0.904,
+    "pace": 1.145,
+    "filter": "highpass=f=76,atempo=1.07,volume=3.134dB,alimiter=limit=0.795:attack=4:release=95:level=disabled:latency=1,pan=stereo|c0=c0|c1=c0"
+  },
+  {
+    "name": "stone-way",
+    "sha256": "da030cb1cc3f506878d14bffcc36860ab7459e87118f849a45b4656720023e70",
+    "seconds": 6.038,
+    "role": "girl",
+    "speaker": 1878365378,
+    "reading": "帰る方を、間違えないように並べるんだよ。外から来た人は、あんまり気にしないけど。",
+    "speed": 1.099,
+    "expression": 0.852,
+    "pace": 1.083,
+    "filter": "highpass=f=76,atempo=1.075,volume=1.517dB,alimiter=limit=0.795:attack=4:release=95:level=disabled:latency=1,pan=stereo|c0=c0|c1=c0"
+  },
+  {
+    "name": "stones-memory",
+    "sha256": "94b376fb19266934538737905e418d243b873a3faca57f9552dac36790554e39",
+    "seconds": 4.527,
+    "role": "ryo",
+    "speaker": 1368642336,
+    "reading": "畑の先にさ、石が並んでて。たどったら、ほこらがあったんだ。",
+    "speed": 1.068,
+    "expression": 0.927,
+    "pace": 1.119,
+    "filter": "highpass=f=76,atempo=1.09,volume=2.083dB,alimiter=limit=0.795:attack=4:release=95:level=disabled:latency=1,pan=stereo|c0=c0|c1=c0"
+  },
+  {
+    "name": "teach-song",
+    "sha256": "ee8b92ab6e5a0f45c4c81e669d051abe6673c15f351d8bd51d6ada4ad0847f97",
+    "seconds": 4.138,
+    "role": "hina",
+    "speaker": 888753761,
+    "reading": "あとで、その歌、教えてよ。ね、あの屋台、寄ってこ！",
+    "speed": 1.105,
+    "expression": 0.917,
+    "pace": 1.126,
+    "filter": "highpass=f=76,atempo=1.053,volume=1.161dB,alimiter=limit=0.795:attack=4:release=95:level=disabled:latency=1,pan=stereo|c0=c0|c1=c0"
+  },
+  {
+    "name": "tomorrow-five",
+    "sha256": "d76c77de8ebe8f7dda1974463680bdfa12d317249a6a43c69abae90f835a96b4",
+    "seconds": 3.904,
+    "role": "hina",
+    "speaker": 888753761,
+    "reading": "ほこら、あした、五人で行かない？　今日は、あの屋台！",
+    "speed": 1.126,
+    "expression": 0.967,
+    "pace": 1.141,
+    "filter": "highpass=f=76,atempo=1.061,volume=0.983dB,alimiter=limit=0.795:attack=4:release=95:level=disabled:latency=1,pan=stereo|c0=c0|c1=c0"
+  },
+  {
+    "name": "tunnel-notice",
+    "sha256": "39dd89ed3cbc1e5eceac44eb00e97f0d7e86ef258c169d7d91c25726654f9990",
+    "seconds": 4.099,
+    "role": "driver",
+    "speaker": 1310138977,
+    "reading": "抜けたらすぐに到着します。皆さん、ご準備を。",
+    "speed": 0.984,
+    "expression": 0.93,
+    "pace": 1.135,
+    "filter": "highpass=f=76,atempo=0.918,volume=-1.020dB,alimiter=limit=0.795:attack=4:release=95:level=disabled:latency=1,pan=stereo|c0=c0|c1=c0"
+  },
+  {
+    "name": "until-asleep",
+    "sha256": "9afc5d97ea51f3d4e2c820e878d166c98657baf93779ea71accd727accb59dd3",
+    "seconds": 7.121,
+    "role": "villager",
+    "speaker": 888753763,
+    "reading": "あかりをひとつ、あの子が眠るまで。ふふ、母に教わってね。今も灯すときに、つい。",
+    "speed": 1.09,
+    "expression": 0.851,
+    "pace": 0.969,
+    "filter": "highpass=f=76,atempo=1.204,asetrate=42000,aresample=48000,volume=0.873dB,alimiter=limit=0.795:attack=4:release=95:level=disabled:latency=1,pan=stereo|c0=c0|c1=c0"
+  },
+  {
+    "name": "until-home",
+    "sha256": "88b05fe25d6ee7b1567d8fb97d051ece8b59e47ccd5979000ce7451fa517b598",
+    "seconds": 6.918,
+    "role": "man",
+    "speaker": 1310138978,
+    "reading": "あかりをひとつ、あの子が帰るまで。祭りの日、あかりを運ぶときに歌うんだ。あそこの家でも、歌うよ。",
+    "speed": 1.153,
+    "expression": 0.931,
+    "pace": 1.068,
+    "filter": "highpass=f=76,atempo=1.003,volume=-0.424dB,alimiter=limit=0.795:attack=4:release=95:level=disabled:latency=1,pan=stereo|c0=c0|c1=c0"
+  },
+  {
+    "name": "use-timer",
+    "sha256": "6ad212c18ccdd11b627814cf8fc1a916ff49b9c27109b125e1e96a9e0c2aa2ff",
+    "seconds": 3,
+    "role": "aoi",
+    "speaker": 1937616896,
+    "reading": "タイマーにしよ。しおりも入って、五人で。",
+    "speed": 1.133,
+    "expression": 0.934,
+    "pace": 1.086,
+    "filter": "highpass=f=76,atempo=1.058,volume=3.460dB,alimiter=limit=0.795:attack=4:release=95:level=disabled:latency=1,pan=stereo|c0=c0|c1=c0"
+  },
+  {
+    "name": "verse-lantern",
+    "sha256": "22c9b6e366354a164bad8361af8c65a3a45b17a83ecf2786923bdb1c6dca9e64",
+    "seconds": 5.438,
+    "role": "shiori",
+    "speaker": 1325133120,
+    "reading": "れん、聞こえた？　同じふしだけど、畑の人が言ってた歌詞と、違うね。",
+    "speed": 1.092,
+    "expression": 0.94,
+    "pace": 1.12,
+    "filter": "highpass=f=76,atempo=1.097,volume=-1.617dB,alimiter=limit=0.795:attack=4:release=95:level=disabled:latency=1,pan=stereo|c0=c0|c1=c0"
+  },
+  {
+    "name": "verse-question",
+    "sha256": "35b46a4b10c62e50c867888f0d2ba827ad8cde497e269fdd8b1d3ec532530c05",
+    "seconds": 3.318,
+    "role": "ren",
+    "speaker": 2029042369,
+    "reading": "お祭りの歌、家によって、言葉が違うんだって？",
+    "speed": 1.059,
+    "expression": 0.956,
+    "pace": 1.193,
+    "filter": "highpass=f=76,volume=-0.036dB,alimiter=limit=0.795:attack=4:release=95:level=disabled:latency=1,pan=stereo|c0=c0|c1=c0"
+  },
+  {
+    "name": "wake-question",
+    "sha256": "dc1b4975c2ce07b1b5711365406a41eb73622f7398b0ddbb6000746f527f7a5c",
+    "seconds": 4.177,
+    "role": "ren",
+    "speaker": 2029042369,
+    "reading": "あははっ、じゃあ、寝起きの葵に問題。僕ら、なんぶだっけ？",
+    "speed": 1.06,
+    "expression": 0.94,
+    "pace": 1.15,
+    "filter": "highpass=f=76,volume=2.244dB,alimiter=limit=0.795:attack=4:release=95:level=disabled:latency=1,pan=stereo|c0=c0|c1=c0"
+  },
+  {
+    "name": "walk-to-farm",
+    "sha256": "fdef4f0ea80b7caa3e679b62d2dbbb88dce734574765778dfa32cd71e6ffd434",
+    "seconds": 3.954,
+    "role": "ryo",
+    "speaker": 1368642336,
+    "reading": "まだ時間あるだろ。東の畑のほうまで、歩いてみないか？",
+    "speed": 1.078,
+    "expression": 0.91,
+    "pace": 1.09,
+    "filter": "highpass=f=76,atempo=1.071,volume=0.949dB,alimiter=limit=0.795:attack=4:release=95:level=disabled:latency=1,pan=stereo|c0=c0|c1=c0"
+  },
+  {
+    "name": "west-before-dusk",
+    "sha256": "c9c7c938aa27539978ca9eeb0db09b9301a36a69e713fcc04cf712a805cab7ff",
+    "seconds": 4.682,
+    "role": "ryo",
+    "speaker": 1368642336,
+    "reading": "もう夕方だな。ほこらの先は、また今度にして、そろそろ戻ろうか。",
+    "speed": 1.098,
+    "expression": 0.918,
+    "pace": 1.178,
+    "filter": "highpass=f=76,atempo=1.04,volume=0.910dB,alimiter=limit=0.795:attack=4:release=95:level=disabled:latency=1,pan=stereo|c0=c0|c1=c0"
+  },
+  {
+    "name": "what-step",
+    "sha256": "970ce9f0f3fd54f6b02dff766c83e7069d7571fd77a5d1c750c986a5f1c6e4c0",
+    "seconds": 1.764,
+    "role": "hina",
+    "speaker": 888753761,
+    "reading": "あおい！　今なんだんめ？",
+    "speed": 1.133,
+    "expression": 0.97,
+    "pace": 1.09,
+    "filter": "highpass=f=76,atempo=1.164,volume=-0.972dB,alimiter=limit=0.795:attack=4:release=95:level=disabled:latency=1,pan=stereo|c0=c0|c1=c0"
+  },
+  {
+    "name": "which-face",
+    "sha256": "0e0c682902673502f5183e1f2429ed396af7aba7b45ffe074269229edb50d332",
+    "seconds": 1.771,
+    "role": "hina",
+    "speaker": 888753761,
+    "reading": "あおい、どんな顔で撮る？",
+    "speed": 1.112,
+    "expression": 0.991,
+    "pace": 1.115,
+    "filter": "highpass=f=76,atempo=1.142,volume=-0.736dB,alimiter=limit=0.795:attack=4:release=95:level=disabled:latency=1,pan=stereo|c0=c0|c1=c0"
+  },
+  {
+    "name": "white-thread",
+    "sha256": "e0939ff1137d8b262e015efe066eca640caa73e3ebda1a8b523534930f1dd0f7",
+    "seconds": 8.836,
+    "role": "girl",
+    "speaker": 1878365378,
+    "reading": "消えた。森の入り口にね、白い布が結んであるの。今夜は、あれを越えないで。友だちの声で、呼ばれても。",
+    "speed": 1.071,
+    "expression": 0.869,
+    "pace": 1.133,
+    "filter": "highpass=f=76,atempo=1.086,volume=0.149dB,alimiter=limit=0.795:attack=4:release=95:level=disabled:latency=1,pan=stereo|c0=c0|c1=c0"
+  },
+  {
+    "name": "wrong-mark",
+    "sha256": "3ec93b40b5f60555fce1e70654427ed971253d548a3ec91122d8f6e64048bcc9",
+    "seconds": 4.652,
+    "role": "aoi",
+    "speaker": 1937616896,
+    "reading": "ほこらだ。……この石、帰り道の目印じゃ、なかったりして。",
+    "speed": 1.063,
+    "expression": 0.909,
+    "pace": 1.126,
+    "filter": "highpass=f=76,atempo=1.056,volume=3.899dB,alimiter=limit=0.795:attack=4:release=95:level=disabled:latency=1,pan=stereo|c0=c0|c1=c0"
+  },
+  {
+    "name": "yes-indeed",
+    "sha256": "a827e98701662aeb92fa73a82e8e45c269eb04f35a41e54efd1ebf0cdab9aefd",
+    "seconds": 2.973,
+    "role": "aoi",
+    "speaker": 1937616896,
+    "reading": "気づくよ。こっちも、手ぇ振っちゃうかも。",
+    "speed": 1.091,
+    "expression": 0.94,
+    "pace": 1.113,
+    "filter": "highpass=f=76,volume=-0.606dB,alimiter=limit=0.795:attack=4:release=95:level=disabled:latency=1,pan=stereo|c0=c0|c1=c0"
+  },
+  {
+    "name": "you-laughed",
+    "sha256": "09d7c09923f01a52c403767dbc54811fc969b8ca4abeabe836daca76de37cb6f",
+    "seconds": 2.849,
+    "role": "hina",
+    "speaker": 888753764,
+    "reading": "ふふっ、あおいが、もう笑ってるじゃん！",
+    "speed": 1.058,
+    "expression": 0.981,
+    "pace": 1.134,
+    "filter": "highpass=f=76,atempo=1.049,volume=0.740dB,alimiter=limit=0.795:attack=4:release=95:level=disabled:latency=1,pan=stereo|c0=c0|c1=c0"
+  },
+  {
+    "name": "you-lead",
+    "sha256": "a2b04e5d47a2246621e9a5e732af5361de1fc5b1046ece6b6efe51140b102750",
+    "seconds": 3.625,
+    "role": "aoi",
+    "speaker": 1937616896,
+    "reading": "じゃ、帰りは任せた。森の入口まで行ってみよう。",
+    "speed": 1.082,
+    "expression": 0.955,
+    "pace": 1.126,
+    "filter": "highpass=f=76,atempo=1.079,volume=1.934dB,alimiter=limit=0.795:attack=4:release=95:level=disabled:latency=1,pan=stereo|c0=c0|c1=c0"
+  }
+]

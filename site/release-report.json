@@ -1,19 +1,24 @@
 {
-  "id": "ruin-fix-20261216",
+  "id": "day-one-five-20261218",
   "deployment_status": "validated-for-publication",
-  "game_url": "https://dolphin0224-game.github.io/mou-nidoto-village-mock/?v=ruin-fix-20261216",
-  "chapter_url": "https://dolphin0224-game.github.io/mou-nidoto-village-mock/?v=ruin-fix-20261216&chapter=night-return",
-  "background_url": "https://dolphin0224-game.github.io/mou-nidoto-village-mock/collab-background/?v=ruin-fix-20261216",
-  "source_commit": "87d0e1e06405f0f65512c0b7017d2aeafc42601b",
+  "game_url": "https://dolphin0224-game.github.io/mou-nidoto-village-mock/?v=day-one-five-20261218",
+  "chapter_url": "https://dolphin0224-game.github.io/mou-nidoto-village-mock/?v=day-one-five-20261218&chapter=night-return",
+  "background_url": "https://dolphin0224-game.github.io/mou-nidoto-village-mock/collab-background/?v=day-one-five-20261218",
+  "source_commit": "c2ce79d6f71c18a3817c0d193b5594120e9a8a88",
   "changes": [
-    "廃村建物の変形後に面の向きを高精度で再計算。",
-    "ブルームの前に異常な色の拡散を防止。"
+    "共同制作のUnity背景を本編に同期。村口・学校・宿を歩く場面と、仲間の立ち位置や会話へのつながりを調整。",
+    "最初のバスから二度目のバスまで視線、身振り、カメラ、音声と効果音を調整。",
+    "五人で撮る写真の選択を、廃村で宿に戻る場面まで引き継ぐ。祠の崩壊、提灯と瞳の演出を更新。"
   ],
   "verification": [
-    "PC Chrome, farm west/east walk and two turns, 72 m. Light full HDR, large dark frames 755/1197 before and 0/1201 after. Normal HDR 0/1200 after. 998 tests passed."
+    "PC版で初日の進行と写真の両選択を検証。最終調整後に校庭、寄り道と夕食前の移動を再確認。",
+    "Unity Timeline 56シーケンスの再読込とシーク、ブラウザ版1201テストを確認。",
+    "配布用ビルドとUnity背景の配置51,764件を照合。"
   ],
   "unresolved": [
-    "全編通しとスマホ実機は未検証です。"
+    "PC向け。スマートフォンは今回の検証対象外。",
+    "初回の読み込みや移動時の停止、旋回中の人物の重なりは引き続き改善対象。",
+    "Unityの描画とブラウザ側の描画には差があります。"
   ],
   "notification": "not-sent"
 }
