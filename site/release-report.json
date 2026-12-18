@@ -1,24 +1,24 @@
 {
-  "id": "kikyo-20261218",
+  "id": "window-20261218",
   "deployment_status": "validated-for-publication",
-  "game_url": "https://dolphin0224-game.github.io/mou-nidoto-village-mock/?v=kikyo-20261218",
-  "chapter_url": "https://dolphin0224-game.github.io/mou-nidoto-village-mock/?v=kikyo-20261218&chapter=night-return",
-  "background_url": "https://dolphin0224-game.github.io/mou-nidoto-village-mock/collab-background/?v=kikyo-20261218",
-  "source_commit": "fd71dd6dccb6e00dcd53de775ee072853df1235b",
+  "game_url": "https://dolphin0224-game.github.io/mou-nidoto-village-mock/?v=window-20261218",
+  "chapter_url": "https://dolphin0224-game.github.io/mou-nidoto-village-mock/?v=window-20261218&chapter=night-return",
+  "background_url": "https://dolphin0224-game.github.io/mou-nidoto-village-mock/collab-background/?v=window-20261218",
+  "source_commit": "bf24f9ab14ae0eac7cf972e081723564e92ea063",
   "changes": [
-    "宿の夕食から廃村の客室まで、人物のやり取りと視線、手の動き、声、台詞、音の響きを再構成。",
-    "五人で撮った写真を手帳でめくれるようにした。選んだ表情によって、裏書きと廃宿での呼びかけが変わる。",
-    "夜道の光、障子の陰影と桔梗の青を生かす構図、切り絵の字幕を追加。共同制作の背景配置は維持。"
+    "冒頭と二度目のバスを、窓側の席で手帳を叩く音と応える仕草でつなぎました。人物の演技、台詞、ボイス、音楽と字幕を更新しました。",
+    "五人の宿帳、三通りの寄り道、仲間が残した手帳の記録と時計台広場での再会をつなぎ、寄り道の古いセーブから再開するときの同行者を修正しました。",
+    "夕食と廃村の「桔梗」を引き継ぎ、共同制作のUnity背景の配置を維持しています。"
   ],
   "verification": [
-    "夕食前の宿外から廃村の宿で操作が戻るまで、写真と鳥居での選択をそれぞれ変えた2経路をPCで記録。",
-    "Unity Timeline 11場面を改修。再読込と本編の照合、ブラウザ版1214テストと画面効果6件を確認。",
-    "Unity背景の配置51,764件と本編ビルド、更新した音声44ファイルを照合。"
+    "PCの検証で、ゲームスタートから二度目の村で操作が戻るまでを陽菜の経路と蓮・栞の経路でそれぞれ記録。凌の寄り道は別に確認しました。",
+    "Unity Timeline 44場面を更新。56場面のシークと書き出し、ブラウザ版1227テストと本編・背景のビルドを確認しました。",
+    "Unity背景の配置51,764件と、今回のボイス119本と音楽・効果音19本を含む配布用データを照合しました。"
   ],
   "unresolved": [
-    "PC向け。スマートフォンは未検証。",
-    "声は合成音声。撮影写真の画像は同じタブ内の1枚で、撮影前のスキップなどで残らない場合があります。",
-    "初回の読み込みと移動時の停止は引き続き改善対象。"
+    "今回の確認はPC向けです。スマートフォンは未検証です。",
+    "声は合成音声です。撮影写真の画像は同じタブ内の1枚で、撮影前のスキップなどで残らない場合があります。",
+    "初回の読み込みと移動時の停止は引き続き改善対象です。"
   ],
   "notification": "not-sent"
 }

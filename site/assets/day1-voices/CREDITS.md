@@ -41,3 +41,10 @@ M2 以外の上記モデルには [Aivis Common Model License 1.0](https://githu
 
 開発中は VillageWebMock で `node tools/bellflower/render.mjs <プロジェクト外の作業フォルダー> <ffmpeg.exeのパス> --check` を実行すると、同じ変換環境で音声と口形データを照合できます。照合には37本の FLAC と同じエンコーダーが必要です。モデルや外部APIの呼び出しはありません。通常の編集は Unity Timeline の音響と口形のクリップで行います。
 
+## 12月18日　窓側　初めのバスから広場、二度目のバスまで
+
+`window/*.m4a` 119本にも上表の日本語合成音声を使っています。到着時の子ども（arrivalChild）にはコハクの別のスタイルを使いました。屋台の声（vendor）は出演位置 circle1 に割り当てています。音声モデルと合成エンジンはゲームに含めていません。
+
+`tools/window-seat/sources.json` に元テイク134本の声とハッシュ、`cuts.json` に採用区間、間、息、イントネーション、音量を記録しました。畑と家の歌は台詞の母音を本作用の旋律に沿って再合成しています。蓮の録音機から聞こえる声にも同じ音源を使っています。再生速度、帯域、残響などは本編側でも変化します。凌の14本および role が ryo の元テイク15本の加工音声にも前掲の [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) とクレジットが適用されます。
+
+同じエンコーダーで照合するときは VillageWebMock で `node tools/window-seat/render.mjs <プロジェクト外の作業フォルダー> <ffmpeg.exeのパス> --check` を実行してください。元テイクの FLAC から配信用音声と口形の照合用データを生成します。

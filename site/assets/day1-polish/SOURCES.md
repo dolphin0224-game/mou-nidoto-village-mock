@@ -92,3 +92,10 @@ chopstick、kitchen、lens、page、shard、sleeve、tatami、through-stone、we
 
 音源を作り直す場合は前掲の VCSL の WAV と3本の OGG を同じフォルダーに置き、VillageWebMock で `node tools/render-bellflower.mjs <原音フォルダー> <ffmpeg.exeのパス>`。再生位置、音の距離、残響は Unity Timeline の音響クリップを使用します。桔梗の切り絵と3Dの花・花片も本作のために制作しました。参考画像自体は含みません。
 
+## 12月18日　窓側
+
+`window/` の19本は `tools/render-window.mjs` で制作。楽器に前掲の VCSL の Kawai と Folk Harp の単音を使いました。passing、waking、count-us、underlining、save-a-seat、the-gap、far-bank、by-the-window、bring-her-back は本作のための曲です。手帳をたたく三拍と、空いた席で最後の一音を待つ間に共通の音を使いました。
+
+knock-1～3、ink、pen、slide、floorboard、mouth-of-tunnel、follow、bag には前掲の Kenney RPG Audio の bookPlace1、bookPlace3、metalClick、doorClose_2、doorClose_3、metalLatch、cloth2 の OGG、qubodup のバス、teadrinker の風、既存の rest-sticks、paper-rail、seat-creak、glass-rim、leaf-gust と独自の筆触・楽器音を使用。原音の出典と CC0 表記は上の一覧を参照してください。録音機からの歌声は [台詞の配役と加工](../day1-voices/CREDITS.md) に記載しています。
+
+原音は前掲の「桔梗」と同じフォルダーに置き、VillageWebMock で `node tools/render-window.mjs <原音フォルダー> <ffmpeg.exeのパス>` を使います。人影の切り絵、手帳のスケッチと録音機も本作のために制作しました。

@@ -4109,5 +4109,7462 @@
         "pace": 1.13
       }
     ]
+  },
+  {
+    "name": "window/wake",
+    "sha256": "43e7f66f62ee24506b9d76701429b1dfb2d41146f85cb7650c0f67336cb3f01a",
+    "seconds": 0.8154,
+    "role": "hina",
+    "speaker": 888753765,
+    "reading": "あおい。",
+    "speed": 1.01,
+    "expression": 0.951,
+    "pace": 1.03,
+    "filter": "highpass=f=93,equalizer=f=240:t=q:w=1:g=1.75,equalizer=f=3280:t=q:w=1.24:g=-2,lowpass=f=10700,volume=-6.179dB,alimiter=limit=.793:attack=4:release=72:level=disabled:latency=1",
+    "air": [
+      [
+        0,
+        0.71
+      ],
+      [
+        0.24,
+        0.28
+      ],
+      [
+        0.69,
+        0.54
+      ]
+    ],
+    "parts": [
+      {
+        "k": "z6",
+        "reading": "あおい。",
+        "from": 0.022,
+        "to": 0.784,
+        "start": 0.008,
+        "finish": 0.7874,
+        "gain": [
+          [
+            0,
+            1.1
+          ],
+          [
+            0.26,
+            0.3
+          ],
+          [
+            0.65,
+            0
+          ],
+          [
+            1,
+            -2.2
+          ]
+        ],
+        "playbackCurve": [
+          [
+            0,
+            0.995
+          ],
+          [
+            0.44,
+            0.99
+          ],
+          [
+            0.81,
+            0.961
+          ],
+          [
+            1,
+            0.937
+          ]
+        ],
+        "role": "hina",
+        "speaker": 888753765,
+        "speed": 1.01,
+        "expression": 0.951,
+        "pace": 1.03
+      }
+    ]
+  },
+  {
+    "name": "window/name",
+    "sha256": "84817bea75645a06d91e0c5a3471194a3e7228aa167ae7d5c3405bd74bf2600b",
+    "seconds": 1.4946,
+    "role": "aoi",
+    "speaker": 1937616896,
+    "reading": "ん、ひな。",
+    "speed": 0.956,
+    "expression": 0.82,
+    "pace": 0.969,
+    "filter": "highpass=f=93,equalizer=f=240:t=q:w=1:g=1.75,equalizer=f=3280:t=q:w=1.24:g=-2,lowpass=f=10700,volume=-3.188dB,alimiter=limit=.793:attack=4:release=72:level=disabled:latency=1",
+    "air": [
+      [
+        0,
+        0.37
+      ],
+      [
+        0.39,
+        0.84
+      ],
+      [
+        0.91,
+        0.49
+      ],
+      [
+        1.31,
+        0.68
+      ]
+    ],
+    "parts": [
+      {
+        "k": "z4",
+        "reading": "ん、ひな……。",
+        "from": 0.029,
+        "to": 1.453,
+        "start": 0.01,
+        "finish": 1.4665,
+        "gain": [
+          [
+            0,
+            0
+          ],
+          [
+            0.6,
+            0
+          ],
+          [
+            0.94,
+            -2
+          ],
+          [
+            1,
+            -5
+          ]
+        ],
+        "playbackCurve": [
+          [
+            0,
+            0.995
+          ],
+          [
+            0.44,
+            0.99
+          ],
+          [
+            0.81,
+            0.961
+          ],
+          [
+            1,
+            0.937
+          ]
+        ],
+        "role": "aoi",
+        "speaker": 1937616896,
+        "speed": 0.956,
+        "expression": 0.82,
+        "pace": 0.969
+      }
+    ]
+  },
+  {
+    "name": "window/answer",
+    "sha256": "fdbbf36823724f0398ed419e519317f11d7c830387a7d3f557edf88b1bd9ea04",
+    "seconds": 2.5738,
+    "role": "hina",
+    "speaker": 888753764,
+    "reading": "はい、ひなです。どうしたの？",
+    "speed": 1.114,
+    "expression": 1.085,
+    "pace": 1.05,
+    "filter": "highpass=f=93,equalizer=f=240:t=q:w=1:g=1.75,equalizer=f=3280:t=q:w=1.24:g=-2,lowpass=f=10700,volume=-1.670dB,alimiter=limit=.793:attack=4:release=72:level=disabled:latency=1",
+    "air": [
+      [
+        0,
+        0.093
+      ],
+      [
+        1,
+        0.09
+      ],
+      [
+        1.574,
+        0.288
+      ],
+      [
+        2.43,
+        0.142
+      ]
+    ],
+    "parts": [
+      {
+        "k": "ha",
+        "reading": "はい、ひなです。……どうしたの？",
+        "from": 0.074,
+        "to": 1.375,
+        "start": 0.01,
+        "finish": 1.311,
+        "gain": [
+          [
+            0,
+            1.1
+          ],
+          [
+            0.26,
+            0.3
+          ],
+          [
+            0.65,
+            0
+          ],
+          [
+            1,
+            -2.2
+          ]
+        ],
+        "playbackCurve": 1,
+        "role": "hina",
+        "speaker": 888753764,
+        "speed": 1.114,
+        "expression": 1.085,
+        "pace": 1.05
+      },
+      {
+        "k": "ha",
+        "reading": "はい、ひなです。……どうしたの？",
+        "from": 1.525,
+        "to": 2.559,
+        "start": 1.482,
+        "finish": 2.5457,
+        "gain": [
+          [
+            0,
+            0
+          ],
+          [
+            0.6,
+            0
+          ],
+          [
+            0.94,
+            -2
+          ],
+          [
+            1,
+            -5
+          ]
+        ],
+        "playbackCurve": 0.972,
+        "role": "hina",
+        "speaker": 888753764,
+        "speed": 1.114,
+        "expression": 1.085,
+        "pace": 1.05
+      }
+    ]
+  },
+  {
+    "name": "window/sleep-talk",
+    "sha256": "28e401839e328508d4a51a3bc74a6f412fb42925574fd4e19e94a147527c7fbc",
+    "seconds": 2.1616,
+    "role": "hina",
+    "speaker": 888753762,
+    "reading": "いまね、ねながらよんだよ。",
+    "speed": 1.133,
+    "expression": 0.93,
+    "pace": 1.04,
+    "filter": "highpass=f=93,equalizer=f=240:t=q:w=1:g=1.75,equalizer=f=3280:t=q:w=1.24:g=-2,lowpass=f=10700,volume=-1.462dB,alimiter=limit=.793:attack=4:release=72:level=disabled:latency=1",
+    "air": [
+      [
+        0,
+        0.21
+      ],
+      [
+        0.69,
+        0.11
+      ],
+      [
+        1.56,
+        0.2
+      ],
+      [
+        1.97,
+        0.26
+      ]
+    ],
+    "parts": [
+      {
+        "k": "hb",
+        "reading": "今ね、寝ながら呼んだよ？",
+        "from": 0.108,
+        "to": 2.145,
+        "start": 0.05,
+        "finish": 2.1336,
+        "gain": [
+          [
+            0,
+            0
+          ],
+          [
+            0.6,
+            0
+          ],
+          [
+            0.94,
+            -2
+          ],
+          [
+            1,
+            -5
+          ]
+        ],
+        "playbackCurve": [
+          [
+            0,
+            0.995
+          ],
+          [
+            0.44,
+            0.99
+          ],
+          [
+            0.81,
+            0.961
+          ],
+          [
+            1,
+            0.937
+          ]
+        ],
+        "role": "hina",
+        "speaker": 888753762,
+        "speed": 1.133,
+        "expression": 0.93,
+        "pace": 1.04
+      }
+    ]
+  },
+  {
+    "name": "window/morning",
+    "sha256": "aed75f799720297b4ae348aa53e2dde6535a82e6e8e0acb18fd5ca21b84da89f",
+    "seconds": 1.9371,
+    "role": "ren",
+    "speaker": 2029042369,
+    "reading": "あ、おはよう。もうすぐだよ。",
+    "speed": 1.081,
+    "expression": 0.952,
+    "pace": 0.996,
+    "filter": "highpass=f=117,equalizer=f=438:t=q:w=1.3:g=.9,equalizer=f=4250:t=q:w=.9:g=-2.6,lowpass=f=8600,volume=-3.846dB,alimiter=limit=.793:attack=4:release=72:level=disabled:latency=1",
+    "parts": [
+      {
+        "k": "z1",
+        "reading": "あ、おはよう。もうすぐだよ。",
+        "from": 0.091,
+        "to": 1.93,
+        "start": 0.028,
+        "finish": 1.909,
+        "gain": [
+          [
+            0,
+            0
+          ],
+          [
+            0.6,
+            0
+          ],
+          [
+            0.94,
+            -2
+          ],
+          [
+            1,
+            -5
+          ]
+        ],
+        "playbackCurve": [
+          [
+            0,
+            0.995
+          ],
+          [
+            0.44,
+            0.99
+          ],
+          [
+            0.81,
+            0.961
+          ],
+          [
+            1,
+            0.937
+          ]
+        ],
+        "role": "ren",
+        "speaker": 2029042369,
+        "speed": 1.081,
+        "expression": 0.952,
+        "pace": 0.996
+      }
+    ]
+  },
+  {
+    "name": "window/watermelon",
+    "sha256": "bd2499bb969f2be5d6746a09f0861e64b50e0ae579a5bfc25d7df470f16e3d8a",
+    "seconds": 4.8172,
+    "role": "hina",
+    "speaker": 888753761,
+    "reading": "ね、やどついたら、すいかわりしよ。めかくし、もってきた。",
+    "speed": 1.065,
+    "expression": 1.23,
+    "pace": 1.11,
+    "filter": "highpass=f=93,equalizer=f=240:t=q:w=1:g=1.75,equalizer=f=3280:t=q:w=1.24:g=-2,lowpass=f=10700,volume=-1.274dB,alimiter=limit=.793:attack=4:release=72:level=disabled:latency=1",
+    "parts": [
+      {
+        "k": "h3",
+        "reading": "ね、宿着いたら、スイカ割りしよ！",
+        "from": 0.071,
+        "to": 2.9,
+        "start": 0.025,
+        "finish": 2.8404,
+        "gain": [
+          [
+            0,
+            0
+          ],
+          [
+            0.6,
+            0
+          ],
+          [
+            0.94,
+            -2
+          ],
+          [
+            1,
+            -5
+          ]
+        ],
+        "playbackCurve": [
+          [
+            0,
+            0.966
+          ],
+          [
+            0.24,
+            1.014
+          ],
+          [
+            0.74,
+            1.019
+          ],
+          [
+            1,
+            0.975
+          ]
+        ],
+        "role": "hina",
+        "speaker": 888753761,
+        "speed": 1.065,
+        "expression": 1.23,
+        "pace": 1.11
+      },
+      {
+        "k": "h3b",
+        "reading": "目隠し、持ってきた！",
+        "from": 0.075,
+        "to": 1.76,
+        "start": 3.0734,
+        "finish": 4.7892,
+        "gain": [
+          [
+            0,
+            1.1
+          ],
+          [
+            0.26,
+            0.3
+          ],
+          [
+            0.65,
+            0
+          ],
+          [
+            1,
+            -2.2
+          ]
+        ],
+        "playbackCurve": 0.982,
+        "role": "hina",
+        "speaker": 888753761,
+        "speed": 1.065,
+        "expression": 1.22,
+        "pace": 1.12
+      }
+    ]
+  },
+  {
+    "name": "window/when-cut",
+    "sha256": "656ca35d403ee8cb385cb1b0c7d1f2b0e0b30c9dc8a378d8083cf9ec9aac8c4d",
+    "seconds": 2.8063,
+    "role": "ryo",
+    "speaker": 1368642336,
+    "reading": "んじゃ、われたらおこして。くうから。",
+    "speed": 1.045,
+    "expression": 1.13,
+    "pace": 1.02,
+    "filter": "highpass=f=117,equalizer=f=438:t=q:w=1.3:g=.9,equalizer=f=4250:t=q:w=.9:g=-2.6,lowpass=f=8600,volume=0.933dB,alimiter=limit=.793:attack=4:release=72:level=disabled:latency=1",
+    "parts": [
+      {
+        "k": "l1",
+        "reading": "んじゃ、割れたら起こして。食うから。",
+        "from": 0.003,
+        "to": 2.678,
+        "start": 0.057,
+        "finish": 2.7782,
+        "gain": [
+          [
+            0,
+            0
+          ],
+          [
+            0.6,
+            0
+          ],
+          [
+            0.94,
+            -2
+          ],
+          [
+            1,
+            -5
+          ]
+        ],
+        "playbackCurve": 0.983,
+        "role": "ryo",
+        "speaker": 1368642336,
+        "speed": 1.045,
+        "expression": 1.13,
+        "pace": 1.02
+      }
+    ]
+  },
+  {
+    "name": "window/interview",
+    "sha256": "e44c1048c9c377ec73e138d0c3f281294adfd97845c357a29f761c512340b794",
+    "seconds": 4.4456,
+    "role": "shiori",
+    "speaker": 1325133120,
+    "reading": "あ、ごめんね。きょうのうちに、うた、ききにいきたくて。",
+    "speed": 1.075,
+    "expression": 0.934,
+    "pace": 0.969,
+    "filter": "highpass=f=117,equalizer=f=438:t=q:w=1.3:g=.9,equalizer=f=4250:t=q:w=.9:g=-2.6,lowpass=f=8600,volume=-3.846dB,alimiter=limit=.793:attack=4:release=72:level=disabled:latency=1",
+    "air": [
+      [
+        0,
+        0.25
+      ],
+      [
+        0.58,
+        0.12
+      ],
+      [
+        2.23,
+        0.09
+      ],
+      [
+        4.18,
+        0.283
+      ]
+    ],
+    "parts": [
+      {
+        "k": "z2",
+        "reading": "あ、ごめんね。今日のうちに、歌、聞きに行きたくて。",
+        "from": 0.014,
+        "to": 1.487,
+        "start": 0.042,
+        "finish": 1.5528,
+        "gain": 0,
+        "playbackCurve": 0.975,
+        "role": "shiori",
+        "speaker": 1325133120,
+        "speed": 1.075,
+        "expression": 0.934,
+        "pace": 0.969
+      },
+      {
+        "k": "z2",
+        "reading": "あ、ごめんね。今日のうちに、歌、聞きに行きたくて。",
+        "from": 1.487,
+        "to": 4.234,
+        "start": 1.6078,
+        "finish": 4.4176,
+        "gain": [
+          [
+            0,
+            0
+          ],
+          [
+            0.6,
+            0
+          ],
+          [
+            0.94,
+            -2
+          ],
+          [
+            1,
+            -5
+          ]
+        ],
+        "playbackCurve": [
+          [
+            0,
+            0.995
+          ],
+          [
+            0.44,
+            0.99
+          ],
+          [
+            0.81,
+            0.961
+          ],
+          [
+            1,
+            0.937
+          ]
+        ],
+        "role": "shiori",
+        "speaker": 1325133120,
+        "speed": 1.075,
+        "expression": 0.934,
+        "pace": 0.969
+      }
+    ]
+  },
+  {
+    "name": "window/another-day",
+    "sha256": "4503312547dce5d6520d399d289381e0a26ea08a90aced05390aa74b01c60ca0",
+    "seconds": 2.0528,
+    "role": "shiori",
+    "speaker": 1325133120,
+    "reading": "あしたでも、いいかな？",
+    "speed": 1,
+    "expression": 0.906,
+    "pace": 0.94,
+    "filter": "highpass=f=117,equalizer=f=438:t=q:w=1.3:g=.9,equalizer=f=4250:t=q:w=.9:g=-2.6,lowpass=f=8600,volume=-4.954dB,alimiter=limit=.793:attack=4:release=72:level=disabled:latency=1",
+    "air": [
+      [
+        0,
+        0.133
+      ],
+      [
+        1.16,
+        0.12
+      ],
+      [
+        1.835,
+        0.36
+      ]
+    ],
+    "parts": [
+      {
+        "k": "sb",
+        "reading": "あしたでも、いいかな？",
+        "from": 0.011,
+        "to": 1.957,
+        "start": 0.037,
+        "finish": 2.0247,
+        "gain": [
+          [
+            0,
+            0
+          ],
+          [
+            0.6,
+            0
+          ],
+          [
+            0.94,
+            -2
+          ],
+          [
+            1,
+            -5
+          ]
+        ],
+        "playbackCurve": 0.979,
+        "role": "shiori",
+        "speaker": 1325133120,
+        "speed": 1,
+        "expression": 0.906,
+        "pace": 0.94
+      }
+    ]
+  },
+  {
+    "name": "window/another-yes",
+    "sha256": "b98cbaa4ec3c3d033e101add493c1f9edc43bdef83689f64294c1f17007178a6",
+    "seconds": 1.8293,
+    "role": "hina",
+    "speaker": 888753764,
+    "reading": "じゃ、あしたもいっしょね！",
+    "speed": 1.1,
+    "expression": 1.12,
+    "pace": 1.11,
+    "filter": "highpass=f=93,equalizer=f=240:t=q:w=1:g=1.75,equalizer=f=3280:t=q:w=1.24:g=-2,lowpass=f=10700,volume=-1.564dB,alimiter=limit=.793:attack=4:release=72:level=disabled:latency=1",
+    "parts": [
+      {
+        "k": "hd",
+        "reading": "じゃ、明日もいっしょね！",
+        "from": 0.12,
+        "to": 1.915,
+        "start": 0.015,
+        "finish": 1.8013,
+        "gain": [
+          [
+            0,
+            0
+          ],
+          [
+            0.6,
+            0
+          ],
+          [
+            0.94,
+            -2
+          ],
+          [
+            1,
+            -5
+          ]
+        ],
+        "playbackCurve": [
+          [
+            0,
+            0.966
+          ],
+          [
+            0.24,
+            1.014
+          ],
+          [
+            0.74,
+            1.019
+          ],
+          [
+            1,
+            0.975
+          ]
+        ],
+        "role": "hina",
+        "speaker": 888753764,
+        "speed": 1.1,
+        "expression": 1.12,
+        "pace": 1.11
+      }
+    ]
+  },
+  {
+    "name": "window/quiz",
+    "sha256": "966f3f02701e08953dad487f4753c7e5d75b8bb226305564692bf9380e941f66",
+    "seconds": 4.454,
+    "role": "ren",
+    "speaker": 2029042369,
+    "reading": "ふふっ。じゃ、あおいにもんだい。いま、なにぶのがっしゅくにきてるでしょう？",
+    "speed": 1.074,
+    "expression": 1.069,
+    "pace": 1.06,
+    "filter": "highpass=f=117,equalizer=f=438:t=q:w=1.3:g=.9,equalizer=f=4250:t=q:w=.9:g=-2.6,lowpass=f=8600,volume=-0.258dB,alimiter=limit=.793:attack=4:release=72:level=disabled:latency=1",
+    "parts": [
+      {
+        "k": "rb",
+        "reading": "ふふっ。じゃ、あおいに問題。いま、なにぶの合宿に来てるでしょう？",
+        "from": 0.025,
+        "to": 1.992,
+        "start": 0.017,
+        "finish": 1.984,
+        "gain": [
+          [
+            0,
+            2.75
+          ],
+          [
+            0.315,
+            3.5
+          ],
+          [
+            0.46,
+            0
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "playbackCurve": 1,
+        "role": "ren",
+        "speaker": 2029042369,
+        "speed": 1.074,
+        "expression": 1.069,
+        "pace": 1.06
+      },
+      {
+        "k": "rb",
+        "reading": "ふふっ。じゃ、あおいに問題。いま、なにぶの合宿に来てるでしょう？",
+        "from": 1.996,
+        "to": 4.229,
+        "start": 2.063,
+        "finish": 4.4259,
+        "gain": [
+          [
+            0,
+            0
+          ],
+          [
+            0.6,
+            0
+          ],
+          [
+            0.94,
+            -2
+          ],
+          [
+            1,
+            -5
+          ]
+        ],
+        "playbackCurve": 0.945,
+        "role": "ren",
+        "speaker": 2029042369,
+        "speed": 1.074,
+        "expression": 1.069,
+        "pace": 1.06
+      }
+    ]
+  },
+  {
+    "name": "window/wrong-answer",
+    "sha256": "7569d27c58da658fd0660cd948c3b97f7cea24086712824ccd45847d8dad2d2c",
+    "seconds": 4.0325,
+    "role": "aoi",
+    "speaker": 1937616896,
+    "reading": "みんようけんきゅうぶ。まちがえたら、おろされる？",
+    "speed": 1.05,
+    "expression": 1.025,
+    "pace": 0.973,
+    "filter": "highpass=f=93,equalizer=f=240:t=q:w=1:g=1.75,equalizer=f=3280:t=q:w=1.24:g=-2,lowpass=f=10700,volume=-3.911dB,alimiter=limit=.793:attack=4:release=72:level=disabled:latency=1",
+    "air": [
+      [
+        0,
+        0.192
+      ],
+      [
+        1.63,
+        0.114
+      ],
+      [
+        3.35,
+        0.215
+      ],
+      [
+        3.9,
+        0.263
+      ]
+    ],
+    "parts": [
+      {
+        "k": "a3",
+        "reading": "民謡研究部。……まちがえたら、降ろされる？",
+        "from": 0.054,
+        "to": 1.453,
+        "start": 0.027,
+        "finish": 1.4575,
+        "gain": 0,
+        "playbackCurve": 0.978,
+        "role": "aoi",
+        "speaker": 1937616896,
+        "speed": 1.05,
+        "expression": 1.025,
+        "pace": 0.973
+      },
+      {
+        "k": "a3",
+        "reading": "民謡研究部。……まちがえたら、降ろされる？",
+        "from": 1.546,
+        "to": 3.56,
+        "start": 1.9445,
+        "finish": 4.0045,
+        "gain": [
+          [
+            0,
+            0
+          ],
+          [
+            0.6,
+            0
+          ],
+          [
+            0.94,
+            -2
+          ],
+          [
+            1,
+            -5
+          ]
+        ],
+        "playbackCurve": [
+          [
+            0,
+            0.995
+          ],
+          [
+            0.44,
+            0.99
+          ],
+          [
+            0.81,
+            0.961
+          ],
+          [
+            1,
+            0.937
+          ]
+        ],
+        "role": "aoi",
+        "speaker": 1937616896,
+        "speed": 1.05,
+        "expression": 1.025,
+        "pace": 0.973
+      }
+    ]
+  },
+  {
+    "name": "window/knock",
+    "sha256": "a5af5cede3569c8138f21d6c9ca7652ef4152944a3e6274ee1f94db31e3a4ead",
+    "seconds": 4.4494,
+    "role": "ren",
+    "speaker": 2029042369,
+    "reading": "ここ、たたくとさ。あのうたのでだし。",
+    "speed": 1.035,
+    "expression": 1,
+    "pace": 0.98,
+    "filter": "highpass=f=117,equalizer=f=438:t=q:w=1.3:g=.9,equalizer=f=4250:t=q:w=.9:g=-2.6,lowpass=f=8600,volume=-1.960dB,alimiter=limit=.793:attack=4:release=72:level=disabled:latency=1",
+    "parts": [
+      {
+        "k": "r3",
+        "reading": "ここ、叩くとさ。",
+        "from": 0.131,
+        "to": 1.54,
+        "start": 0.037,
+        "finish": 1.4782,
+        "gain": [
+          [
+            0,
+            1.1
+          ],
+          [
+            0.26,
+            0.3
+          ],
+          [
+            0.65,
+            0
+          ],
+          [
+            1,
+            -2.2
+          ]
+        ],
+        "playbackCurve": [
+          [
+            0,
+            0.995
+          ],
+          [
+            0.44,
+            0.99
+          ],
+          [
+            0.81,
+            0.961
+          ],
+          [
+            1,
+            0.937
+          ]
+        ],
+        "role": "ren",
+        "speaker": 2029042369,
+        "speed": 1.035,
+        "expression": 1,
+        "pace": 0.98
+      },
+      {
+        "k": "r3b",
+        "reading": "あの歌の、出だし。",
+        "from": 0.122,
+        "to": 1.539,
+        "start": 2.9392,
+        "finish": 4.4214,
+        "gain": [
+          [
+            0,
+            0
+          ],
+          [
+            0.6,
+            0
+          ],
+          [
+            0.94,
+            -2
+          ],
+          [
+            1,
+            -5
+          ]
+        ],
+        "playbackCurve": 0.956,
+        "role": "ren",
+        "speaker": 2029042369,
+        "speed": 1.055,
+        "expression": 0.97,
+        "pace": 0.93
+      }
+    ]
+  },
+  {
+    "name": "window/stops",
+    "sha256": "7ee2b7b6bc52cf9502b58b38cda4f60307fca43790f281c400d9f955429e36e6",
+    "seconds": 2.4422,
+    "role": "ren",
+    "speaker": 2029042369,
+    "reading": "で、いつも、ここでとまるんだ。",
+    "speed": 0.976,
+    "expression": 0.985,
+    "pace": 0.93,
+    "filter": "highpass=f=117,equalizer=f=438:t=q:w=1.3:g=.9,equalizer=f=4250:t=q:w=.9:g=-2.6,lowpass=f=8600,volume=-2.862dB,alimiter=limit=.793:attack=4:release=72:level=disabled:latency=1",
+    "air": [
+      [
+        0,
+        0.134
+      ],
+      [
+        0.77,
+        0.145
+      ],
+      [
+        1.6,
+        0.243
+      ],
+      [
+        2.18,
+        0.396
+      ]
+    ],
+    "parts": [
+      {
+        "k": "r4",
+        "reading": "で、いつも。ここで止まるんだ。",
+        "from": 0.093,
+        "to": 2.365,
+        "start": 0.015,
+        "finish": 2.4141,
+        "gain": [
+          [
+            0,
+            -1.74
+          ],
+          [
+            0.347,
+            0.63
+          ],
+          [
+            0.663,
+            -0.67
+          ],
+          [
+            1,
+            -4.8
+          ]
+        ],
+        "playbackCurve": 0.947,
+        "role": "ren",
+        "speaker": 2029042369,
+        "speed": 0.976,
+        "expression": 0.985,
+        "pace": 0.93
+      }
+    ]
+  },
+  {
+    "name": "window/dated",
+    "sha256": "9ea274d5ea221e1895556b7d05af33cfb6f97061bc5a69191f56dcd93cbd5da3",
+    "seconds": 2.3625,
+    "role": "ren",
+    "speaker": 2029042369,
+    "reading": "これ、へいあんじだいのうたなんだって。",
+    "speed": 1.034,
+    "expression": 1.05,
+    "pace": 1.12,
+    "filter": "highpass=f=117,equalizer=f=438:t=q:w=1.3:g=.9,equalizer=f=4250:t=q:w=.9:g=-2.6,lowpass=f=8600,volume=-1.464dB,alimiter=limit=.793:attack=4:release=72:level=disabled:latency=1",
+    "parts": [
+      {
+        "k": "r5",
+        "reading": "これ、平安時代の歌なんだって。",
+        "from": 0.05,
+        "to": 2.27,
+        "start": 0.022,
+        "finish": 2.3345,
+        "gain": [
+          [
+            0,
+            0
+          ],
+          [
+            0.6,
+            0
+          ],
+          [
+            0.94,
+            -2
+          ],
+          [
+            1,
+            -5
+          ]
+        ],
+        "playbackCurve": 0.96,
+        "role": "ren",
+        "speaker": 2029042369,
+        "speed": 1.034,
+        "expression": 1.05,
+        "pace": 1.12
+      }
+    ]
+  },
+  {
+    "name": "window/thousand",
+    "sha256": "1a6c0f4f1096970ef179c8112a79ac6857e30b9382d7c0415ce545755c69d65d",
+    "seconds": 1.6272,
+    "role": "hina",
+    "speaker": 888753761,
+    "reading": "え、せんねんも？",
+    "speed": 1.042,
+    "expression": 1.13,
+    "pace": 0.96,
+    "filter": "highpass=f=93,equalizer=f=240:t=q:w=1:g=1.75,equalizer=f=3280:t=q:w=1.24:g=-2,lowpass=f=10700,volume=-3.256dB,alimiter=limit=.793:attack=4:release=72:level=disabled:latency=1",
+    "parts": [
+      {
+        "k": "hc2",
+        "reading": "えっ、せんねんも？",
+        "from": 0.052,
+        "to": 1.636,
+        "start": 0.012,
+        "finish": 1.5992,
+        "gain": [
+          [
+            0,
+            1.1
+          ],
+          [
+            0.26,
+            0.3
+          ],
+          [
+            0.65,
+            0
+          ],
+          [
+            1,
+            -2.2
+          ]
+        ],
+        "playbackCurve": 0.998,
+        "role": "hina",
+        "speaker": 888753761,
+        "speed": 1.042,
+        "expression": 1.13,
+        "pace": 0.96
+      }
+    ]
+  },
+  {
+    "name": "window/what-name",
+    "sha256": "dd84e436b586c20321cc260f9a251585909bf7ef322025798cd127a10aba97a8",
+    "seconds": 1.6158,
+    "role": "ren",
+    "speaker": 2029042369,
+    "reading": "なんだっけ、しおり。",
+    "speed": 1.035,
+    "expression": 0.96,
+    "pace": 1.05,
+    "filter": "highpass=f=117,equalizer=f=438:t=q:w=1.3:g=.9,equalizer=f=4250:t=q:w=.9:g=-2.6,lowpass=f=8600,volume=-1.058dB,alimiter=limit=.793:attack=4:release=72:level=disabled:latency=1",
+    "parts": [
+      {
+        "k": "r6",
+        "reading": "なんだっけ、しおり。",
+        "from": 0.1,
+        "to": 1.593,
+        "start": 0.031,
+        "finish": 1.5878,
+        "gain": [
+          [
+            0,
+            0
+          ],
+          [
+            0.6,
+            0
+          ],
+          [
+            0.94,
+            -2
+          ],
+          [
+            1,
+            -5
+          ]
+        ],
+        "playbackCurve": 0.959,
+        "role": "ren",
+        "speaker": 2029042369,
+        "speed": 1.035,
+        "expression": 0.96,
+        "pace": 1.05
+      }
+    ]
+  },
+  {
+    "name": "window/hidden",
+    "sha256": "728bba79832deaee2845e50c5bd3870da3a05c9c4bc36a596be8799042f1811c",
+    "seconds": 2.0255,
+    "role": "shiori",
+    "speaker": 1325133120,
+    "reading": "こがくれの、うた。",
+    "speed": 0.92,
+    "expression": 0.884,
+    "pace": 0.94,
+    "filter": "highpass=f=117,equalizer=f=438:t=q:w=1.3:g=.9,equalizer=f=4250:t=q:w=.9:g=-2.6,lowpass=f=8600,volume=-3.911dB,alimiter=limit=.793:attack=4:release=72:level=disabled:latency=1",
+    "air": [
+      [
+        0,
+        0.105
+      ],
+      [
+        0.91,
+        0.082
+      ],
+      [
+        1.56,
+        0.246
+      ],
+      [
+        1.9,
+        0.327
+      ]
+    ],
+    "parts": [
+      {
+        "k": "s3",
+        "reading": "こがくれの、うた。",
+        "from": 0.017,
+        "to": 1.949,
+        "start": 0.02,
+        "finish": 1.9975,
+        "gain": [
+          [
+            0,
+            1.1
+          ],
+          [
+            0.26,
+            0.3
+          ],
+          [
+            0.65,
+            0
+          ],
+          [
+            1,
+            -2.2
+          ]
+        ],
+        "playbackCurve": 0.977,
+        "role": "shiori",
+        "speaker": 1325133120,
+        "speed": 0.92,
+        "expression": 0.884,
+        "pace": 0.94
+      }
+    ]
+  },
+  {
+    "name": "window/the-page",
+    "sha256": "311492e708cf3d4171c297e0ab03eaebfb851c92b2878392e747cfa5d9f46252",
+    "seconds": 6.2892,
+    "role": "shiori",
+    "speaker": 1325133120,
+    "reading": "あかりをひとつ、あのこが。ここ。つぎのページ、ないんだ。",
+    "speed": 0.896,
+    "expression": 0.83,
+    "pace": 0.95,
+    "filter": "highpass=f=117,equalizer=f=438:t=q:w=1.3:g=.9,equalizer=f=4250:t=q:w=.9:g=-2.6,lowpass=f=8600,volume=-4.222dB,alimiter=limit=.793:attack=4:release=72:level=disabled:latency=1",
+    "air": [
+      [
+        0,
+        0.238
+      ],
+      [
+        0.62,
+        0.142
+      ],
+      [
+        1.12,
+        0.227
+      ],
+      [
+        2.02,
+        0.34
+      ],
+      [
+        2.63,
+        0.651
+      ],
+      [
+        3.27,
+        0.337
+      ],
+      [
+        3.51,
+        0.069
+      ],
+      [
+        4.96,
+        0.19
+      ],
+      [
+        5.75,
+        0.376
+      ],
+      [
+        6.14,
+        0.54
+      ]
+    ],
+    "parts": [
+      {
+        "k": "s4",
+        "reading": "あかりをひとつ、あの子が……。",
+        "from": 0.008,
+        "to": 2.83,
+        "start": 0.029,
+        "finish": 2.8595,
+        "gain": [
+          [
+            0,
+            0
+          ],
+          [
+            0.6,
+            0
+          ],
+          [
+            0.94,
+            -2
+          ],
+          [
+            1,
+            -5
+          ]
+        ],
+        "playbackCurve": 0.997,
+        "role": "shiori",
+        "speaker": 1325133120,
+        "speed": 0.896,
+        "expression": 0.83,
+        "pace": 0.95
+      },
+      {
+        "k": "sc",
+        "reading": "ここ。次のページ、ないんだ。",
+        "from": 0.01,
+        "to": 2.84,
+        "start": 3.3665,
+        "finish": 6.2612,
+        "gain": [
+          [
+            0,
+            0
+          ],
+          [
+            0.6,
+            0
+          ],
+          [
+            0.94,
+            -2
+          ],
+          [
+            1,
+            -5
+          ]
+        ],
+        "playbackCurve": [
+          [
+            0,
+            0.995
+          ],
+          [
+            0.44,
+            0.99
+          ],
+          [
+            0.81,
+            0.961
+          ],
+          [
+            1,
+            0.937
+          ]
+        ],
+        "role": "shiori",
+        "speaker": 1325133120,
+        "speed": 0.99,
+        "expression": 0.827,
+        "pace": 0.95
+      }
+    ]
+  },
+  {
+    "name": "window/warning",
+    "sha256": "a630159f10359f4e578feae144713d896cb503162afda4f40b1398618f850d1b",
+    "seconds": 2.5129,
+    "role": "driver",
+    "speaker": 1310138977,
+    "reading": "ええ、このさき、トンネルです。",
+    "speed": 0.94,
+    "expression": 0.92,
+    "pace": 0.94,
+    "filter": "highpass=f=212,equalizer=f=1340:t=q:w=1.27:g=2.3,lowpass=f=3840,volume=-2.920dB,alimiter=limit=.793:attack=4:release=72:level=disabled:latency=1",
+    "parts": [
+      {
+        "k": "d1",
+        "reading": "えー、この先、トンネルです。",
+        "from": 0.099,
+        "to": 2.42,
+        "start": 0.052,
+        "finish": 2.4849,
+        "gain": [
+          [
+            0,
+            1.1
+          ],
+          [
+            0.26,
+            0.3
+          ],
+          [
+            0.65,
+            0
+          ],
+          [
+            1,
+            -2.2
+          ]
+        ],
+        "playbackCurve": 0.954,
+        "role": "driver",
+        "speaker": 1310138977,
+        "speed": 0.94,
+        "expression": 0.92,
+        "pace": 0.94
+      }
+    ]
+  },
+  {
+    "name": "window/last-stop",
+    "sha256": "58d6c13d59d8b03b64e9a923d1ccb109e9add7a31381af9a0e290658f66d59e2",
+    "seconds": 3.5168,
+    "role": "driver",
+    "speaker": 1310138977,
+    "reading": "ぬけたらしゅうてんです。おわすれもののないように。",
+    "speed": 1,
+    "expression": 0.96,
+    "pace": 0.94,
+    "filter": "highpass=f=212,equalizer=f=1340:t=q:w=1.27:g=2.3,lowpass=f=3840,volume=-2.827dB,alimiter=limit=.793:attack=4:release=72:level=disabled:latency=1",
+    "parts": [
+      {
+        "k": "d2",
+        "reading": "抜けたら終点です。お忘れ物のないように。",
+        "from": 0.074,
+        "to": 3.303,
+        "start": 0.05,
+        "finish": 3.4888,
+        "gain": [
+          [
+            0,
+            0
+          ],
+          [
+            0.6,
+            0
+          ],
+          [
+            0.94,
+            -2
+          ],
+          [
+            1,
+            -5
+          ]
+        ],
+        "playbackCurve": 0.939,
+        "role": "driver",
+        "speaker": 1310138977,
+        "speed": 1,
+        "expression": 0.96,
+        "pace": 0.94
+      }
+    ]
+  },
+  {
+    "name": "window/did-i-call",
+    "sha256": "017de6b24a0438b6ccc6129123dcdba99acc41625d2743ff8a574cbef4588f05",
+    "seconds": 3.9927,
+    "role": "hina",
+    "speaker": 888753762,
+    "reading": "あおいって、ねごとでも、わたしのことよぶんだね。",
+    "speed": 1.055,
+    "expression": 0.98,
+    "pace": 0.97,
+    "filter": "highpass=f=93,equalizer=f=263:t=q:w=1:g=1.04,equalizer=f=4100:t=q:w=.95:g=-1.25,lowpass=f=13450,volume=-1.422dB,alimiter=limit=.793:attack=4:release=72:level=disabled:latency=1",
+    "air": [
+      [
+        0,
+        0.148
+      ],
+      [
+        1.35,
+        0.094
+      ],
+      [
+        2.9,
+        0.134
+      ],
+      [
+        3.74,
+        0.308
+      ]
+    ],
+    "parts": [
+      {
+        "k": "lh1",
+        "reading": "あおいって、寝言でも、わたしのこと呼ぶんだね。",
+        "from": 0.02,
+        "to": 3.874,
+        "start": 0.02,
+        "finish": 3.9647,
+        "gain": [
+          [
+            0,
+            0
+          ],
+          [
+            0.64,
+            0
+          ],
+          [
+            1,
+            -3.4
+          ]
+        ],
+        "playbackCurve": 0.977,
+        "role": "hina",
+        "speaker": 888753762,
+        "speed": 1.055,
+        "expression": 0.98,
+        "pace": 0.97
+      }
+    ]
+  },
+  {
+    "name": "window/reply",
+    "sha256": "382cc3139dbd63ac5ba998b95b0d3d3ca0694753e160543314afac9f5d5193f2",
+    "seconds": 1.7681,
+    "role": "aoi",
+    "speaker": 1937616896,
+    "reading": "へんじ、した？",
+    "speed": 0.973,
+    "expression": 0.822,
+    "pace": 0.931,
+    "filter": "highpass=f=93,equalizer=f=263:t=q:w=1:g=1.04,equalizer=f=4100:t=q:w=.95:g=-1.25,lowpass=f=13450,volume=-5.379dB,alimiter=limit=.793:attack=4:release=72:level=disabled:latency=1",
+    "air": [
+      [
+        0,
+        0.4
+      ],
+      [
+        0.655,
+        0.162
+      ],
+      [
+        1.21,
+        0.2
+      ],
+      [
+        1.54,
+        0.29
+      ]
+    ],
+    "parts": [
+      {
+        "k": "lh2",
+        "reading": "……返事、した？",
+        "from": 0.31,
+        "to": 1.98,
+        "start": 0.034,
+        "finish": 1.7401,
+        "gain": [
+          [
+            0,
+            0
+          ],
+          [
+            0.64,
+            0
+          ],
+          [
+            1,
+            -3.4
+          ]
+        ],
+        "playbackCurve": [
+          [
+            0,
+            0.987
+          ],
+          [
+            0.47,
+            0.99
+          ],
+          [
+            0.86,
+            0.963
+          ],
+          [
+            1,
+            0.945
+          ]
+        ],
+        "role": "aoi",
+        "speaker": 1937616896,
+        "speed": 0.973,
+        "expression": 0.822,
+        "pace": 0.931
+      }
+    ]
+  },
+  {
+    "name": "window/yes-its-me",
+    "sha256": "242acaf06b5b5c1c909bf3549814990f335461fba9d2a39b8f4d79dfb8fa6408",
+    "seconds": 2.6855,
+    "role": "hina",
+    "speaker": 888753761,
+    "reading": "うん。はい、ひなですって。",
+    "speed": 0.993,
+    "expression": 1.16,
+    "pace": 0.955,
+    "filter": "highpass=f=93,equalizer=f=263:t=q:w=1:g=1.04,equalizer=f=4100:t=q:w=.95:g=-1.25,lowpass=f=13450,volume=-0.439dB,alimiter=limit=.793:attack=4:release=72:level=disabled:latency=1",
+    "parts": [
+      {
+        "k": "ar3",
+        "reading": "うんっ。はい、ひなですって。",
+        "from": 0.055,
+        "to": 2.643,
+        "start": 0.014,
+        "finish": 2.6575,
+        "gain": [
+          [
+            0,
+            0
+          ],
+          [
+            0.64,
+            0
+          ],
+          [
+            1,
+            -3.4
+          ]
+        ],
+        "playbackCurve": 0.979,
+        "role": "hina",
+        "speaker": 888753761,
+        "speed": 0.993,
+        "expression": 1.16,
+        "pace": 0.955
+      }
+    ]
+  },
+  {
+    "name": "window/as-often",
+    "sha256": "d94fbca7abe0e4843c341377508df9911412df268f51cf7070b590c71193da01",
+    "seconds": 3.6003,
+    "role": "hina",
+    "speaker": 888753763,
+    "reading": "またよんでよ。なんかいでも、へんじするから。",
+    "speed": 1.076,
+    "expression": 0.935,
+    "pace": 0.95,
+    "filter": "highpass=f=93,equalizer=f=263:t=q:w=1:g=1.04,equalizer=f=4100:t=q:w=.95:g=-1.25,lowpass=f=13450,volume=-2.825dB,alimiter=limit=.793:attack=4:release=72:level=disabled:latency=1",
+    "air": [
+      [
+        0,
+        0.156
+      ],
+      [
+        0.73,
+        0.076
+      ],
+      [
+        1.43,
+        0.14
+      ],
+      [
+        2.423,
+        0.262
+      ],
+      [
+        3.239,
+        0.481
+      ],
+      [
+        3.465,
+        0.57
+      ]
+    ],
+    "parts": [
+      {
+        "k": "lh4",
+        "reading": "また呼んでよ。何回でも、返事するから。",
+        "from": 0.07,
+        "to": 3.528,
+        "start": 0.011,
+        "finish": 3.5723,
+        "gain": [
+          [
+            0,
+            0
+          ],
+          [
+            0.64,
+            0
+          ],
+          [
+            1,
+            -3.4
+          ]
+        ],
+        "playbackCurve": 0.971,
+        "role": "hina",
+        "speaker": 888753763,
+        "speed": 1.076,
+        "expression": 0.935,
+        "pace": 0.95
+      }
+    ]
+  },
+  {
+    "name": "window/count-them",
+    "sha256": "3001d9124f63360649623191239d326c48d9fea82bb43e791e1ac35fa2a118f8",
+    "seconds": 2.6949,
+    "role": "ryo",
+    "speaker": 1368642336,
+    "reading": "いち、に、さん、よん、あれ？",
+    "speed": 1.002,
+    "expression": 1.21,
+    "pace": 1.05,
+    "filter": "highpass=f=93,equalizer=f=263:t=q:w=1:g=1.04,equalizer=f=4100:t=q:w=.95:g=-1.25,lowpass=f=13450,volume=-1.943dB,alimiter=limit=.793:attack=4:release=72:level=disabled:latency=1",
+    "parts": [
+      {
+        "k": "lr1",
+        "reading": "一、二、三、四。あれ？",
+        "from": 0.015,
+        "to": 2.474,
+        "start": 0.062,
+        "finish": 2.6669,
+        "gain": [
+          [
+            0,
+            0
+          ],
+          [
+            0.64,
+            0
+          ],
+          [
+            1,
+            -3.4
+          ]
+        ],
+        "playbackCurve": 0.944,
+        "role": "ryo",
+        "speaker": 1368642336,
+        "speed": 1.002,
+        "expression": 1.21,
+        "pace": 1.05
+      }
+    ]
+  },
+  {
+    "name": "window/most-noisy",
+    "sha256": "458f550cd8525a022f8e6f38f04d43ac50d4252aeff2ef60e1c8b498367435d9",
+    "seconds": 2.2544,
+    "role": "aoi",
+    "speaker": 1937616896,
+    "reading": "いちばん、うるさいの、わすれてる。",
+    "speed": 1.131,
+    "expression": 0.97,
+    "pace": 1.024,
+    "filter": "highpass=f=93,equalizer=f=263:t=q:w=1:g=1.04,equalizer=f=4100:t=q:w=.95:g=-1.25,lowpass=f=13450,volume=-0.166dB,alimiter=limit=.793:attack=4:release=72:level=disabled:latency=1",
+    "parts": [
+      {
+        "k": "ar6",
+        "reading": "いちばん、うるさいの忘れてる。",
+        "from": 0.057,
+        "to": 0.846,
+        "start": 0.027,
+        "finish": 0.816,
+        "gain": -1.35,
+        "playbackCurve": 1,
+        "role": "aoi",
+        "speaker": 1937616896,
+        "speed": 1.131,
+        "expression": 0.97,
+        "pace": 1.024
+      },
+      {
+        "k": "ar6",
+        "reading": "いちばん、うるさいの忘れてる。",
+        "from": 0.959,
+        "to": 2.387,
+        "start": 0.856,
+        "finish": 2.2264,
+        "gain": [
+          [
+            0,
+            0
+          ],
+          [
+            0.64,
+            0
+          ],
+          [
+            1,
+            -3.4
+          ]
+        ],
+        "playbackCurve": 1.042,
+        "role": "aoi",
+        "speaker": 1937616896,
+        "speed": 1.131,
+        "expression": 0.97,
+        "pace": 1.024
+      }
+    ]
+  },
+  {
+    "name": "window/me",
+    "sha256": "dd574653d483e09e3b56cdc088121afc4cef1fe608112aa49045d1374862c94c",
+    "seconds": 3.201,
+    "role": "ryo",
+    "speaker": 1368642336,
+    "reading": "おれか、ご。よし、やどだ。",
+    "speed": 1.112,
+    "expression": 1.052,
+    "pace": 1.06,
+    "filter": "highpass=f=93,equalizer=f=263:t=q:w=1:g=1.04,equalizer=f=4100:t=q:w=.95:g=-1.25,lowpass=f=13450,volume=1.441dB,alimiter=limit=.793:attack=4:release=72:level=disabled:latency=1",
+    "parts": [
+      {
+        "k": "lr3",
+        "reading": "俺か。ご。……よし、宿だ。",
+        "from": 0.013,
+        "to": 3.153,
+        "start": 0.061,
+        "finish": 3.173,
+        "gain": [
+          [
+            0,
+            0
+          ],
+          [
+            0.64,
+            0
+          ],
+          [
+            1,
+            -3.4
+          ]
+        ],
+        "playbackCurve": 1.009,
+        "role": "ryo",
+        "speaker": 1368642336,
+        "speed": 1.112,
+        "expression": 1.052,
+        "pace": 1.06
+      }
+    ]
+  },
+  {
+    "name": "window/not-like-that",
+    "sha256": "fdbe8f95432ab3ad2298abb4378e32a113e27105f0efb11ed39f6e9bff57728c",
+    "seconds": 2.777,
+    "role": "ren",
+    "speaker": 2029042369,
+    "reading": "たん、たん、たん。ちがうんだよな。",
+    "speed": 1.121,
+    "expression": 0.902,
+    "pace": 0.938,
+    "filter": "highpass=f=93,equalizer=f=263:t=q:w=1:g=1.04,equalizer=f=4100:t=q:w=.95:g=-1.25,lowpass=f=13450,volume=-0.384dB,alimiter=limit=.793:attack=4:release=72:level=disabled:latency=1",
+    "parts": [
+      {
+        "k": "lg1",
+        "reading": "たん、たん、たん。……違うんだよなぁ。",
+        "from": 0.112,
+        "to": 1.301,
+        "start": 0.027,
+        "finish": 1.2427,
+        "gain": 0,
+        "playbackCurve": 0.978,
+        "role": "ren",
+        "speaker": 2029042369,
+        "speed": 1.121,
+        "expression": 0.902,
+        "pace": 0.938
+      },
+      {
+        "k": "lg1",
+        "reading": "たん、たん、たん。……違うんだよなぁ。",
+        "from": 1.304,
+        "to": 2.474,
+        "start": 1.5537,
+        "finish": 2.749,
+        "gain": [
+          [
+            0,
+            0
+          ],
+          [
+            0.64,
+            0
+          ],
+          [
+            1,
+            -3.4
+          ]
+        ],
+        "playbackCurve": [
+          [
+            0,
+            0.987
+          ],
+          [
+            0.47,
+            0.99
+          ],
+          [
+            0.86,
+            0.963
+          ],
+          [
+            1,
+            0.945
+          ]
+        ],
+        "role": "ren",
+        "speaker": 2029042369,
+        "speed": 1.121,
+        "expression": 0.902,
+        "pace": 0.938
+      }
+    ]
+  },
+  {
+    "name": "window/which-verse",
+    "sha256": "a51f44e16d281394c21acfc54a7e8f517a49b1eddf4880ae7ded2f8c8f77a8a2",
+    "seconds": 2.1088,
+    "role": "aoi",
+    "speaker": 1937616896,
+    "reading": "なあ、つづき、しってるの？",
+    "speed": 1.08,
+    "expression": 0.92,
+    "pace": 0.987,
+    "filter": "highpass=f=93,equalizer=f=263:t=q:w=1:g=1.04,equalizer=f=4100:t=q:w=.95:g=-1.25,lowpass=f=13450,volume=-2.423dB,alimiter=limit=.793:attack=4:release=72:level=disabled:latency=1",
+    "parts": [
+      {
+        "k": "lg2",
+        "reading": "なあ、続き、知ってるの？",
+        "from": 0.122,
+        "to": 0.671,
+        "start": 0.015,
+        "finish": 0.564,
+        "gain": -1,
+        "playbackCurve": 1,
+        "role": "aoi",
+        "speaker": 1937616896,
+        "speed": 1.08,
+        "expression": 0.92,
+        "pace": 0.987
+      },
+      {
+        "k": "lg2",
+        "reading": "なあ、続き、知ってるの？",
+        "from": 0.804,
+        "to": 2.323,
+        "start": 0.616,
+        "finish": 2.0808,
+        "gain": [
+          [
+            0,
+            0
+          ],
+          [
+            0.64,
+            0
+          ],
+          [
+            1,
+            -3.4
+          ]
+        ],
+        "playbackCurve": 1.037,
+        "role": "aoi",
+        "speaker": 1937616896,
+        "speed": 1.08,
+        "expression": 0.92,
+        "pace": 0.987
+      }
+    ]
+  },
+  {
+    "name": "window/before-here",
+    "sha256": "b3af53f8ed9fcb2b6224384aaa3d31d194403a95b5c4e5f76415c8dd8e7c5a79",
+    "seconds": 2.7598,
+    "role": "ren",
+    "speaker": 2029042369,
+    "reading": "うん、いや。どこできいたんだろう。",
+    "speed": 1.071,
+    "expression": 0.853,
+    "pace": 0.925,
+    "filter": "highpass=f=93,equalizer=f=263:t=q:w=1:g=1.04,equalizer=f=4100:t=q:w=.95:g=-1.25,lowpass=f=13450,volume=-1.283dB,alimiter=limit=.793:attack=4:release=72:level=disabled:latency=1",
+    "air": [
+      [
+        0,
+        0.05
+      ],
+      [
+        1.08,
+        0.14
+      ],
+      [
+        2.25,
+        0.33
+      ]
+    ],
+    "parts": [
+      {
+        "k": "lg3",
+        "reading": "うん。……いや。どこで、聞いたんだろう。",
+        "from": 0.07,
+        "to": 2.668,
+        "start": 0.017,
+        "finish": 2.7317,
+        "gain": [
+          [
+            0,
+            0
+          ],
+          [
+            0.64,
+            0
+          ],
+          [
+            1,
+            -3.4
+          ]
+        ],
+        "playbackCurve": 0.957,
+        "role": "ren",
+        "speaker": 2029042369,
+        "speed": 1.071,
+        "expression": 0.853,
+        "pace": 0.925
+      }
+    ]
+  },
+  {
+    "name": "window/all-in",
+    "sha256": "85a3472c0e638e95f39675a22367df38375643ec1a7987116e53d9b0ba7c0ef2",
+    "seconds": 3.3153,
+    "role": "shiori",
+    "speaker": 1325133120,
+    "reading": "あ、ここ、ごにんでしゃしんとりたい。",
+    "speed": 1.083,
+    "expression": 1.039,
+    "pace": 0.972,
+    "filter": "highpass=f=93,equalizer=f=263:t=q:w=1:g=1.04,equalizer=f=4100:t=q:w=.95:g=-1.25,lowpass=f=13450,volume=-3.933dB,alimiter=limit=.793:attack=4:release=72:level=disabled:latency=1",
+    "parts": [
+      {
+        "k": "ls1",
+        "reading": "あ、ここ。五人で写真、撮りたい。",
+        "from": 0.015,
+        "to": 3.327,
+        "start": 0.021,
+        "finish": 3.2873,
+        "gain": [
+          [
+            0,
+            0
+          ],
+          [
+            0.64,
+            0
+          ],
+          [
+            1,
+            -3.4
+          ]
+        ],
+        "playbackCurve": 1.014,
+        "role": "shiori",
+        "speaker": 1325133120,
+        "speed": 1.083,
+        "expression": 1.039,
+        "pace": 0.972
+      }
+    ]
+  },
+  {
+    "name": "window/not-behind",
+    "sha256": "3d76b38b0e8627f732a1aaf3eb5350e47e40a4512956471527c4995a352ef33a",
+    "seconds": 2.1533,
+    "role": "aoi",
+    "speaker": 1937616896,
+    "reading": "しおりも、はいってよ。",
+    "speed": 1.03,
+    "expression": 1.021,
+    "pace": 1.01,
+    "filter": "highpass=f=93,equalizer=f=263:t=q:w=1:g=1.04,equalizer=f=4100:t=q:w=.95:g=-1.25,lowpass=f=13450,volume=0.767dB,alimiter=limit=.793:attack=4:release=72:level=disabled:latency=1",
+    "parts": [
+      {
+        "k": "ar9",
+        "reading": "しおりも、入ってよ。",
+        "from": 0.035,
+        "to": 2.109,
+        "start": 0.024,
+        "finish": 2.1253,
+        "gain": [
+          [
+            0,
+            0
+          ],
+          [
+            0.64,
+            0
+          ],
+          [
+            1,
+            -3.4
+          ]
+        ],
+        "playbackCurve": 0.987,
+        "role": "aoi",
+        "speaker": 1937616896,
+        "speed": 1.03,
+        "expression": 1.021,
+        "pace": 1.01
+      }
+    ]
+  },
+  {
+    "name": "window/timer",
+    "sha256": "6fe6709d65a4b36557f334b48e796e138e5954a35724c0e9d85c3ebeb4f53b99",
+    "seconds": 3.1148,
+    "role": "shiori",
+    "speaker": 1325133120,
+    "reading": "あ、タイマー。タイマーつかう。",
+    "speed": 1.095,
+    "expression": 1.14,
+    "pace": 1.05,
+    "filter": "highpass=f=93,equalizer=f=263:t=q:w=1:g=1.04,equalizer=f=4100:t=q:w=.95:g=-1.25,lowpass=f=13450,volume=-2.393dB,alimiter=limit=.793:attack=4:release=72:level=disabled:latency=1",
+    "parts": [
+      {
+        "k": "ls3",
+        "reading": "はっ。……タイマー。タイマー使う。",
+        "from": 0.017,
+        "to": 3.043,
+        "start": 0.024,
+        "finish": 3.0867,
+        "gain": [
+          [
+            0,
+            0
+          ],
+          [
+            0.64,
+            0
+          ],
+          [
+            1,
+            -3.4
+          ]
+        ],
+        "playbackCurve": 0.988,
+        "role": "shiori",
+        "speaker": 1325133120,
+        "speed": 1.095,
+        "expression": 1.14,
+        "pace": 1.05
+      }
+    ]
+  },
+  {
+    "name": "window/sign-in",
+    "sha256": "3621664f2579b7241a65d1758e21c1d20a306d2c64e51e315d17d1dbac4faa66",
+    "seconds": 4.4105,
+    "role": "father",
+    "speaker": 1310138977,
+    "reading": "いらっしゃい。このやどちょうに、おなまえとにんずうをおねがいします。",
+    "speed": 0.989,
+    "expression": 1.07,
+    "pace": 0.977,
+    "filter": "highpass=f=81,equalizer=f=250:t=q:w=1.15:g=1.3,equalizer=f=3220:t=q:w=1.1:g=-1.3,lowpass=f=14400,volume=-3.298dB,alimiter=limit=.793:attack=4:release=72:level=disabled:latency=1",
+    "parts": [
+      {
+        "k": "pa1",
+        "reading": "いらっしゃい。",
+        "from": 0.01,
+        "to": 0.876,
+        "start": 0.007,
+        "finish": 0.91,
+        "gain": 0,
+        "playbackCurve": 0.959,
+        "role": "father",
+        "speaker": 1310138977,
+        "speed": 0.989,
+        "expression": 1.07,
+        "pace": 0.977
+      },
+      {
+        "k": "pg",
+        "reading": "この宿帳に、お名前と、人数をお願いします。",
+        "from": 0.068,
+        "to": 3.065,
+        "start": 1.28,
+        "finish": 4.3825,
+        "gain": [
+          [
+            0,
+            0
+          ],
+          [
+            0.687,
+            -0.18
+          ],
+          [
+            1,
+            -3.6
+          ]
+        ],
+        "playbackCurve": 0.966,
+        "role": "father",
+        "speaker": 1310138978,
+        "speed": 1.102,
+        "expression": 1.017,
+        "pace": 1.046
+      }
+    ]
+  },
+  {
+    "name": "window/five",
+    "sha256": "b2b6eacc105e56eeb70967cb13460a821cc6f01a26deb82e40b4fafc3b690467",
+    "seconds": 4.2204,
+    "role": "aoi",
+    "speaker": 1937616896,
+    "reading": "ごにん、と。あ、ゆうはんまで、さんぽしてもいいですか？",
+    "speed": 1.011,
+    "expression": 1.091,
+    "pace": 0.97,
+    "filter": "highpass=f=81,equalizer=f=250:t=q:w=1.15:g=1.3,equalizer=f=3220:t=q:w=1.1:g=-1.3,lowpass=f=14400,volume=-4.220dB,alimiter=limit=.793:attack=4:release=72:level=disabled:latency=1",
+    "air": [
+      [
+        0,
+        0.236
+      ],
+      [
+        1.07,
+        0.252
+      ],
+      [
+        1.63,
+        0.079
+      ],
+      [
+        3.1,
+        0.12
+      ]
+    ],
+    "parts": [
+      {
+        "k": "d3",
+        "reading": "ごにん、と。",
+        "from": 0.122,
+        "to": 1.364,
+        "start": 0.012,
+        "finish": 1.2858,
+        "gain": [
+          [
+            0,
+            0.4
+          ],
+          [
+            0.4,
+            0
+          ],
+          [
+            0.88,
+            -1.1
+          ],
+          [
+            1,
+            -4
+          ]
+        ],
+        "playbackCurve": 0.975,
+        "role": "aoi",
+        "speaker": 1937616896,
+        "speed": 1.011,
+        "expression": 1.091,
+        "pace": 0.97
+      },
+      {
+        "k": "d2b",
+        "reading": "あ、夕飯まで、散歩してもいいですか？",
+        "from": 0.041,
+        "to": 0.48,
+        "start": 1.4158,
+        "finish": 1.8548,
+        "gain": 0,
+        "playbackCurve": 1,
+        "role": "aoi",
+        "speaker": 1937616896,
+        "speed": 1.158,
+        "expression": 1.041,
+        "pace": 1.046
+      },
+      {
+        "k": "d2b",
+        "reading": "あ、夕飯まで、散歩してもいいですか？",
+        "from": 0.64,
+        "to": 2.91,
+        "start": 1.9178,
+        "finish": 4.1924,
+        "gain": [
+          [
+            0,
+            0
+          ],
+          [
+            0.687,
+            -0.18
+          ],
+          [
+            1,
+            -3.6
+          ]
+        ],
+        "playbackCurve": 0.998,
+        "role": "aoi",
+        "speaker": 1937616896,
+        "speed": 1.158,
+        "expression": 1.041,
+        "pace": 1.046
+      }
+    ]
+  },
+  {
+    "name": "window/back-by-five",
+    "sha256": "0a62d0e08b4be08a117a5e6ad5d762b2f8dd60bbf2f135e0e3ca0c94b0054c4b",
+    "seconds": 6.0448,
+    "role": "father",
+    "speaker": 1310138978,
+    "reading": "ええ。ただ、たてふだがみえたら、そこでひきかえして。ひぐれまでに、おもどりを。",
+    "speed": 1.012,
+    "expression": 0.948,
+    "pace": 1.033,
+    "filter": "highpass=f=81,equalizer=f=250:t=q:w=1.15:g=1.3,equalizer=f=3220:t=q:w=1.1:g=-1.3,lowpass=f=14400,volume=-3.535dB,alimiter=limit=.793:attack=4:release=72:level=disabled:latency=1",
+    "parts": [
+      {
+        "k": "pc",
+        "reading": "ええ。ただ、立て札が見えたら、そこで引き返して。",
+        "from": 0.083,
+        "to": 3.595,
+        "start": 0.017,
+        "finish": 3.597,
+        "gain": [
+          [
+            0,
+            0
+          ],
+          [
+            0.687,
+            -0.18
+          ],
+          [
+            1,
+            -3.6
+          ]
+        ],
+        "playbackCurve": [
+          [
+            0,
+            1
+          ],
+          [
+            0.475,
+            0.991
+          ],
+          [
+            0.88,
+            0.96
+          ],
+          [
+            1,
+            0.93
+          ]
+        ],
+        "role": "father",
+        "speaker": 1310138978,
+        "speed": 1.012,
+        "expression": 0.948,
+        "pace": 1.033
+      },
+      {
+        "k": "pa7",
+        "reading": "日暮れまでに、お戻りを。",
+        "from": 0.07,
+        "to": 1.838,
+        "start": 4.14,
+        "finish": 6.0168,
+        "gain": [
+          [
+            0,
+            0
+          ],
+          [
+            0.687,
+            -0.18
+          ],
+          [
+            1,
+            -3.6
+          ]
+        ],
+        "playbackCurve": 0.942,
+        "role": "father",
+        "speaker": 1310138978,
+        "speed": 1.11,
+        "expression": 1,
+        "pace": 0.99
+      }
+    ]
+  },
+  {
+    "name": "window/large-five",
+    "sha256": "3ddfda6f38942b4b04891aac3f511137ce403315155342decf9da88c3164385a",
+    "seconds": 3.2462,
+    "role": "shiori",
+    "speaker": 1325133120,
+    "reading": "ふふ、あおい、ごのじだけ、おおきい。",
+    "speed": 1.132,
+    "expression": 1.127,
+    "pace": 1.025,
+    "filter": "highpass=f=81,equalizer=f=250:t=q:w=1.15:g=1.3,equalizer=f=3220:t=q:w=1.1:g=-1.3,lowpass=f=14400,volume=-2.992dB,alimiter=limit=.793:attack=4:release=72:level=disabled:latency=1",
+    "air": [
+      [
+        0,
+        0.146
+      ],
+      [
+        0.37,
+        0.236
+      ],
+      [
+        1.487,
+        0.078
+      ],
+      [
+        2.293,
+        0.133
+      ],
+      [
+        3.11,
+        0.389
+      ]
+    ],
+    "parts": [
+      {
+        "k": "ps2",
+        "reading": "ふふっ、あおい、五の字だけ、大きい。",
+        "from": 0.01,
+        "to": 0.868,
+        "start": 0.013,
+        "finish": 0.871,
+        "gain": 1.15,
+        "playbackCurve": 1,
+        "role": "shiori",
+        "speaker": 1325133120,
+        "speed": 1.132,
+        "expression": 1.127,
+        "pace": 1.025
+      },
+      {
+        "k": "ps2",
+        "reading": "ふふっ、あおい、五の字だけ、大きい。",
+        "from": 0.953,
+        "to": 3.302,
+        "start": 0.913,
+        "finish": 3.2182,
+        "gain": [
+          [
+            0,
+            0.4
+          ],
+          [
+            0.4,
+            0
+          ],
+          [
+            0.88,
+            -1.1
+          ],
+          [
+            1,
+            -4
+          ]
+        ],
+        "playbackCurve": 1.019,
+        "role": "shiori",
+        "speaker": 1325133120,
+        "speed": 1.132,
+        "expression": 1.127,
+        "pace": 1.025
+      }
+    ]
+  },
+  {
+    "name": "window/upstairs",
+    "sha256": "2c50d59a283c2bacb818059f7f3273cc6d2128b8b421f03d1bd97ae5df34925c",
+    "seconds": 2.9574,
+    "role": "father",
+    "speaker": 1310138977,
+    "reading": "にかいですよ。かいだん、きゅうですからね。",
+    "speed": 1.048,
+    "expression": 1.012,
+    "pace": 1,
+    "filter": "highpass=f=81,equalizer=f=250:t=q:w=1.15:g=1.3,equalizer=f=3220:t=q:w=1.1:g=-1.3,lowpass=f=14400,volume=-3.306dB,alimiter=limit=.793:attack=4:release=72:level=disabled:latency=1",
+    "parts": [
+      {
+        "k": "pa5",
+        "reading": "二階ですよ。階段、急ですからね。",
+        "from": 0.068,
+        "to": 2.835,
+        "start": 0.065,
+        "finish": 2.9294,
+        "gain": [
+          [
+            0,
+            0
+          ],
+          [
+            0.687,
+            -0.18
+          ],
+          [
+            1,
+            -3.6
+          ]
+        ],
+        "playbackCurve": 0.966,
+        "role": "father",
+        "speaker": 1310138977,
+        "speed": 1.048,
+        "expression": 1.012,
+        "pace": 1
+      }
+    ]
+  },
+  {
+    "name": "window/collapse",
+    "sha256": "06cc9b61e3b6d49f06dd37f7f595c2eafe55252c40358f01933df97ea2f4c080",
+    "seconds": 2.7249,
+    "role": "aoi",
+    "speaker": 1937616896,
+    "reading": "はあ。もう、ここでねたい。",
+    "speed": 0.95,
+    "expression": 0.936,
+    "pace": 0.933,
+    "filter": "highpass=f=81,equalizer=f=250:t=q:w=1.15:g=1.3,equalizer=f=3220:t=q:w=1.1:g=-1.3,lowpass=f=14400,volume=-1.757dB,alimiter=limit=.793:attack=4:release=72:level=disabled:latency=1",
+    "air": [
+      [
+        0,
+        0.24
+      ],
+      [
+        0.45,
+        0.47
+      ],
+      [
+        1.27,
+        0.137
+      ],
+      [
+        2.37,
+        0.41
+      ]
+    ],
+    "parts": [
+      {
+        "k": "gs1",
+        "reading": "はあ。もう、ここで寝たい。",
+        "from": 0.073,
+        "to": 2.7,
+        "start": 0.019,
+        "finish": 2.6968,
+        "gain": [
+          [
+            0,
+            0
+          ],
+          [
+            0.687,
+            -0.18
+          ],
+          [
+            1,
+            -3.6
+          ]
+        ],
+        "playbackCurve": [
+          [
+            0,
+            1
+          ],
+          [
+            0.475,
+            0.991
+          ],
+          [
+            0.88,
+            0.96
+          ],
+          [
+            1,
+            0.93
+          ]
+        ],
+        "role": "aoi",
+        "speaker": 1937616896,
+        "speed": 0.95,
+        "expression": 0.936,
+        "pace": 0.933
+      }
+    ]
+  },
+  {
+    "name": "window/holiday",
+    "sha256": "cba9d3333453963d81b807b2ee732cc7e83d01466b48b59c7cae5bd926d58525",
+    "seconds": 4.4651,
+    "role": "hina",
+    "speaker": 888753764,
+    "reading": "だめ。あおい、がっこういこ。なつやすみの、だれもいないとこ。",
+    "speed": 1.074,
+    "expression": 1.17,
+    "pace": 1.09,
+    "filter": "highpass=f=81,equalizer=f=250:t=q:w=1.15:g=1.3,equalizer=f=3220:t=q:w=1.1:g=-1.3,lowpass=f=14400,volume=-3.402dB,alimiter=limit=.793:attack=4:release=72:level=disabled:latency=1",
+    "parts": [
+      {
+        "k": "gs2",
+        "reading": "だーめ。ね、あおい、学校行こ？",
+        "from": 0.065,
+        "to": 0.86,
+        "start": 0.01,
+        "finish": 0.805,
+        "gain": -0.72,
+        "playbackCurve": 1,
+        "role": "hina",
+        "speaker": 888753764,
+        "speed": 1.074,
+        "expression": 1.17,
+        "pace": 1.09
+      },
+      {
+        "k": "gs2",
+        "reading": "だーめ。ね、あおい、学校行こ？",
+        "from": 1.599,
+        "to": 3.035,
+        "start": 0.839,
+        "finish": 2.2211,
+        "gain": [
+          [
+            0,
+            0
+          ],
+          [
+            0.687,
+            -0.18
+          ],
+          [
+            1,
+            -3.6
+          ]
+        ],
+        "playbackCurve": 1.039,
+        "role": "hina",
+        "speaker": 888753764,
+        "speed": 1.074,
+        "expression": 1.17,
+        "pace": 1.09
+      },
+      {
+        "k": "gs3",
+        "reading": "夏休みの、誰もいないとこ。",
+        "from": 0.08,
+        "to": 1.144,
+        "start": 2.2281,
+        "finish": 3.2318,
+        "gain": 0,
+        "playbackCurve": 1.06,
+        "role": "hina",
+        "speaker": 888753761,
+        "speed": 1.13,
+        "expression": 1.11,
+        "pace": 1.023
+      },
+      {
+        "k": "gs3",
+        "reading": "夏休みの、誰もいないとこ。",
+        "from": 1.22,
+        "to": 2.495,
+        "start": 3.2488,
+        "finish": 4.4371,
+        "gain": [
+          [
+            0,
+            0.4
+          ],
+          [
+            0.4,
+            0
+          ],
+          [
+            0.88,
+            -1.1
+          ],
+          [
+            1,
+            -4
+          ]
+        ],
+        "playbackCurve": 1.073,
+        "role": "hina",
+        "speaker": 888753761,
+        "speed": 1.13,
+        "expression": 1.11,
+        "pace": 1.023
+      }
+    ]
+  },
+  {
+    "name": "window/road",
+    "sha256": "08b30c4833012b1402e1a95e0e0ad8e908b2150fd13c3447eb982892eb3bba86",
+    "seconds": 4.7718,
+    "role": "ryo",
+    "speaker": 1368642336,
+    "reading": "おれはひがし。はたけのむこう、みちがきえてたろ。あれ、きになる。",
+    "speed": 1.108,
+    "expression": 1.035,
+    "pace": 0.98,
+    "filter": "highpass=f=81,equalizer=f=250:t=q:w=1.15:g=1.3,equalizer=f=3220:t=q:w=1.1:g=-1.3,lowpass=f=14400,volume=0.091dB,alimiter=limit=.793:attack=4:release=72:level=disabled:latency=1",
+    "parts": [
+      {
+        "k": "gs4",
+        "reading": "俺は東。畑の向こう、道が消えてたろ。",
+        "from": 0,
+        "to": 0.984,
+        "start": 0.012,
+        "finish": 0.996,
+        "gain": -0.55,
+        "playbackCurve": 1,
+        "role": "ryo",
+        "speaker": 1368642336,
+        "speed": 1.108,
+        "expression": 1.035,
+        "pace": 0.98
+      },
+      {
+        "k": "gs4",
+        "reading": "俺は東。畑の向こう、道が消えてたろ。",
+        "from": 1.313,
+        "to": 3.48,
+        "start": 1.027,
+        "finish": 3.1662,
+        "gain": [
+          [
+            0,
+            0
+          ],
+          [
+            0.687,
+            -0.18
+          ],
+          [
+            1,
+            -3.6
+          ]
+        ],
+        "playbackCurve": 1.013,
+        "role": "ryo",
+        "speaker": 1368642336,
+        "speed": 1.108,
+        "expression": 1.035,
+        "pace": 0.98
+      },
+      {
+        "k": "gs5",
+        "reading": "あれ、気になる。",
+        "from": 0.012,
+        "to": 1.563,
+        "start": 3.2232,
+        "finish": 4.7437,
+        "gain": [
+          [
+            0,
+            0.4
+          ],
+          [
+            0.4,
+            0
+          ],
+          [
+            0.88,
+            -1.1
+          ],
+          [
+            1,
+            -4
+          ]
+        ],
+        "playbackCurve": 1.02,
+        "role": "ryo",
+        "speaker": 1368642336,
+        "speed": 1.018,
+        "expression": 1.065,
+        "pace": 0.97
+      }
+    ]
+  },
+  {
+    "name": "window/ask-her",
+    "sha256": "488be16435af50a007622274256187eef9c9eb10ce912d4082f3e95c828eb2ae",
+    "seconds": 4.0936,
+    "role": "shiori",
+    "speaker": 1325133120,
+    "reading": "わたし、むらのひとに、あのうた、うたってもらいたい。",
+    "speed": 1.085,
+    "expression": 1.027,
+    "pace": 1.02,
+    "filter": "highpass=f=81,equalizer=f=250:t=q:w=1.15:g=1.3,equalizer=f=3220:t=q:w=1.1:g=-1.3,lowpass=f=14400,volume=-3.039dB,alimiter=limit=.793:attack=4:release=72:level=disabled:latency=1",
+    "parts": [
+      {
+        "k": "gs6",
+        "reading": "わたし、村の人に、あの歌、歌ってもらいたい。",
+        "from": 0,
+        "to": 0.831,
+        "start": 0.018,
+        "finish": 0.849,
+        "gain": 0.107,
+        "playbackCurve": 1,
+        "role": "shiori",
+        "speaker": 1325133120,
+        "speed": 1.085,
+        "expression": 1.027,
+        "pace": 1.02
+      },
+      {
+        "k": "gs6",
+        "reading": "わたし、村の人に、あの歌、歌ってもらいたい。",
+        "from": 0.95,
+        "to": 1.978,
+        "start": 0.901,
+        "finish": 1.929,
+        "gain": 0,
+        "playbackCurve": 1,
+        "role": "shiori",
+        "speaker": 1325133120,
+        "speed": 1.085,
+        "expression": 1.027,
+        "pace": 1.02
+      },
+      {
+        "k": "gs6",
+        "reading": "わたし、村の人に、あの歌、歌ってもらいたい。",
+        "from": 2.189,
+        "to": 4.357,
+        "start": 1.985,
+        "finish": 4.0656,
+        "gain": [
+          [
+            0,
+            0
+          ],
+          [
+            0.687,
+            -0.18
+          ],
+          [
+            1,
+            -3.6
+          ]
+        ],
+        "playbackCurve": 1.042,
+        "role": "shiori",
+        "speaker": 1325133120,
+        "speed": 1.085,
+        "expression": 1.027,
+        "pace": 1.02
+      }
+    ]
+  },
+  {
+    "name": "window/your-day",
+    "sha256": "dab5c1fb7b47118ad9c2062f2dd4d58a87b2cfd49a01345cedf016eaadc81b84",
+    "seconds": 3.2881,
+    "role": "ren",
+    "speaker": 2029042368,
+    "reading": "あ、じゃあいっしょにいこうよ。あおいは、どうする？",
+    "speed": 1.016,
+    "expression": 1.01,
+    "pace": 1.013,
+    "filter": "highpass=f=81,equalizer=f=250:t=q:w=1.15:g=1.3,equalizer=f=3220:t=q:w=1.1:g=-1.3,lowpass=f=14400,volume=-3.795dB,alimiter=limit=.793:attack=4:release=72:level=disabled:latency=1",
+    "parts": [
+      {
+        "k": "gb",
+        "reading": "あ、じゃあ一緒に行こうよ。あおいはどうする？",
+        "from": 0.121,
+        "to": 1.738,
+        "start": 0.007,
+        "finish": 1.6587,
+        "gain": -1,
+        "playbackCurve": 0.979,
+        "role": "ren",
+        "speaker": 2029042368,
+        "speed": 1.016,
+        "expression": 1.01,
+        "pace": 1.013
+      },
+      {
+        "k": "gc",
+        "reading": "しおり、僕も行く。あおいは、どうする？",
+        "from": 1.429,
+        "to": 2.639,
+        "start": 2.0267,
+        "finish": 3.2601,
+        "gain": [
+          [
+            0,
+            0
+          ],
+          [
+            0.687,
+            -0.18
+          ],
+          [
+            1,
+            -3.6
+          ]
+        ],
+        "playbackCurve": [
+          [
+            0,
+            1
+          ],
+          [
+            0.475,
+            0.991
+          ],
+          [
+            0.88,
+            0.96
+          ],
+          [
+            1,
+            0.93
+          ]
+        ],
+        "role": "ren",
+        "speaker": 2029042369,
+        "speed": 1.012,
+        "expression": 0.988,
+        "pace": 0.91
+      }
+    ]
+  },
+  {
+    "name": "window/next-seat",
+    "sha256": "29bb20bb434ade10627d9feba65e895a647cd748c113bcd46c4cc5a33107e8f2",
+    "seconds": 3.6247,
+    "role": "hina",
+    "speaker": 888753762,
+    "reading": "やった。じゃ、まどがわのせき、あけとくね。",
+    "speed": 1.077,
+    "expression": 1.04,
+    "pace": 0.96,
+    "filter": "highpass=f=81,equalizer=f=250:t=q:w=1.15:g=1.3,equalizer=f=3220:t=q:w=1.1:g=-1.3,lowpass=f=14400,volume=-0.671dB,alimiter=limit=.793:attack=4:release=72:level=disabled:latency=1",
+    "parts": [
+      {
+        "k": "gs8",
+        "reading": "やった。じゃあ、窓側の席、あけとくね。",
+        "from": 0.058,
+        "to": 3.505,
+        "start": 0.021,
+        "finish": 3.5967,
+        "gain": [
+          [
+            0,
+            0.4
+          ],
+          [
+            0.4,
+            0
+          ],
+          [
+            0.88,
+            -1.1
+          ],
+          [
+            1,
+            -4
+          ]
+        ],
+        "playbackCurve": 0.964,
+        "role": "hina",
+        "speaker": 888753762,
+        "speed": 1.077,
+        "expression": 1.04,
+        "pace": 0.96
+      }
+    ]
+  },
+  {
+    "name": "window/meet-down",
+    "sha256": "bfa2e05dfeedb5fbf64dc9e1f45018c193ed29588bbd46fe961a99be6e44eaf0",
+    "seconds": 2.0303,
+    "role": "ryo",
+    "speaker": 1368642336,
+    "reading": "おう。げんかんでな。",
+    "speed": 0.976,
+    "expression": 1.05,
+    "pace": 1.05,
+    "filter": "highpass=f=81,equalizer=f=250:t=q:w=1.15:g=1.3,equalizer=f=3220:t=q:w=1.1:g=-1.3,lowpass=f=14400,volume=-1.020dB,alimiter=limit=.793:attack=4:release=72:level=disabled:latency=1",
+    "parts": [
+      {
+        "k": "gs9",
+        "reading": "おう。玄関でな。",
+        "from": 0.007,
+        "to": 1.933,
+        "start": 0.033,
+        "finish": 2.0023,
+        "gain": [
+          [
+            0,
+            0
+          ],
+          [
+            0.687,
+            -0.18
+          ],
+          [
+            1,
+            -3.6
+          ]
+        ],
+        "playbackCurve": 0.978,
+        "role": "ryo",
+        "speaker": 1368642336,
+        "speed": 0.976,
+        "expression": 1.05,
+        "pace": 1.05
+      }
+    ]
+  },
+  {
+    "name": "window/recorder",
+    "sha256": "435edd0afc4bdf45139731d5adeba605801e219e176c6e5697fa20c57d66338a",
+    "seconds": 3.6282,
+    "role": "shiori",
+    "speaker": 1325133120,
+    "reading": "じゃあ、さんにんで。ろくおん、おねがいね。",
+    "speed": 1.025,
+    "expression": 0.991,
+    "pace": 1.018,
+    "filter": "highpass=f=81,equalizer=f=250:t=q:w=1.15:g=1.3,equalizer=f=3220:t=q:w=1.1:g=-1.3,lowpass=f=14400,volume=-4.070dB,alimiter=limit=.793:attack=4:release=72:level=disabled:latency=1",
+    "parts": [
+      {
+        "k": "p12",
+        "reading": "じゃあ、三人で。録音、お願いね。",
+        "from": 0.008,
+        "to": 3.498,
+        "start": 0.028,
+        "finish": 3.6001,
+        "gain": [
+          [
+            0,
+            0.4
+          ],
+          [
+            0.4,
+            0
+          ],
+          [
+            0.88,
+            -1.1
+          ],
+          [
+            1,
+            -4
+          ]
+        ],
+        "playbackCurve": 0.977,
+        "role": "shiori",
+        "speaker": 1325133120,
+        "speed": 1.025,
+        "expression": 0.991,
+        "pace": 1.018
+      }
+    ]
+  },
+  {
+    "name": "window/turn-left",
+    "sha256": "beef8d36cb00e872b931f6a613a695c2c7444f8748cbe8afb11dff6cbc216058",
+    "seconds": 2.7307,
+    "role": "arrivalChild",
+    "speaker": 1878365376,
+    "reading": "おやどは、ひだり。こっちだよ。",
+    "speed": 1.08,
+    "expression": 1.036,
+    "pace": 1,
+    "filter": "highpass=f=126,equalizer=f=770:t=q:w=1:g=1.14,lowpass=f=7300,volume=-0.884dB,alimiter=limit=.793:attack=4:release=72:level=disabled:latency=1",
+    "parts": [
+      {
+        "k": "sd1",
+        "reading": "おやどは、ひだり。こっちだよ。",
+        "from": 0.154,
+        "to": 2.733,
+        "start": 0.019,
+        "finish": 2.7026,
+        "gain": [
+          [
+            0,
+            0
+          ],
+          [
+            0.72,
+            0
+          ],
+          [
+            1,
+            -3.55
+          ]
+        ],
+        "playbackCurve": 0.961,
+        "role": "arrivalChild",
+        "speaker": 1878365376,
+        "speed": 1.08,
+        "expression": 1.036,
+        "pace": 1
+      }
+    ]
+  },
+  {
+    "name": "window/up-late",
+    "sha256": "d90d80de1303a3190c602456c6d95edb08cdd58cf43079ea9489028b1228557e",
+    "seconds": 2.4451,
+    "role": "aoi",
+    "speaker": 1937616896,
+    "reading": "ありがとう。だれかまってるの？",
+    "speed": 1.125,
+    "expression": 0.92,
+    "pace": 1,
+    "filter": "highpass=f=93,equalizer=f=263:t=q:w=1:g=1.04,equalizer=f=4100:t=q:w=.95:g=-1.25,lowpass=f=13450,volume=-2.411dB,alimiter=limit=.793:attack=4:release=72:level=disabled:latency=1",
+    "parts": [
+      {
+        "k": "la11",
+        "reading": "ありがと。だれかまってるの？",
+        "from": 0.067,
+        "to": 2.385,
+        "start": 0.01,
+        "finish": 2.417,
+        "gain": [
+          [
+            0,
+            0
+          ],
+          [
+            0.72,
+            0
+          ],
+          [
+            1,
+            -3.55
+          ]
+        ],
+        "playbackCurve": 0.963,
+        "role": "aoi",
+        "speaker": 1937616896,
+        "speed": 1.125,
+        "expression": 0.92,
+        "pace": 1
+      }
+    ]
+  },
+  {
+    "name": "window/still-light",
+    "sha256": "e69aed802d11415956ab10c40c9b60ef9d1659667bfc5923a3f49eb644c6b8c3",
+    "seconds": 1.9021,
+    "role": "arrivalChild",
+    "speaker": 1878365376,
+    "reading": "うん。まだあかるいから。",
+    "speed": 1.11,
+    "expression": 1.018,
+    "pace": 1.056,
+    "filter": "highpass=f=126,equalizer=f=770:t=q:w=1:g=1.14,lowpass=f=7300,volume=-4.148dB,alimiter=limit=.793:attack=4:release=72:level=disabled:latency=1",
+    "air": [
+      [
+        0,
+        0.08
+      ],
+      [
+        0.7,
+        0.075
+      ],
+      [
+        1.8,
+        0.25
+      ]
+    ],
+    "parts": [
+      {
+        "k": "la10",
+        "reading": "ん、まだあかるいから。",
+        "from": 0.105,
+        "to": 1.859,
+        "start": 0.02,
+        "finish": 1.8741,
+        "gain": [
+          [
+            0,
+            6
+          ],
+          [
+            0.19,
+            4
+          ],
+          [
+            0.3,
+            -0.4
+          ],
+          [
+            0.91,
+            0.1
+          ],
+          [
+            1,
+            -2
+          ]
+        ],
+        "playbackCurve": 0.946,
+        "role": "arrivalChild",
+        "speaker": 1878365376,
+        "speed": 1.11,
+        "expression": 1.018,
+        "pace": 1.056
+      }
+    ]
+  },
+  {
+    "name": "window/there",
+    "sha256": "e512e5d1b454e5a144663a6216c1a06dd48ec87d94b7614237f11f6b8668f024",
+    "seconds": 3.0383,
+    "role": "hina",
+    "speaker": 888753761,
+    "reading": "あ、みえた。あおい、がっこう、あそこだ。",
+    "speed": 1.01,
+    "expression": 1.06,
+    "pace": 1,
+    "filter": "highpass=f=93,equalizer=f=263:t=q:w=1:g=1.04,equalizer=f=4100:t=q:w=.95:g=-1.25,lowpass=f=13450,volume=-3.642dB,alimiter=limit=.793:attack=4:release=72:level=disabled:latency=1",
+    "parts": [
+      {
+        "k": "sch1",
+        "reading": "あ、みえた。あおい、がっこう、あそこだ。",
+        "from": 0.056,
+        "to": 3.107,
+        "start": 0.016,
+        "finish": 3.0103,
+        "gain": [
+          [
+            0,
+            0
+          ],
+          [
+            0.72,
+            0
+          ],
+          [
+            1,
+            -3.55
+          ]
+        ],
+        "playbackCurve": [
+          [
+            0,
+            0.985
+          ],
+          [
+            0.36,
+            1.047
+          ],
+          [
+            1,
+            0.995
+          ]
+        ],
+        "role": "hina",
+        "speaker": 888753761,
+        "speed": 1.01,
+        "expression": 1.06,
+        "pace": 1
+      }
+    ]
+  },
+  {
+    "name": "window/slow",
+    "sha256": "b0346ab2f302ddb979e57074a43ab505aa8dbc3e3dccf29c9af6095a7c29c3ff",
+    "seconds": 2.5111,
+    "role": "aoi",
+    "speaker": 1937616896,
+    "reading": "おい、まって。はしるなって。",
+    "speed": 1,
+    "expression": 0.98,
+    "pace": 1,
+    "filter": "highpass=f=93,equalizer=f=263:t=q:w=1:g=1.04,equalizer=f=4100:t=q:w=.95:g=-1.25,lowpass=f=13450,volume=-0.245dB,alimiter=limit=.793:attack=4:release=72:level=disabled:latency=1",
+    "parts": [
+      {
+        "k": "sch2",
+        "reading": "おい、まって。はしるなって。",
+        "from": 0.058,
+        "to": 2.573,
+        "start": 0.015,
+        "finish": 2.4831,
+        "gain": -0.54,
+        "playbackCurve": 1.019,
+        "role": "aoi",
+        "speaker": 1937616896,
+        "speed": 1,
+        "expression": 0.98,
+        "pace": 1
+      }
+    ]
+  },
+  {
+    "name": "window/wave",
+    "sha256": "53393022db184120ff90ff9d06b6d15a2335b9d49a4f25cdaf1ef8cfc0ae1e69",
+    "seconds": 4.712,
+    "role": "hina",
+    "speaker": 888753761,
+    "reading": "ねえ、あのまどからさ、わたしがこうやって、てぇふったら？",
+    "speed": 1.047,
+    "expression": 1.02,
+    "pace": 1,
+    "filter": "highpass=f=93,equalizer=f=263:t=q:w=1:g=1.04,equalizer=f=4100:t=q:w=.95:g=-1.25,lowpass=f=13450,volume=-0.476dB,alimiter=limit=.793:attack=4:release=72:level=disabled:latency=1",
+    "parts": [
+      {
+        "k": "sch3",
+        "reading": "ねえ、あのまどからさ、わたしがこうやって、てぇふったら？",
+        "from": 0.076,
+        "to": 4.701,
+        "start": 0.017,
+        "finish": 4.684,
+        "gain": [
+          [
+            0,
+            0
+          ],
+          [
+            0.72,
+            0
+          ],
+          [
+            1,
+            -3.55
+          ]
+        ],
+        "playbackCurve": 0.991,
+        "role": "hina",
+        "speaker": 888753761,
+        "speed": 1.047,
+        "expression": 1.02,
+        "pace": 1
+      }
+    ]
+  },
+  {
+    "name": "window/wave-back",
+    "sha256": "406a86a90a69e428a7cae7de6f32ed0181579fbc85351601f06f98172252f0f8",
+    "seconds": 2.9672,
+    "role": "aoi",
+    "speaker": 1937616896,
+    "reading": "そりゃあ、ふりかえすよ。こうやって。",
+    "speed": 1.055,
+    "expression": 1.03,
+    "pace": 1,
+    "filter": "highpass=f=93,equalizer=f=263:t=q:w=1:g=1.04,equalizer=f=4100:t=q:w=.95:g=-1.25,lowpass=f=13450,volume=-1.307dB,alimiter=limit=.793:attack=4:release=72:level=disabled:latency=1",
+    "parts": [
+      {
+        "k": "sch4",
+        "reading": "そりゃあ、ふりかえすよ。こうやって。",
+        "from": 0.143,
+        "to": 3.005,
+        "start": 0.012,
+        "finish": 2.9392,
+        "gain": [
+          [
+            0,
+            0
+          ],
+          [
+            0.72,
+            0
+          ],
+          [
+            1,
+            -3.55
+          ]
+        ],
+        "playbackCurve": [
+          [
+            0,
+            0.984
+          ],
+          [
+            0.37,
+            0.99
+          ],
+          [
+            0.7,
+            0.987
+          ],
+          [
+            1,
+            0.924
+          ]
+        ],
+        "role": "aoi",
+        "speaker": 1937616896,
+        "speed": 1.055,
+        "expression": 1.03,
+        "pace": 1
+      }
+    ]
+  },
+  {
+    "name": "window/corner",
+    "sha256": "8730710143c460b7c0ed3ad8e5f4ffc2b44d44dc1118cbf0ca5235f283a58cea",
+    "seconds": 4.2771,
+    "role": "hina",
+    "speaker": 888753761,
+    "reading": "あおい、こくばん、みぎした。ほうかごのとうばんだって。",
+    "speed": 0.991,
+    "expression": 1.057,
+    "pace": 1,
+    "filter": "highpass=f=74,equalizer=f=225:t=q:w=.85:g=1.48,equalizer=f=3500:t=q:w=1.2:g=-2,lowpass=f=9800,volume=-2.636dB,alimiter=limit=.793:attack=4:release=72:level=disabled:latency=1",
+    "parts": [
+      {
+        "k": "e1",
+        "reading": "葵。黒板、みぎした。放課後の当番だって。",
+        "from": 0.078,
+        "to": 4.274,
+        "start": 0.032,
+        "finish": 4.2491,
+        "gain": [
+          [
+            0,
+            0
+          ],
+          [
+            0.72,
+            0
+          ],
+          [
+            1,
+            -3.55
+          ]
+        ],
+        "playbackCurve": 0.995,
+        "role": "hina",
+        "speaker": 888753761,
+        "speed": 0.991,
+        "expression": 1.057,
+        "pace": 1
+      }
+    ]
+  },
+  {
+    "name": "window/i-know",
+    "sha256": "4ec048603f9104508cd00ed67cede96e6059205718cad9d87c6e9f678873b899",
+    "seconds": 2.1658,
+    "role": "aoi",
+    "speaker": 1937616896,
+    "reading": "ああ、ひな、やりそう。",
+    "speed": 1.012,
+    "expression": 0.88,
+    "pace": 1,
+    "filter": "highpass=f=74,equalizer=f=225:t=q:w=.85:g=1.48,equalizer=f=3500:t=q:w=1.2:g=-2,lowpass=f=9800,volume=-0.965dB,alimiter=limit=.793:attack=4:release=72:level=disabled:latency=1",
+    "parts": [
+      {
+        "k": "sch6",
+        "reading": "ああ、ひな、やりそう。",
+        "from": 0.077,
+        "to": 2.128,
+        "start": 0.04,
+        "finish": 2.1378,
+        "gain": [
+          [
+            0,
+            0
+          ],
+          [
+            0.72,
+            0
+          ],
+          [
+            1,
+            -3.55
+          ]
+        ],
+        "playbackCurve": [
+          [
+            0,
+            0.984
+          ],
+          [
+            0.37,
+            0.99
+          ],
+          [
+            0.7,
+            0.987
+          ],
+          [
+            1,
+            0.924
+          ]
+        ],
+        "role": "aoi",
+        "speaker": 1937616896,
+        "speed": 1.012,
+        "expression": 0.88,
+        "pace": 1
+      }
+    ]
+  },
+  {
+    "name": "window/together",
+    "sha256": "aac07d087dafec54c8f9d30af9d4e9f299f62dba2df23111a4d4ad9c82c31e50",
+    "seconds": 4.3554,
+    "role": "hina",
+    "speaker": 888753761,
+    "reading": "やるよ。あおいとふたりでとうばん。かえりも、いっしょ。",
+    "speed": 1.076,
+    "expression": 1.08,
+    "pace": 1,
+    "filter": "highpass=f=74,equalizer=f=225:t=q:w=.85:g=1.48,equalizer=f=3500:t=q:w=1.2:g=-2,lowpass=f=9800,volume=-1.660dB,alimiter=limit=.793:attack=4:release=72:level=disabled:latency=1",
+    "air": [
+      [
+        0,
+        0.058
+      ],
+      [
+        2.423,
+        0.108
+      ],
+      [
+        3.52,
+        0.343
+      ],
+      [
+        4.351,
+        0.293
+      ]
+    ],
+    "parts": [
+      {
+        "k": "sch7",
+        "reading": "やるよ。あおいと、ふたりでとうばん。かえりも、いっしょ。",
+        "from": 0.084,
+        "to": 2.87,
+        "start": 0.02,
+        "finish": 2.7594,
+        "gain": 0,
+        "playbackCurve": 1.017,
+        "role": "hina",
+        "speaker": 888753761,
+        "speed": 1.076,
+        "expression": 1.08,
+        "pace": 1
+      },
+      {
+        "k": "sch7",
+        "reading": "やるよ。あおいと、ふたりでとうばん。かえりも、いっしょ。",
+        "from": 3.177,
+        "to": 4.482,
+        "start": 2.9764,
+        "finish": 4.3273,
+        "gain": [
+          [
+            0,
+            0
+          ],
+          [
+            0.72,
+            0
+          ],
+          [
+            1,
+            -3.55
+          ]
+        ],
+        "playbackCurve": 0.966,
+        "role": "hina",
+        "speaker": 888753761,
+        "speed": 1.076,
+        "expression": 1.08,
+        "pace": 1
+      }
+    ]
+  },
+  {
+    "name": "window/light-up",
+    "sha256": "fe1ab0e8f6e231706bc3b982870d6be3e3815c6e6509e7aaf04e6f7ecc9e4245",
+    "seconds": 2.5477,
+    "role": "hina",
+    "speaker": 888753761,
+    "reading": "そろそろ、ちょうちん、つくよね。",
+    "speed": 1,
+    "expression": 0.91,
+    "pace": 1,
+    "filter": "highpass=f=74,equalizer=f=225:t=q:w=.85:g=1.48,equalizer=f=3500:t=q:w=1.2:g=-2,lowpass=f=9800,volume=-3.219dB,alimiter=limit=.793:attack=4:release=72:level=disabled:latency=1",
+    "parts": [
+      {
+        "k": "sch8",
+        "reading": "そろそろ、ちょうちん、つくよね。",
+        "from": 0.09,
+        "to": 2.533,
+        "start": 0.021,
+        "finish": 2.5197,
+        "gain": [
+          [
+            0,
+            0
+          ],
+          [
+            0.72,
+            0
+          ],
+          [
+            1,
+            -3.55
+          ]
+        ],
+        "playbackCurve": [
+          [
+            0,
+            0.984
+          ],
+          [
+            0.37,
+            0.99
+          ],
+          [
+            0.7,
+            0.987
+          ],
+          [
+            1,
+            0.924
+          ]
+        ],
+        "role": "hina",
+        "speaker": 888753761,
+        "speed": 1,
+        "expression": 0.91,
+        "pace": 1
+      }
+    ]
+  },
+  {
+    "name": "window/meet-tower",
+    "sha256": "4d158c41169c41f7fc6b020b3ad2b648e7af6c7054469df8c8c51cbb0517be59",
+    "seconds": 2.0528,
+    "role": "aoi",
+    "speaker": 1937616896,
+    "reading": "いこっか。とけいだい。",
+    "speed": 1,
+    "expression": 0.89,
+    "pace": 1,
+    "filter": "highpass=f=74,equalizer=f=225:t=q:w=.85:g=1.48,equalizer=f=3500:t=q:w=1.2:g=-2,lowpass=f=9800,volume=-1.725dB,alimiter=limit=.793:attack=4:release=72:level=disabled:latency=1",
+    "parts": [
+      {
+        "k": "sch9",
+        "reading": "いこっか。とけいだい。",
+        "from": 0.112,
+        "to": 2.075,
+        "start": 0.017,
+        "finish": 2.0248,
+        "gain": [
+          [
+            0,
+            0
+          ],
+          [
+            0.72,
+            0
+          ],
+          [
+            1,
+            -3.55
+          ]
+        ],
+        "playbackCurve": [
+          [
+            0,
+            0.984
+          ],
+          [
+            0.37,
+            0.99
+          ],
+          [
+            0.7,
+            0.987
+          ],
+          [
+            1,
+            0.924
+          ]
+        ],
+        "role": "aoi",
+        "speaker": 1937616896,
+        "speed": 1,
+        "expression": 0.89,
+        "pace": 1
+      }
+    ]
+  },
+  {
+    "name": "window/path-end",
+    "sha256": "a91e9629ac876957c1456d2126381480e96ff88e129704296d2ccd5ede1049a9",
+    "seconds": 3.9664,
+    "role": "ryo",
+    "speaker": 1368642336,
+    "reading": "ひがしのはたけ、みえたろ。あのみち、どこまでいけるとおもう？",
+    "speed": 1.135,
+    "expression": 1.1,
+    "pace": 1,
+    "filter": "highpass=f=93,equalizer=f=263:t=q:w=1:g=1.04,equalizer=f=4100:t=q:w=.95:g=-1.25,lowpass=f=13450,volume=-0.128dB,alimiter=limit=.793:attack=4:release=72:level=disabled:latency=1",
+    "parts": [
+      {
+        "k": "frm1",
+        "reading": "ひがしのはたけ、みえたろ。あのみち、どこまでいけるとおもう？",
+        "from": 0.012,
+        "to": 1.641,
+        "start": 0.02,
+        "finish": 1.6393,
+        "gain": 0,
+        "playbackCurve": 1.006,
+        "role": "ryo",
+        "speaker": 1368642336,
+        "speed": 1.135,
+        "expression": 1.1,
+        "pace": 1
+      },
+      {
+        "k": "frm1",
+        "reading": "ひがしのはたけ、みえたろ。あのみち、どこまでいけるとおもう？",
+        "from": 2.046,
+        "to": 4.168,
+        "start": 1.8333,
+        "finish": 3.9384,
+        "gain": [
+          [
+            0,
+            0
+          ],
+          [
+            0.72,
+            0
+          ],
+          [
+            1,
+            -3.55
+          ]
+        ],
+        "playbackCurve": 1.008,
+        "role": "ryo",
+        "speaker": 1368642336,
+        "speed": 1.135,
+        "expression": 1.1,
+        "pace": 1
+      }
+    ]
+  },
+  {
+    "name": "window/until-lost",
+    "sha256": "96e9e5acf5a214780e8b8653cb02545c234d1cfaf401757d21a20b48a0d950fd",
+    "seconds": 2.7579,
+    "role": "aoi",
+    "speaker": 1937616896,
+    "reading": "りょうが、まいごになるとこまで。",
+    "speed": 0.987,
+    "expression": 0.98,
+    "pace": 1,
+    "filter": "highpass=f=93,equalizer=f=263:t=q:w=1:g=1.04,equalizer=f=4100:t=q:w=.95:g=-1.25,lowpass=f=13450,volume=0.363dB,alimiter=limit=.793:attack=4:release=72:level=disabled:latency=1",
+    "parts": [
+      {
+        "k": "frm2",
+        "reading": "りょうが、まいごになるとこまで。",
+        "from": 0.076,
+        "to": 2.762,
+        "start": 0.014,
+        "finish": 2.7299,
+        "gain": [
+          [
+            0,
+            0
+          ],
+          [
+            0.72,
+            0
+          ],
+          [
+            1,
+            -3.55
+          ]
+        ],
+        "playbackCurve": 0.989,
+        "role": "aoi",
+        "speaker": 1937616896,
+        "speed": 0.987,
+        "expression": 0.98,
+        "pace": 1
+      }
+    ]
+  },
+  {
+    "name": "window/feet",
+    "sha256": "ad2754fe04aad01713a01ee48c61a9fa0817b402f8f7fc035176f8a2ab8e392f",
+    "seconds": 3.7338,
+    "role": "aoi",
+    "speaker": 1937616896,
+    "reading": "りょう。あしもと、これ、だれかならべた？",
+    "speed": 0.991,
+    "expression": 1,
+    "pace": 1,
+    "filter": "highpass=f=93,equalizer=f=263:t=q:w=1:g=1.04,equalizer=f=4100:t=q:w=.95:g=-1.25,lowpass=f=13450,volume=-1.990dB,alimiter=limit=.793:attack=4:release=72:level=disabled:latency=1",
+    "parts": [
+      {
+        "k": "frm3",
+        "reading": "りょう。あしもと、これ、だれかならべた？",
+        "from": 0.144,
+        "to": 3.862,
+        "start": 0.01,
+        "finish": 3.7058,
+        "gain": -0.1,
+        "playbackCurve": 1.006,
+        "role": "aoi",
+        "speaker": 1937616896,
+        "speed": 0.991,
+        "expression": 1,
+        "pace": 1
+      }
+    ]
+  },
+  {
+    "name": "window/leave-it",
+    "sha256": "4c92eea52904c15f047a7829a60c064b237a036ebd7584bf7b8a84c858f516ac",
+    "seconds": 5.1255,
+    "role": "ryo",
+    "speaker": 1368642336,
+    "reading": "ちっちゃいの、ふたつ。おおきいの、ひとつ。よし、かえりはまかせろ。",
+    "speed": 1.065,
+    "expression": 1.06,
+    "pace": 1,
+    "filter": "highpass=f=93,equalizer=f=263:t=q:w=1:g=1.04,equalizer=f=4100:t=q:w=.95:g=-1.25,lowpass=f=13450,volume=0.321dB,alimiter=limit=.793:attack=4:release=72:level=disabled:latency=1",
+    "parts": [
+      {
+        "k": "frm4",
+        "reading": "ちっちゃいの、ふたつ。おおきいの、ひとつ。よし、かえりはまかせろ。",
+        "from": 0.012,
+        "to": 1.268,
+        "start": 0.019,
+        "finish": 1.3125,
+        "gain": 1,
+        "playbackCurve": 0.971,
+        "role": "ryo",
+        "speaker": 1368642336,
+        "speed": 1.065,
+        "expression": 1.06,
+        "pace": 1
+      },
+      {
+        "k": "frm4",
+        "reading": "ちっちゃいの、ふたつ。おおきいの、ひとつ。よし、かえりはまかせろ。",
+        "from": 1.556,
+        "to": 2.922,
+        "start": 1.5805,
+        "finish": 3.0079,
+        "gain": 1.52,
+        "playbackCurve": 0.957,
+        "role": "ryo",
+        "speaker": 1368642336,
+        "speed": 1.065,
+        "expression": 1.06,
+        "pace": 1
+      },
+      {
+        "k": "frm4",
+        "reading": "ちっちゃいの、ふたつ。おおきいの、ひとつ。よし、かえりはまかせろ。",
+        "from": 3.145,
+        "to": 4.89,
+        "start": 3.3059,
+        "finish": 5.0974,
+        "gain": [
+          [
+            0,
+            0
+          ],
+          [
+            0.72,
+            0
+          ],
+          [
+            1,
+            -3.55
+          ]
+        ],
+        "playbackCurve": 0.974,
+        "role": "ryo",
+        "speaker": 1368642336,
+        "speed": 1.065,
+        "expression": 1.06,
+        "pace": 1
+      }
+    ]
+  },
+  {
+    "name": "window/after-you",
+    "sha256": "d5ed02772ad53767701da705ad1c179a1d1f7996ec37f3c6d78223981e8e4238",
+    "seconds": 2.9904,
+    "role": "aoi",
+    "speaker": 1937616896,
+    "reading": "はいはい。じゃあ、もりのいりぐちまで。",
+    "speed": 1.02,
+    "expression": 0.96,
+    "pace": 1,
+    "filter": "highpass=f=93,equalizer=f=263:t=q:w=1:g=1.04,equalizer=f=4100:t=q:w=.95:g=-1.25,lowpass=f=13450,volume=-0.783dB,alimiter=limit=.793:attack=4:release=72:level=disabled:latency=1",
+    "parts": [
+      {
+        "k": "frm5",
+        "reading": "はいはい。じゃあ、もりのいりぐちまで。",
+        "from": 0.041,
+        "to": 2.91,
+        "start": 0.028,
+        "finish": 2.9624,
+        "gain": [
+          [
+            0,
+            0
+          ],
+          [
+            0.72,
+            0
+          ],
+          [
+            1,
+            -3.55
+          ]
+        ],
+        "playbackCurve": [
+          [
+            0,
+            0.984
+          ],
+          [
+            0.37,
+            0.99
+          ],
+          [
+            0.7,
+            0.987
+          ],
+          [
+            1,
+            0.924
+          ]
+        ],
+        "role": "aoi",
+        "speaker": 1937616896,
+        "speed": 1.02,
+        "expression": 0.96,
+        "pace": 1
+      }
+    ]
+  },
+  {
+    "name": "window/match",
+    "sha256": "861a8ebe66328c506297f7970fc49f24890c8b971f31a3754613d4911d233bac",
+    "seconds": 4.0387,
+    "role": "ryo",
+    "speaker": 1368642336,
+    "reading": "ふたつにひとつ。ほら、おなじだ。あおい、あれ。",
+    "speed": 1.13,
+    "expression": 0.99,
+    "pace": 1,
+    "filter": "highpass=f=93,equalizer=f=263:t=q:w=1:g=1.04,equalizer=f=4100:t=q:w=.95:g=-1.25,lowpass=f=13450,volume=-0.165dB,alimiter=limit=.793:attack=4:release=72:level=disabled:latency=1",
+    "parts": [
+      {
+        "k": "frm6",
+        "reading": "ふたつに、ひとつ。ほら、おなじだ。あおい、あれ。",
+        "from": 0.012,
+        "to": 1.245,
+        "start": 0.01,
+        "finish": 1.243,
+        "gain": [
+          [
+            0,
+            1
+          ],
+          [
+            0.84,
+            0.98
+          ],
+          [
+            1,
+            -6
+          ]
+        ],
+        "playbackCurve": 1,
+        "role": "ryo",
+        "speaker": 1368642336,
+        "speed": 1.13,
+        "expression": 0.99,
+        "pace": 1
+      },
+      {
+        "k": "frm6",
+        "reading": "ふたつに、ひとつ。ほら、おなじだ。あおい、あれ。",
+        "from": 1.377,
+        "to": 2.736,
+        "start": 1.348,
+        "finish": 2.7165,
+        "gain": 0,
+        "playbackCurve": 0.993,
+        "role": "ryo",
+        "speaker": 1368642336,
+        "speed": 1.13,
+        "expression": 0.99,
+        "pace": 1
+      },
+      {
+        "k": "frm6",
+        "reading": "ふたつに、ひとつ。ほら、おなじだ。あおい、あれ。",
+        "from": 2.984,
+        "to": 4.023,
+        "start": 2.9065,
+        "finish": 4.0107,
+        "gain": [
+          [
+            0,
+            0
+          ],
+          [
+            0.72,
+            0
+          ],
+          [
+            1,
+            -3.55
+          ]
+        ],
+        "playbackCurve": 0.941,
+        "role": "ryo",
+        "speaker": 1368642336,
+        "speed": 1.13,
+        "expression": 0.99,
+        "pace": 1
+      }
+    ]
+  },
+  {
+    "name": "window/this-way",
+    "sha256": "c4c8e0108bc420554608ff9602b48c4656f4b7421fa07a7feaee08979d16653e",
+    "seconds": 4.1575,
+    "role": "aoi",
+    "speaker": 1937616896,
+    "reading": "ほこら。なあ、これ、いきのめじるしじゃないの？",
+    "speed": 1.02,
+    "expression": 0.87,
+    "pace": 1,
+    "filter": "highpass=f=93,equalizer=f=263:t=q:w=1:g=1.04,equalizer=f=4100:t=q:w=.95:g=-1.25,lowpass=f=13450,volume=-3.740dB,alimiter=limit=.793:attack=4:release=72:level=disabled:latency=1",
+    "air": [
+      [
+        0,
+        0.41
+      ],
+      [
+        0.925,
+        0.212
+      ],
+      [
+        2.37,
+        0.14
+      ],
+      [
+        4.04,
+        0.353
+      ]
+    ],
+    "parts": [
+      {
+        "k": "frm7",
+        "reading": "ほこら。なあ、これ、いきのめじるしじゃないの？",
+        "from": 0.108,
+        "to": 4.118,
+        "start": 0.028,
+        "finish": 4.1294,
+        "gain": [
+          [
+            0,
+            0
+          ],
+          [
+            0.72,
+            0
+          ],
+          [
+            1,
+            -3.55
+          ]
+        ],
+        "playbackCurve": [
+          [
+            0,
+            0.984
+          ],
+          [
+            0.37,
+            0.99
+          ],
+          [
+            0.7,
+            0.987
+          ],
+          [
+            1,
+            0.924
+          ]
+        ],
+        "role": "aoi",
+        "speaker": 1937616896,
+        "speed": 1.02,
+        "expression": 0.87,
+        "pace": 1
+      }
+    ]
+  },
+  {
+    "name": "window/tomorrow",
+    "sha256": "2a9696857f9ac7fe0e553a1cf1173fb55c1eb2a69b11f45d4be76d7444f40900",
+    "seconds": 4.6245,
+    "role": "ryo",
+    "speaker": 1368642336,
+    "reading": "やべっ。ひがくれる。ほこらのさきは、またあしたな。",
+    "speed": 1.017,
+    "expression": 0.965,
+    "pace": 1,
+    "filter": "highpass=f=93,equalizer=f=263:t=q:w=1:g=1.04,equalizer=f=4100:t=q:w=.95:g=-1.25,lowpass=f=13450,volume=0.746dB,alimiter=limit=.793:attack=4:release=72:level=disabled:latency=1",
+    "parts": [
+      {
+        "k": "frm8",
+        "reading": "やべっ。ひがくれる。ほこらのさきは、またあしたな。",
+        "from": 0.017,
+        "to": 4.57,
+        "start": 0.016,
+        "finish": 4.5965,
+        "gain": [
+          [
+            0,
+            0
+          ],
+          [
+            0.139,
+            -4
+          ],
+          [
+            0.254,
+            -2
+          ],
+          [
+            0.363,
+            0
+          ],
+          [
+            0.468,
+            0
+          ],
+          [
+            0.532,
+            -3
+          ],
+          [
+            0.619,
+            0
+          ],
+          [
+            0.92,
+            -0.43
+          ],
+          [
+            1,
+            -3
+          ]
+        ],
+        "playbackCurve": 0.994,
+        "role": "ryo",
+        "speaker": 1368642336,
+        "speed": 1.017,
+        "expression": 0.965,
+        "pace": 1
+      }
+    ]
+  },
+  {
+    "name": "window/other-way",
+    "sha256": "1534d0f765ac3828c00b113d76f96931c5f62f28345431a409e603860c5010d8",
+    "seconds": 2.1875,
+    "role": "aoi",
+    "speaker": 1937616896,
+    "reading": "りょう。ひろば、あっち。",
+    "speed": 1.06,
+    "expression": 0.981,
+    "pace": 1,
+    "filter": "highpass=f=93,equalizer=f=263:t=q:w=1:g=1.04,equalizer=f=4100:t=q:w=.95:g=-1.25,lowpass=f=13450,volume=-1.976dB,alimiter=limit=.793:attack=4:release=72:level=disabled:latency=1",
+    "parts": [
+      {
+        "k": "frm9",
+        "reading": "りょう、ひろば、あっち。",
+        "from": 0.086,
+        "to": 2.243,
+        "start": 0.009,
+        "finish": 2.1595,
+        "gain": [
+          [
+            0,
+            0
+          ],
+          [
+            0.72,
+            0
+          ],
+          [
+            1,
+            -3.55
+          ]
+        ],
+        "playbackCurve": 1.003,
+        "role": "aoi",
+        "speaker": 1937616896,
+        "speed": 1.06,
+        "expression": 0.981,
+        "pace": 1
+      }
+    ]
+  },
+  {
+    "name": "window/record",
+    "sha256": "e3ce2ef4cbc474e3bd2f0467f646da69118d71c365ef8a085efc9846bf9c4247",
+    "seconds": 4.5554,
+    "role": "shiori",
+    "speaker": 1325133120,
+    "reading": "あ、またきこえた。れんくん、とって。いまのうた。",
+    "speed": 0.995,
+    "expression": 1.03,
+    "pace": 1,
+    "filter": "highpass=f=93,equalizer=f=263:t=q:w=1:g=1.04,equalizer=f=4100:t=q:w=.95:g=-1.25,lowpass=f=13450,volume=-2.103dB,alimiter=limit=.793:attack=4:release=72:level=disabled:latency=1",
+    "parts": [
+      {
+        "k": "ve1",
+        "reading": "あ、またきこえた。れんくん、とって。いまのうた。",
+        "from": 0.015,
+        "to": 4.605,
+        "start": 0.023,
+        "finish": 4.5274,
+        "gain": [
+          [
+            0,
+            0
+          ],
+          [
+            0.72,
+            0
+          ],
+          [
+            1,
+            -3.55
+          ]
+        ],
+        "playbackCurve": 1.019,
+        "role": "shiori",
+        "speaker": 1325133120,
+        "speed": 0.995,
+        "expression": 1.03,
+        "pace": 1
+      }
+    ]
+  },
+  {
+    "name": "window/my-voice",
+    "sha256": "b4bae5cf748f4ded82f4897734440932703105312c1db78f1e55a054db10f66e",
+    "seconds": 2.8376,
+    "role": "ren",
+    "speaker": 2029042369,
+    "reading": "あ、しまった。おれのこえしかはいってない。",
+    "speed": 1.047,
+    "expression": 1.037,
+    "pace": 1,
+    "filter": "highpass=f=93,equalizer=f=263:t=q:w=1:g=1.04,equalizer=f=4100:t=q:w=.95:g=-1.25,lowpass=f=13450,volume=-2.954dB,alimiter=limit=.793:attack=4:release=72:level=disabled:latency=1",
+    "parts": [
+      {
+        "k": "ve2",
+        "reading": "あ、しまった。おれのこえしかはいってない。",
+        "from": 0.134,
+        "to": 2.742,
+        "start": 0.041,
+        "finish": 2.8096,
+        "gain": [
+          [
+            0,
+            0
+          ],
+          [
+            0.72,
+            0
+          ],
+          [
+            1,
+            -3.55
+          ]
+        ],
+        "playbackCurve": 0.942,
+        "role": "ren",
+        "speaker": 2029042369,
+        "speed": 1.047,
+        "expression": 1.037,
+        "pace": 1
+      }
+    ]
+  },
+  {
+    "name": "window/do-you-know",
+    "sha256": "5d783f20a3aa858edf7ab07db1d477f244bdd56fc1bdb2e065037eeeaf7c1275",
+    "seconds": 3.6412,
+    "role": "shiori",
+    "speaker": 1325133120,
+    "reading": "すみません。あかりをひとつっていう、あのうた。",
+    "speed": 1.094,
+    "expression": 0.93,
+    "pace": 1,
+    "filter": "highpass=f=93,equalizer=f=263:t=q:w=1:g=1.04,equalizer=f=4100:t=q:w=.95:g=-1.25,lowpass=f=13450,volume=-0.983dB,alimiter=limit=.793:attack=4:release=72:level=disabled:latency=1",
+    "parts": [
+      {
+        "k": "ve3",
+        "reading": "すみません。あかりをひとつっていう、あのうた。",
+        "from": 0.014,
+        "to": 3.551,
+        "start": 0.015,
+        "finish": 3.6132,
+        "gain": [
+          [
+            0,
+            0
+          ],
+          [
+            0.72,
+            0
+          ],
+          [
+            1,
+            -3.55
+          ]
+        ],
+        "playbackCurve": 0.983,
+        "role": "shiori",
+        "speaker": 1325133120,
+        "speed": 1.094,
+        "expression": 0.93,
+        "pace": 1
+      }
+    ]
+  },
+  {
+    "name": "window/till-home",
+    "sha256": "014b1251a2e43b6a2b866692f04ea074306c1e37f68ad590c3e812d4ab25c3b9",
+    "seconds": 7.1635,
+    "role": "man",
+    "speaker": 1310138978,
+    "reading": "あかりをひとつ、あのこがかえるまで。ちょうちんもつとね、でてくるんだ。あそこのいえでもきいてみな。",
+    "speed": 0.916,
+    "expression": 0.913,
+    "pace": 1,
+    "filter": "highpass=f=126,equalizer=f=770:t=q:w=1:g=1.14,lowpass=f=7300,volume=-2.709dB,alimiter=limit=.793:attack=4:release=72:level=disabled:latency=1",
+    "parts": [
+      {
+        "k": "ve4a",
+        "reading": "あかりをひとつ。あのこがかえるまで。",
+        "from": 0.194,
+        "to": 3.423,
+        "start": 0.021,
+        "finish": 3.25,
+        "gain": [
+          [
+            0,
+            -2
+          ],
+          [
+            0.33,
+            0
+          ],
+          [
+            0.56,
+            0
+          ],
+          [
+            0.97,
+            -1.14
+          ],
+          [
+            1,
+            -4
+          ]
+        ],
+        "playbackCurve": 1,
+        "role": "man",
+        "speaker": 1310138978,
+        "speed": 0.916,
+        "expression": 0.913,
+        "pace": 1
+      },
+      {
+        "k": "e2",
+        "reading": "ちょうちん、もつとね、でてくるんだ。あそこのいえでもきいてみな。",
+        "from": 0.086,
+        "to": 3.844,
+        "start": 3.462,
+        "finish": 7.1355,
+        "gain": [
+          [
+            0,
+            0
+          ],
+          [
+            0.72,
+            0
+          ],
+          [
+            1,
+            -3.55
+          ]
+        ],
+        "playbackCurve": 1.023,
+        "role": "man",
+        "speaker": 1310138978,
+        "speed": 1.105,
+        "expression": 0.88,
+        "pace": 0.94
+      }
+    ]
+  },
+  {
+    "name": "window/got-it",
+    "sha256": "c34476724a7eeef393b44f5e0cb7bfb09876d6276351c10bb71dbe313defefdc",
+    "seconds": 3.5689,
+    "role": "ren",
+    "speaker": 2029042369,
+    "reading": "ありがとうございます。しおり、いまのは、とれた。",
+    "speed": 1.057,
+    "expression": 1.01,
+    "pace": 1,
+    "filter": "highpass=f=93,equalizer=f=263:t=q:w=1:g=1.04,equalizer=f=4100:t=q:w=.95:g=-1.25,lowpass=f=13450,volume=-0.858dB,alimiter=limit=.793:attack=4:release=72:level=disabled:latency=1",
+    "parts": [
+      {
+        "k": "ve5",
+        "reading": "ありがとうございます。しおり、いまのは、とれた。",
+        "from": 0.148,
+        "to": 1.271,
+        "start": 0.045,
+        "finish": 1.1736,
+        "gain": 0,
+        "playbackCurve": 0.995,
+        "role": "ren",
+        "speaker": 2029042369,
+        "speed": 1.057,
+        "expression": 1.01,
+        "pace": 1
+      },
+      {
+        "k": "ve5",
+        "reading": "ありがとうございます。しおり、いまのは、とれた。",
+        "from": 1.284,
+        "to": 3.053,
+        "start": 1.6846,
+        "finish": 3.5409,
+        "gain": [
+          [
+            0,
+            0
+          ],
+          [
+            0.72,
+            0
+          ],
+          [
+            1,
+            -3.55
+          ]
+        ],
+        "playbackCurve": 0.953,
+        "role": "ren",
+        "speaker": 2029042369,
+        "speed": 1.057,
+        "expression": 1.01,
+        "pace": 1
+      }
+    ]
+  },
+  {
+    "name": "window/your-house",
+    "sha256": "f77aa537e08f624df4d41a521e26e3d48b29eae2b192ad69b993e9f95578c5b7",
+    "seconds": 3.2027,
+    "role": "ren",
+    "speaker": 2029042369,
+    "reading": "あの、こちらでも、ちょうちんのうたってうたいます？",
+    "speed": 1.122,
+    "expression": 1.03,
+    "pace": 1,
+    "filter": "highpass=f=93,equalizer=f=263:t=q:w=1:g=1.04,equalizer=f=4100:t=q:w=.95:g=-1.25,lowpass=f=13450,volume=-3.548dB,alimiter=limit=.793:attack=4:release=72:level=disabled:latency=1",
+    "parts": [
+      {
+        "k": "ve6",
+        "reading": "あの、こちらでも、ちょうちんのうたって、うたいます？",
+        "from": 0.136,
+        "to": 3.172,
+        "start": 0.022,
+        "finish": 3.1746,
+        "gain": [
+          [
+            0,
+            0
+          ],
+          [
+            0.72,
+            0
+          ],
+          [
+            1,
+            -3.55
+          ]
+        ],
+        "playbackCurve": 0.963,
+        "role": "ren",
+        "speaker": 2029042369,
+        "speed": 1.122,
+        "expression": 1.03,
+        "pace": 1
+      }
+    ]
+  },
+  {
+    "name": "window/till-sleep",
+    "sha256": "e3b949fd9cb89d2949019d3b2a07b4b49af59b791323a8e2babf399dd9b02ec5",
+    "seconds": 7.3204,
+    "role": "villager",
+    "speaker": 888753763,
+    "reading": "あかりをひとつ、あのこがねむるまで。ふふっ、こどもねかして、わたしがねちゃうの。",
+    "speed": 0.939,
+    "expression": 0.918,
+    "pace": 0.88,
+    "filter": "highpass=f=126,equalizer=f=770:t=q:w=1:g=1.14,lowpass=f=7300,volume=-0.568dB,alimiter=limit=.793:attack=4:release=72:level=disabled:latency=1",
+    "parts": [
+      {
+        "k": "ve7a",
+        "reading": "あかりをひとつ。あのこがねむるまで。",
+        "from": 0.069,
+        "to": 1.719,
+        "start": 0.012,
+        "finish": 1.662,
+        "gain": 0,
+        "playbackCurve": 1,
+        "role": "villager",
+        "speaker": 888753763,
+        "speed": 0.939,
+        "expression": 0.918,
+        "pace": 0.88
+      },
+      {
+        "k": "ve7a",
+        "reading": "あかりをひとつ。あのこがねむるまで。",
+        "from": 1.825,
+        "to": 3.661,
+        "start": 1.777,
+        "finish": 3.613,
+        "gain": [
+          [
+            0,
+            0
+          ],
+          [
+            0.72,
+            0
+          ],
+          [
+            1,
+            -3.55
+          ]
+        ],
+        "playbackCurve": 1,
+        "role": "villager",
+        "speaker": 888753763,
+        "speed": 0.939,
+        "expression": 0.918,
+        "pace": 0.88
+      },
+      {
+        "k": "ve7b",
+        "reading": "ふふっ。こどもねかして、わたしがねちゃうの。",
+        "from": 0.051,
+        "to": 0.883,
+        "start": 3.775,
+        "finish": 4.5765,
+        "gain": 1.13,
+        "playbackCurve": 1.038,
+        "role": "villager",
+        "speaker": 888753763,
+        "speed": 1.011,
+        "expression": 1.03,
+        "pace": 1
+      },
+      {
+        "k": "ve7b",
+        "reading": "ふふっ。こどもねかして、わたしがねちゃうの。",
+        "from": 0.978,
+        "to": 3.731,
+        "start": 4.6065,
+        "finish": 7.2924,
+        "gain": [
+          [
+            0,
+            0
+          ],
+          [
+            0.72,
+            0
+          ],
+          [
+            1,
+            -3.55
+          ]
+        ],
+        "playbackCurve": 1.025,
+        "role": "villager",
+        "speaker": 888753763,
+        "speed": 1.011,
+        "expression": 1.03,
+        "pace": 1
+      }
+    ]
+  },
+  {
+    "name": "window/which-one",
+    "sha256": "0cc86d9cd9ec487ba1ee8e6342a2db6f369783613fe396e4283afbc193e351fd",
+    "seconds": 2.9474,
+    "role": "ren",
+    "speaker": 2029042369,
+    "reading": "ねむる？しおり、はたけのひとなんて？",
+    "speed": 1.042,
+    "expression": 0.961,
+    "pace": 1,
+    "filter": "highpass=f=93,equalizer=f=263:t=q:w=1:g=1.04,equalizer=f=4100:t=q:w=.95:g=-1.25,lowpass=f=13450,volume=0.255dB,alimiter=limit=.793:attack=4:release=72:level=disabled:latency=1",
+    "parts": [
+      {
+        "k": "ve8",
+        "reading": "ねむる？しおり、はたけのひと、なんて？",
+        "from": 0.107,
+        "to": 2.929,
+        "start": 0.025,
+        "finish": 2.9194,
+        "gain": [
+          [
+            0,
+            0
+          ],
+          [
+            0.72,
+            0
+          ],
+          [
+            1,
+            -3.55
+          ]
+        ],
+        "playbackCurve": 0.975,
+        "role": "ren",
+        "speaker": 2029042369,
+        "speed": 1.042,
+        "expression": 0.961,
+        "pace": 1
+      }
+    ]
+  },
+  {
+    "name": "window/look",
+    "sha256": "68fb14c85c3a75558507233e7dbb8535e8de5c512ed485191a1749aa29fcfc0d",
+    "seconds": 3.2955,
+    "role": "shiori",
+    "speaker": 1325133120,
+    "reading": "まって、かいてある。あおいも、みて。",
+    "speed": 1.124,
+    "expression": 1.02,
+    "pace": 1,
+    "filter": "highpass=f=93,equalizer=f=263:t=q:w=1:g=1.04,equalizer=f=4100:t=q:w=.95:g=-1.25,lowpass=f=13450,volume=-5.265dB,alimiter=limit=.793:attack=4:release=72:level=disabled:latency=1",
+    "parts": [
+      {
+        "k": "ve9",
+        "reading": "まって。かいてある。あおいも、みて。",
+        "from": 0.01,
+        "to": 3.184,
+        "start": 0.032,
+        "finish": 3.2675,
+        "gain": [
+          [
+            0,
+            0
+          ],
+          [
+            0.72,
+            0
+          ],
+          [
+            1,
+            -3.55
+          ]
+        ],
+        "playbackCurve": 0.981,
+        "role": "shiori",
+        "speaker": 1325133120,
+        "speed": 1.124,
+        "expression": 1.02,
+        "pace": 1
+      }
+    ]
+  },
+  {
+    "name": "window/waiting",
+    "sha256": "e35c39d9e43a61543febba755107089bcc4ebf574c4d6a7af2ed2526c1d6a42c",
+    "seconds": 4.9,
+    "role": "shiori",
+    "speaker": 1325133120,
+    "reading": "まってるひと、そこにいるんだね。どっちのうたにも。",
+    "speed": 0.957,
+    "expression": 0.9,
+    "pace": 1,
+    "filter": "highpass=f=93,equalizer=f=263:t=q:w=1:g=1.04,equalizer=f=4100:t=q:w=.95:g=-1.25,lowpass=f=13450,volume=-4.454dB,alimiter=limit=.793:attack=4:release=72:level=disabled:latency=1",
+    "air": [
+      [
+        0,
+        0.224
+      ],
+      [
+        2.35,
+        0.19
+      ],
+      [
+        3.455,
+        0.384
+      ],
+      [
+        4.861,
+        0.49
+      ]
+    ],
+    "parts": [
+      {
+        "k": "ve10",
+        "reading": "まってるひと、そこにいるんだね。どっちのうたにも。",
+        "from": 0.035,
+        "to": 2.857,
+        "start": 0.015,
+        "finish": 2.9013,
+        "gain": -0.08,
+        "playbackCurve": [
+          [
+            0,
+            0.984
+          ],
+          [
+            0.37,
+            0.99
+          ],
+          [
+            0.7,
+            0.987
+          ],
+          [
+            1,
+            0.924
+          ]
+        ],
+        "role": "shiori",
+        "speaker": 1325133120,
+        "speed": 0.957,
+        "expression": 0.9,
+        "pace": 1
+      },
+      {
+        "k": "ve10",
+        "reading": "まってるひと、そこにいるんだね。どっちのうたにも。",
+        "from": 3.021,
+        "to": 4.346,
+        "start": 3.4743,
+        "finish": 4.872,
+        "gain": [
+          [
+            0,
+            0
+          ],
+          [
+            0.72,
+            0
+          ],
+          [
+            1,
+            -3.55
+          ]
+        ],
+        "playbackCurve": 0.948,
+        "role": "shiori",
+        "speaker": 1325133120,
+        "speed": 0.957,
+        "expression": 0.9,
+        "pace": 1
+      }
+    ]
+  },
+  {
+    "name": "window/time",
+    "sha256": "971b2e21a9c60495039a5e6534591267c9d3a897b89bdab6015493a1c4022577",
+    "seconds": 1.8674,
+    "role": "ren",
+    "speaker": 2029042369,
+    "reading": "ゆうがただ。もどろっか。",
+    "speed": 1,
+    "expression": 1,
+    "pace": 1,
+    "filter": "highpass=f=93,equalizer=f=263:t=q:w=1:g=1.04,equalizer=f=4100:t=q:w=.95:g=-1.25,lowpass=f=13450,volume=-2.882dB,alimiter=limit=.793:attack=4:release=72:level=disabled:latency=1",
+    "parts": [
+      {
+        "k": "e5",
+        "reading": "ゆうがただ。もどろっか。",
+        "from": 0.139,
+        "to": 1.866,
+        "start": 0.073,
+        "finish": 1.8394,
+        "gain": [
+          [
+            0,
+            0
+          ],
+          [
+            0.72,
+            0
+          ],
+          [
+            1,
+            -3.55
+          ]
+        ],
+        "playbackCurve": [
+          [
+            0,
+            0.984
+          ],
+          [
+            0.37,
+            0.99
+          ],
+          [
+            0.7,
+            0.987
+          ],
+          [
+            1,
+            0.924
+          ]
+        ],
+        "role": "ren",
+        "speaker": 2029042369,
+        "speed": 1,
+        "expression": 1,
+        "pace": 1
+      }
+    ]
+  },
+  {
+    "name": "window/keep-it",
+    "sha256": "7d72430fe54511ca5f3ee675444dddcbc7251a737bb16e953b71d7702fcd661d",
+    "seconds": 4.7956,
+    "role": "shiori",
+    "speaker": 1325133120,
+    "reading": "いこう。あ、さっきのもけさないでね。れんくんの、こえ。",
+    "speed": 1.065,
+    "expression": 0.975,
+    "pace": 1,
+    "filter": "highpass=f=93,equalizer=f=263:t=q:w=1:g=1.04,equalizer=f=4100:t=q:w=.95:g=-1.25,lowpass=f=13450,volume=-2.548dB,alimiter=limit=.793:attack=4:release=72:level=disabled:latency=1",
+    "air": [
+      [
+        0,
+        0.158
+      ],
+      [
+        1.21,
+        0.172
+      ],
+      [
+        3.133,
+        0.164
+      ],
+      [
+        3.536,
+        0.251
+      ],
+      [
+        4.53,
+        0.435
+      ]
+    ],
+    "parts": [
+      {
+        "k": "ve12",
+        "reading": "いこう。あ、さっきのも、けさないでね。れんくんの、こえ。",
+        "from": 0.024,
+        "to": 3.29,
+        "start": 0.013,
+        "finish": 3.1777,
+        "gain": 0,
+        "playbackCurve": 1.032,
+        "role": "shiori",
+        "speaker": 1325133120,
+        "speed": 1.065,
+        "expression": 0.975,
+        "pace": 1
+      },
+      {
+        "k": "ve12",
+        "reading": "いこう。あ、さっきのも、けさないでね。れんくんの、こえ。",
+        "from": 3.431,
+        "to": 4.95,
+        "start": 3.2827,
+        "finish": 4.7676,
+        "gain": [
+          [
+            0,
+            0
+          ],
+          [
+            0.72,
+            0
+          ],
+          [
+            1,
+            -3.55
+          ]
+        ],
+        "playbackCurve": 1.023,
+        "role": "shiori",
+        "speaker": 1325133120,
+        "speed": 1.065,
+        "expression": 0.975,
+        "pace": 1
+      }
+    ]
+  },
+  {
+    "name": "window/late",
+    "sha256": "ed21eca2950c98c5b41ec0cc82f91187341a1170136931cf9c5249f99ebc713c",
+    "seconds": 2.2677,
+    "role": "aoi",
+    "speaker": 1937616896,
+    "reading": "あー、ごめん。まった？",
+    "speed": 0.925,
+    "expression": 0.976,
+    "pace": 1,
+    "filter": "highpass=f=93,equalizer=f=263:t=q:w=1:g=1.04,equalizer=f=4100:t=q:w=.95:g=-1.25,lowpass=f=13450,volume=-3.267dB,alimiter=limit=.793:attack=4:release=72:level=disabled:latency=1",
+    "parts": [
+      {
+        "k": "e6",
+        "reading": "あー、ごめん。まった？",
+        "from": 0.128,
+        "to": 2.292,
+        "start": 0.021,
+        "finish": 2.2397,
+        "gain": [
+          [
+            0,
+            0
+          ],
+          [
+            0.54,
+            0
+          ],
+          [
+            0.92,
+            -0.632
+          ],
+          [
+            1,
+            -3.5
+          ]
+        ],
+        "playbackCurve": [
+          [
+            0,
+            0.983
+          ],
+          [
+            0.42,
+            0.992
+          ],
+          [
+            0.85,
+            0.958
+          ],
+          [
+            1,
+            0.93
+          ]
+        ],
+        "role": "aoi",
+        "speaker": 1937616896,
+        "speed": 0.925,
+        "expression": 0.976,
+        "pace": 1
+      }
+    ]
+  },
+  {
+    "name": "window/my-turn",
+    "sha256": "6a991f4b534a80a0f66ca484d27c10c6ad45d8ed9c33f297dee00ab1e9f4ce3b",
+    "seconds": 2.6517,
+    "role": "ryo",
+    "speaker": 1368642336,
+    "reading": "いち、に、さん、よん、おれ。よし。",
+    "speed": 1.176,
+    "expression": 1.063,
+    "pace": 1,
+    "filter": "highpass=f=93,equalizer=f=263:t=q:w=1:g=1.04,equalizer=f=4100:t=q:w=.95:g=-1.25,lowpass=f=13450,volume=-0.305dB,alimiter=limit=.793:attack=4:release=72:level=disabled:latency=1",
+    "parts": [
+      {
+        "k": "e7",
+        "reading": "いち、に、さん、よん、おれ。よし。",
+        "from": 0.021,
+        "to": 2.469,
+        "start": 0.025,
+        "finish": 2.6237,
+        "gain": [
+          [
+            0,
+            0
+          ],
+          [
+            0.54,
+            0
+          ],
+          [
+            0.92,
+            -0.632
+          ],
+          [
+            1,
+            -3.5
+          ]
+        ],
+        "playbackCurve": 0.942,
+        "role": "ryo",
+        "speaker": 1368642336,
+        "speed": 1.176,
+        "expression": 1.063,
+        "pace": 1
+      }
+    ]
+  },
+  {
+    "name": "window/includes",
+    "sha256": "7232fa42e1e1bb75e24becc8b983770a25d40bcad00b1943ef07112326eccd6f",
+    "seconds": 3.6358,
+    "role": "hina",
+    "speaker": 888753761,
+    "reading": "もう、りょう。さっきじぶんのことわすれてたもん。",
+    "speed": 1.109,
+    "expression": 1.033,
+    "pace": 1,
+    "filter": "highpass=f=93,equalizer=f=263:t=q:w=1:g=1.04,equalizer=f=4100:t=q:w=.95:g=-1.25,lowpass=f=13450,volume=-1.164dB,alimiter=limit=.793:attack=4:release=72:level=disabled:latency=1",
+    "parts": [
+      {
+        "k": "e8",
+        "reading": "もう、りょう。さっき、じぶんのこと、わすれてたの。",
+        "from": 0.032,
+        "to": 3.644,
+        "start": 0.028,
+        "finish": 3.6078,
+        "gain": [
+          [
+            0,
+            0
+          ],
+          [
+            0.54,
+            0
+          ],
+          [
+            0.92,
+            -0.632
+          ],
+          [
+            1,
+            -3.5
+          ]
+        ],
+        "playbackCurve": 1.009,
+        "role": "hina",
+        "speaker": 888753761,
+        "speed": 1.109,
+        "expression": 1.033,
+        "pace": 1
+      }
+    ]
+  },
+  {
+    "name": "window/pairs",
+    "sha256": "c4b30d61dfd4e7b021673f99cee898a0225f0986ff90829eb062113a2c058ba1",
+    "seconds": 5.5329,
+    "role": "hina",
+    "speaker": 888753761,
+    "reading": "みて、あのちょうちん。がっこうでさ、ふたりで、はこんでくるんだよ。",
+    "speed": 1.054,
+    "expression": 1.064,
+    "pace": 1,
+    "filter": "highpass=f=93,equalizer=f=263:t=q:w=1:g=1.04,equalizer=f=4100:t=q:w=.95:g=-1.25,lowpass=f=13450,volume=-1.089dB,alimiter=limit=.793:attack=4:release=72:level=disabled:latency=1",
+    "parts": [
+      {
+        "k": "e9",
+        "reading": "みて。あのちょうちん。がっこうでさ、ふたりで、はこんでくるんだよ。",
+        "from": 0.075,
+        "to": 5.522,
+        "start": 0.047,
+        "finish": 5.5049,
+        "gain": [
+          [
+            0,
+            0
+          ],
+          [
+            0.54,
+            0
+          ],
+          [
+            0.92,
+            -0.632
+          ],
+          [
+            1,
+            -3.5
+          ]
+        ],
+        "playbackCurve": 0.998,
+        "role": "hina",
+        "speaker": 888753761,
+        "speed": 1.054,
+        "expression": 1.064,
+        "pace": 1
+      }
+    ]
+  },
+  {
+    "name": "window/smoke",
+    "sha256": "956c9ae420aebd44074c74c0651a9e694b9e9dcb203dc2e61a74c069f70a1109",
+    "seconds": 3.1015,
+    "role": "hina",
+    "speaker": 888753761,
+    "reading": "ね、みんな。あっちいこう。いいにおい。",
+    "speed": 1.082,
+    "expression": 0.986,
+    "pace": 1,
+    "filter": "highpass=f=93,equalizer=f=263:t=q:w=1:g=1.04,equalizer=f=4100:t=q:w=.95:g=-1.25,lowpass=f=13450,volume=-1.741dB,alimiter=limit=.793:attack=4:release=72:level=disabled:latency=1",
+    "parts": [
+      {
+        "k": "e10",
+        "reading": "ね、みんな。あっちいこう。いいにおい。",
+        "from": 0.074,
+        "to": 3.021,
+        "start": 0.054,
+        "finish": 3.0735,
+        "gain": [
+          [
+            0,
+            0
+          ],
+          [
+            0.54,
+            0
+          ],
+          [
+            0.92,
+            -0.632
+          ],
+          [
+            1,
+            -3.5
+          ]
+        ],
+        "playbackCurve": 0.976,
+        "role": "hina",
+        "speaker": 888753761,
+        "speed": 1.082,
+        "expression": 0.986,
+        "pace": 1
+      }
+    ]
+  },
+  {
+    "name": "window/found",
+    "sha256": "c6c9ccd903589c050f927691e4471e287e5bf927e035f1fdc37686507408335e",
+    "seconds": 3.9281,
+    "role": "ryo",
+    "speaker": 1368642336,
+    "reading": "あのいしたどってったらさ、ほこらがあったんだよ。",
+    "speed": 1.079,
+    "expression": 1.062,
+    "pace": 1,
+    "filter": "highpass=f=93,equalizer=f=263:t=q:w=1:g=1.04,equalizer=f=4100:t=q:w=.95:g=-1.25,lowpass=f=13450,volume=-0.529dB,alimiter=limit=.793:attack=4:release=72:level=disabled:latency=1",
+    "parts": [
+      {
+        "k": "e11",
+        "reading": "あのいし、たどってったらさ、ほこらがあったんだよ。",
+        "from": 0.013,
+        "to": 3.736,
+        "start": 0.034,
+        "finish": 3.9,
+        "gain": [
+          [
+            0,
+            0
+          ],
+          [
+            0.18,
+            -1
+          ],
+          [
+            0.23,
+            -6
+          ],
+          [
+            0.31,
+            -1
+          ],
+          [
+            0.47,
+            0
+          ],
+          [
+            0.568,
+            -2
+          ],
+          [
+            0.61,
+            -6
+          ],
+          [
+            0.7,
+            0
+          ],
+          [
+            1,
+            -1
+          ]
+        ],
+        "playbackCurve": 0.963,
+        "role": "ryo",
+        "speaker": 1368642336,
+        "speed": 1.079,
+        "expression": 1.062,
+        "pace": 1
+      }
+    ]
+  },
+  {
+    "name": "window/take-me",
+    "sha256": "d1bcbffe52a29f78138043a937762737e9b9e1235ebe494cccf1d5a0c21b5100",
+    "seconds": 3.7895,
+    "role": "hina",
+    "speaker": 888753761,
+    "reading": "ほんと？あした、つれてって。そのまえに、やたい！",
+    "speed": 1.09,
+    "expression": 1.097,
+    "pace": 1,
+    "filter": "highpass=f=93,equalizer=f=263:t=q:w=1:g=1.04,equalizer=f=4100:t=q:w=.95:g=-1.25,lowpass=f=13450,volume=0.551dB,alimiter=limit=.793:attack=4:release=72:level=disabled:latency=1",
+    "parts": [
+      {
+        "k": "e12",
+        "reading": "ほんと？あした、つれてって。そのまえに、やたい！",
+        "from": 0.089,
+        "to": 3.811,
+        "start": 0.032,
+        "finish": 3.7615,
+        "gain": [
+          [
+            0,
+            0
+          ],
+          [
+            0.54,
+            0
+          ],
+          [
+            0.92,
+            -0.632
+          ],
+          [
+            1,
+            -3.5
+          ]
+        ],
+        "playbackCurve": 0.998,
+        "role": "hina",
+        "speaker": 888753761,
+        "speed": 1.09,
+        "expression": 1.097,
+        "pace": 1
+      }
+    ]
+  },
+  {
+    "name": "window/different",
+    "sha256": "2b490e1d48e3c734f6620c8cdd4c83a6d6ac1d3b44822902904d5c207c67bed1",
+    "seconds": 4.8651,
+    "role": "shiori",
+    "speaker": 1325133120,
+    "reading": "あのうた、いえによってちがうの。あとできいてみて。",
+    "speed": 1.03,
+    "expression": 1.01,
+    "pace": 1,
+    "filter": "highpass=f=93,equalizer=f=263:t=q:w=1:g=1.04,equalizer=f=4100:t=q:w=.95:g=-1.25,lowpass=f=13450,volume=-4.237dB,alimiter=limit=.793:attack=4:release=72:level=disabled:latency=1",
+    "parts": [
+      {
+        "k": "e13",
+        "reading": "あのうた、いえによってちがうの。あとできいてみて。",
+        "from": 0.023,
+        "to": 2.498,
+        "start": 0.019,
+        "finish": 2.5891,
+        "gain": 0,
+        "playbackCurve": 0.963,
+        "role": "shiori",
+        "speaker": 1325133120,
+        "speed": 1.03,
+        "expression": 1.01,
+        "pace": 1
+      },
+      {
+        "k": "e13",
+        "reading": "あのうた、いえによってちがうの。あとできいてみて。",
+        "from": 2.652,
+        "to": 4.179,
+        "start": 3.2821,
+        "finish": 4.8371,
+        "gain": [
+          [
+            0,
+            0
+          ],
+          [
+            0.54,
+            0
+          ],
+          [
+            0.92,
+            -0.632
+          ],
+          [
+            1,
+            -3.5
+          ]
+        ],
+        "playbackCurve": 0.982,
+        "role": "shiori",
+        "speaker": 1325133120,
+        "speed": 1.03,
+        "expression": 1.01,
+        "pace": 1
+      }
+    ]
+  },
+  {
+    "name": "window/later",
+    "sha256": "49263034def5935c511eaf2be518835ffef0d0e9e1b6e5428a20d50616f5c414",
+    "seconds": 3.9396,
+    "role": "hina",
+    "speaker": 888753761,
+    "reading": "うん、あとで。いまはあっちで、いいにおい！",
+    "speed": 1.014,
+    "expression": 1,
+    "pace": 1,
+    "filter": "highpass=f=93,equalizer=f=263:t=q:w=1:g=1.04,equalizer=f=4100:t=q:w=.95:g=-1.25,lowpass=f=13450,volume=-0.310dB,alimiter=limit=.793:attack=4:release=72:level=disabled:latency=1",
+    "parts": [
+      {
+        "k": "e14",
+        "reading": "うん、あとで。いまは、あっちで、いいにおい！",
+        "from": 0.041,
+        "to": 3.882,
+        "start": 0.02,
+        "finish": 3.9116,
+        "gain": [
+          [
+            0,
+            0
+          ],
+          [
+            0.54,
+            0
+          ],
+          [
+            0.92,
+            -0.632
+          ],
+          [
+            1,
+            -3.5
+          ]
+        ],
+        "playbackCurve": 0.987,
+        "role": "hina",
+        "speaker": 888753761,
+        "speed": 1.014,
+        "expression": 1,
+        "pace": 1
+      }
+    ]
+  },
+  {
+    "name": "window/half",
+    "sha256": "a64199faf7e2152542541c369498009beb70834ecfe2baf153342964c8c4258f",
+    "seconds": 3.111,
+    "role": "hina",
+    "speaker": 888753761,
+    "reading": "あ、とうもろこし。あおい、はんぶんこ。",
+    "speed": 1.135,
+    "expression": 1.136,
+    "pace": 1,
+    "filter": "highpass=f=93,equalizer=f=263:t=q:w=1:g=1.04,equalizer=f=4100:t=q:w=.95:g=-1.25,lowpass=f=13450,volume=-2.405dB,alimiter=limit=.793:attack=4:release=72:level=disabled:latency=1",
+    "parts": [
+      {
+        "k": "e15",
+        "reading": "あ、とうもろこし。あおい、はんぶんこ。",
+        "from": 0.054,
+        "to": 2.981,
+        "start": 0.034,
+        "finish": 3.0829,
+        "gain": [
+          [
+            0,
+            0
+          ],
+          [
+            0.54,
+            0
+          ],
+          [
+            0.92,
+            -0.632
+          ],
+          [
+            1,
+            -3.5
+          ]
+        ],
+        "playbackCurve": 0.96,
+        "role": "hina",
+        "speaker": 888753761,
+        "speed": 1.135,
+        "expression": 1.136,
+        "pace": 1
+      }
+    ]
+  },
+  {
+    "name": "window/hot",
+    "sha256": "ef5b2e4ec54ba8cb4cf03c25945b76bd03c180374e5b93aaa0c6c131df80751c",
+    "seconds": 2.8594,
+    "role": "vendor",
+    "speaker": 2029042371,
+    "reading": "はいよ。あっついよ。はしっこ、もってね。",
+    "speed": 1.025,
+    "expression": 0.966,
+    "pace": 1,
+    "filter": "highpass=f=126,equalizer=f=770:t=q:w=1:g=1.14,lowpass=f=7300,volume=-1.465dB,alimiter=limit=.793:attack=4:release=72:level=disabled:latency=1",
+    "parts": [
+      {
+        "k": "e16",
+        "reading": "はいよ。あっついよ。はしっこ、もってね。",
+        "from": 0.127,
+        "to": 2.792,
+        "start": 0.032,
+        "finish": 2.8314,
+        "gain": [
+          [
+            0,
+            0
+          ],
+          [
+            0.54,
+            0
+          ],
+          [
+            0.92,
+            -0.632
+          ],
+          [
+            1,
+            -3.5
+          ]
+        ],
+        "playbackCurve": 0.952,
+        "role": "vendor",
+        "speaker": 2029042371,
+        "speed": 1.025,
+        "expression": 0.966,
+        "pace": 1
+      }
+    ]
+  },
+  {
+    "name": "window/burnt",
+    "sha256": "19be49fcf0a5408083f6e9afdca56a22a11d4b1b08ea550b4138ea9ccb431e4b",
+    "seconds": 3.544,
+    "role": "hina",
+    "speaker": 888753761,
+    "reading": "こっち、こげてる。あおい、これがいいんでしょ。",
+    "speed": 1.109,
+    "expression": 1.013,
+    "pace": 1,
+    "filter": "highpass=f=93,equalizer=f=263:t=q:w=1:g=1.04,equalizer=f=4100:t=q:w=.95:g=-1.25,lowpass=f=13450,volume=-3.365dB,alimiter=limit=.793:attack=4:release=72:level=disabled:latency=1",
+    "parts": [
+      {
+        "k": "e17",
+        "reading": "こっち、こげてる。あおい、これがいいんでしょ。",
+        "from": 0.041,
+        "to": 1.304,
+        "start": 0.044,
+        "finish": 1.3447,
+        "gain": -0.2,
+        "playbackCurve": 0.971,
+        "role": "hina",
+        "speaker": 888753761,
+        "speed": 1.109,
+        "expression": 1.013,
+        "pace": 1
+      },
+      {
+        "k": "e17",
+        "reading": "こっち、こげてる。あおい、これがいいんでしょ。",
+        "from": 1.471,
+        "to": 3.191,
+        "start": 1.7537,
+        "finish": 3.516,
+        "gain": [
+          [
+            0,
+            0
+          ],
+          [
+            0.54,
+            0
+          ],
+          [
+            0.92,
+            -0.632
+          ],
+          [
+            1,
+            -3.5
+          ]
+        ],
+        "playbackCurve": 0.976,
+        "role": "hina",
+        "speaker": 888753761,
+        "speed": 1.109,
+        "expression": 1.013,
+        "pace": 1
+      }
+    ]
+  },
+  {
+    "name": "window/you-too",
+    "sha256": "617f0dd604e9560666863a5e833c018458210a1967ec7f823daabe921108f27a",
+    "seconds": 2.0268,
+    "role": "ren",
+    "speaker": 2029042369,
+    "reading": "ひな、それ、すきだろ。",
+    "speed": 0.942,
+    "expression": 0.987,
+    "pace": 1,
+    "filter": "highpass=f=93,equalizer=f=263:t=q:w=1:g=1.04,equalizer=f=4100:t=q:w=.95:g=-1.25,lowpass=f=13450,volume=-1.146dB,alimiter=limit=.793:attack=4:release=72:level=disabled:latency=1",
+    "parts": [
+      {
+        "k": "la9",
+        "reading": "ひな、それ、すきだろ。",
+        "from": 0.153,
+        "to": 2.014,
+        "start": 0.044,
+        "finish": 1.9988,
+        "gain": [
+          [
+            0,
+            0
+          ],
+          [
+            0.54,
+            0
+          ],
+          [
+            0.92,
+            -0.632
+          ],
+          [
+            1,
+            -3.5
+          ]
+        ],
+        "playbackCurve": 0.952,
+        "role": "ren",
+        "speaker": 2029042369,
+        "speed": 0.942,
+        "expression": 0.987,
+        "pace": 1
+      }
+    ]
+  },
+  {
+    "name": "window/they-came",
+    "sha256": "3a57eac45b2ba398694423dc34fcd067a01648b08f12299f90444275bd8be8fa",
+    "seconds": 3.8468,
+    "role": "hina",
+    "speaker": 888753761,
+    "reading": "あれ、がっこうのちょうちん。もうはこんできたんだ。",
+    "speed": 1.01,
+    "expression": 0.963,
+    "pace": 1,
+    "filter": "highpass=f=93,equalizer=f=263:t=q:w=1:g=1.04,equalizer=f=4100:t=q:w=.95:g=-1.25,lowpass=f=13450,volume=-2.649dB,alimiter=limit=.793:attack=4:release=72:level=disabled:latency=1",
+    "parts": [
+      {
+        "k": "e19",
+        "reading": "あれ、がっこうのちょうちん。もうはこんできたんだ。",
+        "from": 0.091,
+        "to": 3.797,
+        "start": 0.019,
+        "finish": 3.8188,
+        "gain": [
+          [
+            0,
+            0
+          ],
+          [
+            0.54,
+            0
+          ],
+          [
+            0.92,
+            -0.632
+          ],
+          [
+            1,
+            -3.5
+          ]
+        ],
+        "playbackCurve": [
+          [
+            0,
+            0.983
+          ],
+          [
+            0.42,
+            0.992
+          ],
+          [
+            0.85,
+            0.958
+          ],
+          [
+            1,
+            0.93
+          ]
+        ],
+        "role": "hina",
+        "speaker": 888753761,
+        "speed": 1.01,
+        "expression": 0.963,
+        "pace": 1
+      }
+    ]
+  },
+  {
+    "name": "window/here-too",
+    "sha256": "4b31e68d3fa0c6d4b10516bd565b863a176568805c25768765765f76686694a6",
+    "seconds": 4.4382,
+    "role": "ryo",
+    "speaker": 1368642336,
+    "reading": "あしもと、みてみろよ。ここにも、あのいしがみっつ。",
+    "speed": 1.049,
+    "expression": 0.993,
+    "pace": 1,
+    "filter": "highpass=f=93,equalizer=f=263:t=q:w=1:g=1.04,equalizer=f=4100:t=q:w=.95:g=-1.25,lowpass=f=13450,volume=0.045dB,alimiter=limit=.793:attack=4:release=72:level=disabled:latency=1",
+    "parts": [
+      {
+        "k": "e20",
+        "reading": "あしもと、みてみろよ。ここにも、あのいしがみっつ。",
+        "from": 0.018,
+        "to": 4.31,
+        "start": 0.044,
+        "finish": 4.4102,
+        "gain": [
+          [
+            0,
+            0
+          ],
+          [
+            0.29,
+            0
+          ],
+          [
+            0.39,
+            -6
+          ],
+          [
+            0.464,
+            -2
+          ],
+          [
+            0.51,
+            0
+          ],
+          [
+            1,
+            -0.56
+          ]
+        ],
+        "playbackCurve": 0.983,
+        "role": "ryo",
+        "speaker": 1368642336,
+        "speed": 1.049,
+        "expression": 0.993,
+        "pace": 1
+      }
+    ]
+  },
+  {
+    "name": "window/that-house",
+    "sha256": "abfad8a7555767e5e6fbaa10c0438b5bfcf96254b4ea22f500a04b85eb8ffb1e",
+    "seconds": 2.8535,
+    "role": "shiori",
+    "speaker": 1325133120,
+    "reading": "れんくん。いまの、あのいえのうた。",
+    "speed": 1.164,
+    "expression": 0.967,
+    "pace": 1,
+    "filter": "highpass=f=93,equalizer=f=263:t=q:w=1:g=1.04,equalizer=f=4100:t=q:w=.95:g=-1.25,lowpass=f=13450,volume=-4.754dB,alimiter=limit=.793:attack=4:release=72:level=disabled:latency=1",
+    "parts": [
+      {
+        "k": "e21",
+        "reading": "れんくん。いまの、あのいえのうた。",
+        "from": 0.011,
+        "to": 2.752,
+        "start": 0.02,
+        "finish": 2.8255,
+        "gain": [
+          [
+            0,
+            0
+          ],
+          [
+            0.54,
+            0
+          ],
+          [
+            0.92,
+            -0.632
+          ],
+          [
+            1,
+            -3.5
+          ]
+        ],
+        "playbackCurve": 0.977,
+        "role": "shiori",
+        "speaker": 1325133120,
+        "speed": 1.164,
+        "expression": 0.967,
+        "pace": 1
+      }
+    ]
+  },
+  {
+    "name": "window/looking-up",
+    "sha256": "b9c7128256fa021f47326d30f1b52d60d960e89bec8ebeb71ee4e31cfa5795ea",
+    "seconds": 3.8934,
+    "role": "hina",
+    "speaker": 888753761,
+    "reading": "あのこ、ずっと、うえみてる。ちょうちんのした。",
+    "speed": 1.011,
+    "expression": 0.92,
+    "pace": 1,
+    "filter": "highpass=f=93,equalizer=f=263:t=q:w=1:g=1.04,equalizer=f=4100:t=q:w=.95:g=-1.25,lowpass=f=13450,volume=-2.991dB,alimiter=limit=.793:attack=4:release=72:level=disabled:latency=1",
+    "air": [
+      [
+        0,
+        0.19
+      ],
+      [
+        2.168,
+        0.129
+      ],
+      [
+        3.774,
+        0.291
+      ]
+    ],
+    "parts": [
+      {
+        "k": "e22",
+        "reading": "あのこ、ずっと、うえみてる。ちょうちんのした。",
+        "from": 0.045,
+        "to": 3.751,
+        "start": 0.013,
+        "finish": 3.8654,
+        "gain": [
+          [
+            0,
+            0
+          ],
+          [
+            0.54,
+            0
+          ],
+          [
+            0.92,
+            -0.632
+          ],
+          [
+            1,
+            -3.5
+          ]
+        ],
+        "playbackCurve": 0.962,
+        "role": "hina",
+        "speaker": 888753761,
+        "speed": 1.011,
+        "expression": 0.92,
+        "pace": 1
+      }
+    ]
+  },
+  {
+    "name": "window/anyone",
+    "sha256": "f39a5f581a4207b7d4dbb05c5ca9c432711426fadbeae0f2a19a00cccdae4819",
+    "seconds": 2.8595,
+    "role": "hina",
+    "speaker": 888753761,
+    "reading": "こんばんは。だれか、まってるの？",
+    "speed": 1.039,
+    "expression": 0.974,
+    "pace": 1,
+    "filter": "highpass=f=93,equalizer=f=263:t=q:w=1:g=1.04,equalizer=f=4100:t=q:w=.95:g=-1.25,lowpass=f=13450,volume=-2.778dB,alimiter=limit=.793:attack=4:release=72:level=disabled:latency=1",
+    "parts": [
+      {
+        "k": "e23",
+        "reading": "こんばんは。だれか、まってるの？",
+        "from": 0.047,
+        "to": 2.748,
+        "start": 0.015,
+        "finish": 2.8315,
+        "gain": [
+          [
+            0,
+            0
+          ],
+          [
+            0.54,
+            0
+          ],
+          [
+            0.92,
+            -0.632
+          ],
+          [
+            1,
+            -3.5
+          ]
+        ],
+        "playbackCurve": 0.959,
+        "role": "hina",
+        "speaker": 888753761,
+        "speed": 1.039,
+        "expression": 0.974,
+        "pace": 1
+      }
+    ]
+  },
+  {
+    "name": "window/out",
+    "sha256": "09b8449b082cec9212335d7fb19bd0de59b81bf1c8bcdeef0de86075cbb6cc3d",
+    "seconds": 0.9155,
+    "role": "girl",
+    "speaker": 1878365378,
+    "reading": "きえた。",
+    "speed": 1.02,
+    "expression": 0.87,
+    "pace": 0.92,
+    "filter": "highpass=f=93,equalizer=f=263:t=q:w=1:g=1.04,equalizer=f=4100:t=q:w=.95:g=-1.25,lowpass=f=13450,volume=-4.148dB,alimiter=limit=.793:attack=4:release=72:level=disabled:latency=1",
+    "air": [
+      [
+        0,
+        0.36
+      ],
+      [
+        0.317,
+        0.285
+      ],
+      [
+        0.844,
+        0.55
+      ]
+    ],
+    "parts": [
+      {
+        "k": "e24",
+        "reading": "きえた。",
+        "from": 0.112,
+        "to": 0.962,
+        "start": 0.016,
+        "finish": 0.8875,
+        "gain": [
+          [
+            0,
+            0
+          ],
+          [
+            0.54,
+            0
+          ],
+          [
+            0.92,
+            -0.632
+          ],
+          [
+            1,
+            -3.5
+          ]
+        ],
+        "playbackCurve": [
+          [
+            0,
+            0.983
+          ],
+          [
+            0.42,
+            0.992
+          ],
+          [
+            0.85,
+            0.958
+          ],
+          [
+            1,
+            0.93
+          ]
+        ],
+        "role": "girl",
+        "speaker": 1878365378,
+        "speed": 1.02,
+        "expression": 0.87,
+        "pace": 0.92
+      }
+    ]
+  },
+  {
+    "name": "window/thread",
+    "sha256": "644f6720d158ebbd88b5c9e9febb7402ff13cb3c07325a361bfdc831a037e651",
+    "seconds": 3.1872,
+    "role": "girl",
+    "speaker": 1878365378,
+    "reading": "もりのいりぐちに、しろいぬの、むすんであるの。",
+    "speed": 1.07,
+    "expression": 0.903,
+    "pace": 0.961,
+    "filter": "highpass=f=93,equalizer=f=263:t=q:w=1:g=1.04,equalizer=f=4100:t=q:w=.95:g=-1.25,lowpass=f=13450,volume=-4.615dB,alimiter=limit=.793:attack=4:release=72:level=disabled:latency=1",
+    "parts": [
+      {
+        "k": "la2",
+        "reading": "もりのいりぐちに、白い布、あるよね。",
+        "from": 0.109,
+        "to": 1.306,
+        "start": 0.01,
+        "finish": 1.1975,
+        "gain": -0.1,
+        "playbackCurve": 1.008,
+        "role": "girl",
+        "speaker": 1878365378,
+        "speed": 1.07,
+        "expression": 0.903,
+        "pace": 0.961
+      },
+      {
+        "k": "la2",
+        "reading": "もりのいりぐちに、白い布、あるよね。",
+        "from": 1.599,
+        "to": 2.389,
+        "start": 1.3355,
+        "finish": 2.113,
+        "gain": 0,
+        "playbackCurve": 1.016,
+        "role": "girl",
+        "speaker": 1878365378,
+        "speed": 1.07,
+        "expression": 0.903,
+        "pace": 0.961
+      },
+      {
+        "k": "la1",
+        "reading": "もりのいりぐち、しろいぬのが、むすんであるの。",
+        "from": 2.398,
+        "to": 3.427,
+        "start": 2.125,
+        "finish": 3.1592,
+        "gain": [
+          [
+            0,
+            0
+          ],
+          [
+            0.54,
+            0
+          ],
+          [
+            0.92,
+            -0.632
+          ],
+          [
+            1,
+            -3.5
+          ]
+        ],
+        "playbackCurve": 0.995,
+        "role": "girl",
+        "speaker": 1878365378,
+        "speed": 1.143,
+        "expression": 0.93,
+        "pace": 0.976
+      }
+    ]
+  },
+  {
+    "name": "window/tonight",
+    "sha256": "204f8c8a921839a395a3486063bbc51bd0f9f5cd0e5137efeb44c7668a5c7ced",
+    "seconds": 2.1678,
+    "role": "girl",
+    "speaker": 1878365378,
+    "reading": "こんや、あれ、こえないで。",
+    "speed": 1.086,
+    "expression": 0.921,
+    "pace": 0.951,
+    "filter": "highpass=f=93,equalizer=f=263:t=q:w=1:g=1.04,equalizer=f=4100:t=q:w=.95:g=-1.25,lowpass=f=13450,volume=-3.021dB,alimiter=limit=.793:attack=4:release=72:level=disabled:latency=1",
+    "air": [
+      [
+        0,
+        0.12
+      ],
+      [
+        1.12,
+        0.176
+      ],
+      [
+        2.115,
+        0.349
+      ]
+    ],
+    "parts": [
+      {
+        "k": "e26",
+        "reading": "こんや、あれ、こえないで。",
+        "from": 0.11,
+        "to": 2.226,
+        "start": 0.011,
+        "finish": 2.1398,
+        "gain": [
+          [
+            0,
+            0
+          ],
+          [
+            0.54,
+            0
+          ],
+          [
+            0.92,
+            -0.632
+          ],
+          [
+            1,
+            -3.5
+          ]
+        ],
+        "playbackCurve": 0.994,
+        "role": "girl",
+        "speaker": 1878365378,
+        "speed": 1.086,
+        "expression": 0.921,
+        "pace": 0.951
+      }
+    ]
+  },
+  {
+    "name": "window/even-you",
+    "sha256": "1d639f2ba2b76abc465148e94bab5cad9b5326dbf68193070a52b20c5215b8a6",
+    "seconds": 2.2843,
+    "role": "girl",
+    "speaker": 1878365378,
+    "reading": "ともだちのこえで、よばれても。",
+    "speed": 1.113,
+    "expression": 0.89,
+    "pace": 0.976,
+    "filter": "highpass=f=93,equalizer=f=263:t=q:w=1:g=1.04,equalizer=f=4100:t=q:w=.95:g=-1.25,lowpass=f=13450,volume=-3.030dB,alimiter=limit=.793:attack=4:release=72:level=disabled:latency=1",
+    "air": [
+      [
+        0,
+        0.164
+      ],
+      [
+        0.938,
+        0.113
+      ],
+      [
+        1.582,
+        0.313
+      ],
+      [
+        2.233,
+        0.52
+      ]
+    ],
+    "parts": [
+      {
+        "k": "e27",
+        "reading": "ともだちのこえで、よばれても。",
+        "from": 0.103,
+        "to": 1.372,
+        "start": 0.009,
+        "finish": 1.2434,
+        "gain": 0,
+        "playbackCurve": 1.028,
+        "role": "girl",
+        "speaker": 1878365378,
+        "speed": 1.113,
+        "expression": 0.89,
+        "pace": 0.976
+      },
+      {
+        "k": "e27",
+        "reading": "ともだちのこえで、よばれても。",
+        "from": 1.613,
+        "to": 2.516,
+        "start": 1.3404,
+        "finish": 2.2562,
+        "gain": [
+          [
+            0,
+            0
+          ],
+          [
+            0.54,
+            0
+          ],
+          [
+            0.92,
+            -0.632
+          ],
+          [
+            1,
+            -3.5
+          ]
+        ],
+        "playbackCurve": 0.986,
+        "role": "girl",
+        "speaker": 1878365378,
+        "speed": 1.113,
+        "expression": 0.89,
+        "pace": 0.976
+      }
+    ]
+  },
+  {
+    "name": "window/your-duty",
+    "sha256": "adad25a44f1d96d699360b50aa062ed86a84ee31addd663a4c3766367af8ae8d",
+    "seconds": 4.7752,
+    "role": "hina",
+    "speaker": 888753761,
+    "reading": "あのちょうちん、きみがもってきたの？がっこうの、とうばんで。",
+    "speed": 1.105,
+    "expression": 0.905,
+    "pace": 1,
+    "filter": "highpass=f=93,equalizer=f=263:t=q:w=1:g=1.04,equalizer=f=4100:t=q:w=.95:g=-1.25,lowpass=f=13450,volume=-4.024dB,alimiter=limit=.793:attack=4:release=72:level=disabled:latency=1",
+    "parts": [
+      {
+        "k": "e28",
+        "reading": "あのちょうちん、きみがもってきたの？がっこうの、とうばんで。",
+        "from": 0.075,
+        "to": 2.459,
+        "start": 0.035,
+        "finish": 2.4504,
+        "gain": 0.87,
+        "playbackCurve": 0.987,
+        "role": "hina",
+        "speaker": 888753761,
+        "speed": 1.105,
+        "expression": 0.905,
+        "pace": 1
+      },
+      {
+        "k": "e28",
+        "reading": "あのちょうちん、きみがもってきたの？がっこうの、とうばんで。",
+        "from": 2.642,
+        "to": 4.294,
+        "start": 3.0534,
+        "finish": 4.7472,
+        "gain": [
+          [
+            0,
+            0
+          ],
+          [
+            0.54,
+            0
+          ],
+          [
+            0.92,
+            -0.632
+          ],
+          [
+            1,
+            -3.5
+          ]
+        ],
+        "playbackCurve": [
+          [
+            0,
+            0.983
+          ],
+          [
+            0.42,
+            0.992
+          ],
+          [
+            0.85,
+            0.958
+          ],
+          [
+            1,
+            0.93
+          ]
+        ],
+        "role": "hina",
+        "speaker": 888753761,
+        "speed": 1.105,
+        "expression": 0.905,
+        "pace": 1
+      }
+    ]
+  },
+  {
+    "name": "window/already-on",
+    "sha256": "d6c35443eaa7bc60aec99007c54c8dcf7dd7d4ff7c3bcdddcbad3efdcb19b142",
+    "seconds": 4.8033,
+    "role": "girl",
+    "speaker": 1878365378,
+    "reading": "ううん。あれだけは、とうばんのこがくるまえに、つくの。",
+    "speed": 1.012,
+    "expression": 0.906,
+    "pace": 0.964,
+    "filter": "highpass=f=93,equalizer=f=263:t=q:w=1:g=1.04,equalizer=f=4100:t=q:w=.95:g=-1.25,lowpass=f=13450,volume=-2.334dB,alimiter=limit=.793:attack=4:release=72:level=disabled:latency=1",
+    "air": [
+      [
+        0,
+        0.23
+      ],
+      [
+        1.1,
+        0.134
+      ],
+      [
+        3.315,
+        0.212
+      ],
+      [
+        4.668,
+        0.358
+      ]
+    ],
+    "parts": [
+      {
+        "k": "e29",
+        "reading": "ううん。あれだけは、とうばんのこがくるまえに、つくの。",
+        "from": 0.118,
+        "to": 4.754,
+        "start": 0.022,
+        "finish": 4.7753,
+        "gain": [
+          [
+            0,
+            0
+          ],
+          [
+            0.54,
+            0
+          ],
+          [
+            0.92,
+            -0.632
+          ],
+          [
+            1,
+            -3.5
+          ]
+        ],
+        "playbackCurve": [
+          [
+            0,
+            0.983
+          ],
+          [
+            0.42,
+            0.992
+          ],
+          [
+            0.85,
+            0.958
+          ],
+          [
+            1,
+            0.93
+          ]
+        ],
+        "role": "girl",
+        "speaker": 1878365378,
+        "speed": 1.012,
+        "expression": 0.906,
+        "pace": 0.964
+      }
+    ]
+  },
+  {
+    "name": "window/your-stones",
+    "sha256": "1b24fd4966dc0917b754a37e62df0b26bcf3980c8f5f41b2789171e62f3208d7",
+    "seconds": 3.6895,
+    "role": "ryo",
+    "speaker": 1368642336,
+    "reading": "そこにある、みっつのいしも、もりのとおんなじだな。",
+    "speed": 1.158,
+    "expression": 0.937,
+    "pace": 1,
+    "filter": "highpass=f=93,equalizer=f=263:t=q:w=1:g=1.04,equalizer=f=4100:t=q:w=.95:g=-1.25,lowpass=f=13450,volume=-0.649dB,alimiter=limit=.793:attack=4:release=72:level=disabled:latency=1",
+    "parts": [
+      {
+        "k": "e30",
+        "reading": "そこにある、みっつのいしも、もりのとおんなじだな。",
+        "from": 0.033,
+        "to": 3.446,
+        "start": 0.046,
+        "finish": 3.6615,
+        "gain": [
+          [
+            0,
+            0
+          ],
+          [
+            0.54,
+            0
+          ],
+          [
+            0.92,
+            -0.632
+          ],
+          [
+            1,
+            -3.5
+          ]
+        ],
+        "playbackCurve": 0.944,
+        "role": "ryo",
+        "speaker": 1368642336,
+        "speed": 1.158,
+        "expression": 0.937,
+        "pace": 1
+      }
+    ]
+  },
+  {
+    "name": "window/which-way",
+    "sha256": "0dbcd6a03616113672d2c231d8dd1eed113d0e82a047ff7a0a7463387241bac0",
+    "seconds": 5.2754,
+    "role": "girl",
+    "speaker": 1878365378,
+    "reading": "かえるほう、まちがえないように。ちいさいの、ふたつでしょ。",
+    "speed": 0.963,
+    "expression": 0.9,
+    "pace": 0.927,
+    "filter": "highpass=f=93,equalizer=f=263:t=q:w=1:g=1.04,equalizer=f=4100:t=q:w=.95:g=-1.25,lowpass=f=13450,volume=-2.803dB,alimiter=limit=.793:attack=4:release=72:level=disabled:latency=1",
+    "parts": [
+      {
+        "k": "e31",
+        "reading": "かえるほう、まちがえないように。ちいさいの、ふたつでしょ。",
+        "from": 0.108,
+        "to": 2.492,
+        "start": 0.038,
+        "finish": 2.4657,
+        "gain": 0,
+        "playbackCurve": 0.982,
+        "role": "girl",
+        "speaker": 1878365378,
+        "speed": 0.963,
+        "expression": 0.9,
+        "pace": 0.927
+      },
+      {
+        "k": "e31",
+        "reading": "かえるほう、まちがえないように。ちいさいの、ふたつでしょ。",
+        "from": 2.922,
+        "to": 4.893,
+        "start": 3.1857,
+        "finish": 5.2474,
+        "gain": [
+          [
+            0,
+            0
+          ],
+          [
+            0.54,
+            0
+          ],
+          [
+            0.92,
+            -0.632
+          ],
+          [
+            1,
+            -3.5
+          ]
+        ],
+        "playbackCurve": 0.956,
+        "role": "girl",
+        "speaker": 1878365378,
+        "speed": 0.963,
+        "expression": 0.9,
+        "pace": 0.927
+      }
+    ]
+  },
+  {
+    "name": "window/ending",
+    "sha256": "08f5ea23fc3ef9f0dc2f872f8a6d22189303a941da728ac7d20e06461165557f",
+    "seconds": 2.7795,
+    "role": "ren",
+    "speaker": 2029042369,
+    "reading": "うた、どっちでおぼえてる？さいご。",
+    "speed": 1.04,
+    "expression": 0.953,
+    "pace": 1,
+    "filter": "highpass=f=93,equalizer=f=263:t=q:w=1:g=1.04,equalizer=f=4100:t=q:w=.95:g=-1.25,lowpass=f=13450,volume=-2.579dB,alimiter=limit=.793:attack=4:release=72:level=disabled:latency=1",
+    "parts": [
+      {
+        "k": "e32",
+        "reading": "うた、どっちでおぼえてる？さいご。",
+        "from": 0.139,
+        "to": 1.653,
+        "start": 0.041,
+        "finish": 1.6197,
+        "gain": 0,
+        "playbackCurve": 0.959,
+        "role": "ren",
+        "speaker": 2029042369,
+        "speed": 1.04,
+        "expression": 0.953,
+        "pace": 1
+      },
+      {
+        "k": "e32",
+        "reading": "うた、どっちでおぼえてる？さいご。",
+        "from": 1.678,
+        "to": 2.461,
+        "start": 1.9487,
+        "finish": 2.7515,
+        "gain": [
+          [
+            0,
+            0
+          ],
+          [
+            0.54,
+            0
+          ],
+          [
+            0.92,
+            -0.632
+          ],
+          [
+            1,
+            -3.5
+          ]
+        ],
+        "playbackCurve": [
+          [
+            0,
+            0.983
+          ],
+          [
+            0.42,
+            0.992
+          ],
+          [
+            0.85,
+            0.958
+          ],
+          [
+            1,
+            0.93
+          ]
+        ],
+        "role": "ren",
+        "speaker": 2029042369,
+        "speed": 1.04,
+        "expression": 0.953,
+        "pace": 1
+      }
+    ]
+  },
+  {
+    "name": "window/one-line",
+    "sha256": "91ad3a575d1463b7cd8392b7296b8b7b353116caebc29e7143a371df074c33ea",
+    "seconds": 5.8419,
+    "role": "girl",
+    "speaker": 1878365378,
+    "reading": "さいごのいちぎょうは、どっちもおんなじ。だれもうたわないけど。",
+    "speed": 0.966,
+    "expression": 0.88,
+    "pace": 0.95,
+    "filter": "highpass=f=93,equalizer=f=263:t=q:w=1:g=1.04,equalizer=f=4100:t=q:w=.95:g=-1.25,lowpass=f=13450,volume=-3.531dB,alimiter=limit=.793:attack=4:release=72:level=disabled:latency=1",
+    "air": [
+      [
+        0,
+        0.17
+      ],
+      [
+        2.157,
+        0.11
+      ],
+      [
+        3.813,
+        0.31
+      ],
+      [
+        5.023,
+        0.363
+      ],
+      [
+        5.971,
+        0.42
+      ]
+    ],
+    "parts": [
+      {
+        "k": "e33",
+        "reading": "さいごのいちぎょうは、どっちもおんなじ。だれもうたわないけど。",
+        "from": 0.139,
+        "to": 2.892,
+        "start": 0.032,
+        "finish": 2.8672,
+        "gain": -0.36,
+        "playbackCurve": 0.971,
+        "role": "girl",
+        "speaker": 1878365378,
+        "speed": 0.966,
+        "expression": 0.88,
+        "pace": 0.95
+      },
+      {
+        "k": "e33",
+        "reading": "さいごのいちぎょうは、どっちもおんなじ。だれもうたわないけど。",
+        "from": 3.22,
+        "to": 4.961,
+        "start": 3.9832,
+        "finish": 5.8139,
+        "gain": [
+          [
+            0,
+            0
+          ],
+          [
+            0.54,
+            0
+          ],
+          [
+            0.92,
+            -0.632
+          ],
+          [
+            1,
+            -3.5
+          ]
+        ],
+        "playbackCurve": 0.951,
+        "role": "girl",
+        "speaker": 1878365378,
+        "speed": 0.966,
+        "expression": 0.88,
+        "pace": 0.95
+      }
+    ]
+  },
+  {
+    "name": "window/promise",
+    "sha256": "fcbba36d9a2b52730b1bbeb9a2055ee4258df736cf40f7efdd565269616cd154",
+    "seconds": 6.5571,
+    "role": "aoi",
+    "speaker": 1937616896,
+    "reading": "わかった。しろいぬの、こえない。またあした。ひな、やどもどろっか。",
+    "speed": 1.046,
+    "expression": 0.863,
+    "pace": 1,
+    "filter": "highpass=f=93,equalizer=f=263:t=q:w=1:g=1.04,equalizer=f=4100:t=q:w=.95:g=-1.25,lowpass=f=13450,volume=-0.787dB,alimiter=limit=.793:attack=4:release=72:level=disabled:latency=1",
+    "air": [
+      [
+        0,
+        0.18
+      ],
+      [
+        2.91,
+        0.179
+      ],
+      [
+        3.978,
+        0.194
+      ],
+      [
+        5.156,
+        0.09
+      ]
+    ],
+    "parts": [
+      {
+        "k": "e34",
+        "reading": "わかった。しろいぬの、こえない。",
+        "from": 0.101,
+        "to": 2.771,
+        "start": 0.022,
+        "finish": 2.7162,
+        "gain": -0.56,
+        "playbackCurve": 0.991,
+        "role": "aoi",
+        "speaker": 1937616896,
+        "speed": 1.046,
+        "expression": 0.863,
+        "pace": 1
+      },
+      {
+        "k": "e35",
+        "reading": "また、あした。ひな、やど、もどろっか。",
+        "from": 0.13,
+        "to": 3.551,
+        "start": 3.1012,
+        "finish": 6.5291,
+        "gain": [
+          [
+            0,
+            0
+          ],
+          [
+            0.54,
+            0
+          ],
+          [
+            0.92,
+            -0.632
+          ],
+          [
+            1,
+            -3.5
+          ]
+        ],
+        "playbackCurve": 0.998,
+        "role": "aoi",
+        "speaker": 1937616896,
+        "speed": 1.036,
+        "expression": 0.932,
+        "pace": 1
+      }
+    ]
+  },
+  {
+    "name": "window/hold",
+    "sha256": "7bf09d8e6455fec1ac3cdadd94ef680620720416e70f36fb5919c658ad578842",
+    "seconds": 2.2625,
+    "role": "shiori",
+    "speaker": 1325133120,
+    "reading": "しっ、いっかい、とまって。",
+    "speed": 1.033,
+    "expression": 0.92,
+    "pace": 1,
+    "filter": "highpass=f=93,equalizer=f=263:t=q:w=1:g=1.04,equalizer=f=4100:t=q:w=.95:g=-1.25,lowpass=f=13450,volume=-3.587dB,alimiter=limit=.793:attack=4:release=72:level=disabled:latency=1",
+    "parts": [
+      {
+        "k": "la4",
+        "reading": "しっ、いっかい、とまって。",
+        "from": 0.011,
+        "to": 2.195,
+        "start": 0.015,
+        "finish": 2.2345,
+        "gain": [
+          [
+            0,
+            3.55
+          ],
+          [
+            0.22,
+            1.45
+          ],
+          [
+            0.43,
+            -0.6
+          ],
+          [
+            1,
+            -1.04
+          ]
+        ],
+        "playbackCurve": 0.984,
+        "role": "shiori",
+        "speaker": 1325133120,
+        "speed": 1.033,
+        "expression": 0.92,
+        "pace": 1
+      }
+    ]
+  },
+  {
+    "name": "window/step",
+    "sha256": "46f5b5d089f08d0bd0476f2708d4c5abdaac1dfc108d21ffa65624d8ffada43a",
+    "seconds": 1.5797,
+    "role": "ryo",
+    "speaker": 1368642336,
+    "reading": "いま、だれ、あるいた？",
+    "speed": 1.137,
+    "expression": 0.934,
+    "pace": 1,
+    "filter": "highpass=f=93,equalizer=f=263:t=q:w=1:g=1.04,equalizer=f=4100:t=q:w=.95:g=-1.25,lowpass=f=13450,volume=-3.325dB,alimiter=limit=.793:attack=4:release=72:level=disabled:latency=1",
+    "parts": [
+      {
+        "k": "sd6",
+        "reading": "いま、だれ、あるいた？",
+        "from": 0.008,
+        "to": 1.467,
+        "start": 0.011,
+        "finish": 1.5516,
+        "gain": [
+          [
+            0,
+            0
+          ],
+          [
+            0.54,
+            0
+          ],
+          [
+            0.92,
+            -0.632
+          ],
+          [
+            1,
+            -3.5
+          ]
+        ],
+        "playbackCurve": 0.947,
+        "role": "ryo",
+        "speaker": 1368642336,
+        "speed": 1.137,
+        "expression": 0.934,
+        "pace": 1
+      }
+    ]
+  },
+  {
+    "name": "window/pebble",
+    "sha256": "a6d9fc98e47f83d7cd4c4a4268ae3b0ab04e1907368b7811d6920a77ae6f8598",
+    "seconds": 1.8878,
+    "role": "ren",
+    "speaker": 2029042369,
+    "reading": "おれだよ。いし、けった。",
+    "speed": 1.101,
+    "expression": 0.965,
+    "pace": 1,
+    "filter": "highpass=f=93,equalizer=f=263:t=q:w=1:g=1.04,equalizer=f=4100:t=q:w=.95:g=-1.25,lowpass=f=13450,volume=-4.039dB,alimiter=limit=.793:attack=4:release=72:level=disabled:latency=1",
+    "parts": [
+      {
+        "k": "sd7",
+        "reading": "おれだよ。いし、けった。",
+        "from": 0.11,
+        "to": 1.897,
+        "start": 0.008,
+        "finish": 1.8598,
+        "gain": [
+          [
+            0,
+            0
+          ],
+          [
+            0.54,
+            0
+          ],
+          [
+            0.92,
+            -0.632
+          ],
+          [
+            1,
+            -3.5
+          ]
+        ],
+        "playbackCurve": 0.965,
+        "role": "ren",
+        "speaker": 2029042369,
+        "speed": 1.101,
+        "expression": 0.965,
+        "pace": 1
+      }
+    ]
+  },
+  {
+    "name": "window/behind",
+    "sha256": "ad5e85f7f7f5a7c58689f5e91a4da55ceee02b1fcf2035294c95a7ee8a9cf138",
+    "seconds": 1.7286,
+    "role": "shiori",
+    "speaker": 1325133120,
+    "reading": "れんくんの、うしろ。",
+    "speed": 1.109,
+    "expression": 0.914,
+    "pace": 1,
+    "filter": "highpass=f=93,equalizer=f=263:t=q:w=1:g=1.04,equalizer=f=4100:t=q:w=.95:g=-1.25,lowpass=f=13450,volume=-2.752dB,alimiter=limit=.793:attack=4:release=72:level=disabled:latency=1",
+    "air": [
+      [
+        0,
+        0.16
+      ],
+      [
+        0.63,
+        0.268
+      ],
+      [
+        1.649,
+        0.39
+      ]
+    ],
+    "parts": [
+      {
+        "k": "sd8",
+        "reading": "れんくんの、うしろ。",
+        "from": 0.018,
+        "to": 1.669,
+        "start": 0.009,
+        "finish": 1.7006,
+        "gain": [
+          [
+            0,
+            0
+          ],
+          [
+            0.54,
+            0
+          ],
+          [
+            0.92,
+            -0.632
+          ],
+          [
+            1,
+            -3.5
+          ]
+        ],
+        "playbackCurve": 0.976,
+        "role": "shiori",
+        "speaker": 1325133120,
+        "speed": 1.109,
+        "expression": 0.914,
+        "pace": 1
+      }
+    ]
+  },
+  {
+    "name": "window/never-mind",
+    "sha256": "e08960c307bc61403a4ee408e9fc931109836333a96008f1e2e830162fb410e9",
+    "seconds": 1.959,
+    "role": "shiori",
+    "speaker": 1325133120,
+    "reading": "なんでもない。いこ。",
+    "speed": 1.079,
+    "expression": 0.928,
+    "pace": 1,
+    "filter": "highpass=f=93,equalizer=f=263:t=q:w=1:g=1.04,equalizer=f=4100:t=q:w=.95:g=-1.25,lowpass=f=13450,volume=-4.095dB,alimiter=limit=.793:attack=4:release=72:level=disabled:latency=1",
+    "air": [
+      [
+        0,
+        0.12
+      ],
+      [
+        0.824,
+        0.26
+      ],
+      [
+        1.356,
+        0.361
+      ]
+    ],
+    "parts": [
+      {
+        "k": "sd9",
+        "reading": "なんでもない。いこっ。",
+        "from": 0.013,
+        "to": 1.837,
+        "start": 0.017,
+        "finish": 1.9309,
+        "gain": [
+          [
+            0,
+            0
+          ],
+          [
+            0.54,
+            0
+          ],
+          [
+            0.92,
+            -0.632
+          ],
+          [
+            1,
+            -3.5
+          ]
+        ],
+        "playbackCurve": 0.953,
+        "role": "shiori",
+        "speaker": 1325133120,
+        "speed": 1.079,
+        "expression": 0.928,
+        "pace": 1
+      }
+    ]
+  },
+  {
+    "name": "window/third",
+    "sha256": "61c0ebc5cfa33e7ff2ed5b298eeadd5a043f1d2e70bb71facd84c8aeaeabf5f8",
+    "seconds": 2.6829,
+    "role": "aoi",
+    "speaker": 1937616896,
+    "reading": "あれ、みっつめが、きこえない。",
+    "speed": 0.911,
+    "expression": 0.919,
+    "pace": 1,
+    "filter": "highpass=f=70,equalizer=f=205:t=q:w=.8:g=1.4,equalizer=f=2600:t=q:w=1.15:g=-3.5,lowpass=f=8500,volume=-4.196dB,alimiter=limit=.793:attack=4:release=72:level=disabled:latency=1",
+    "air": [
+      [
+        0,
+        0.324
+      ],
+      [
+        1.28,
+        0.287
+      ],
+      [
+        2.628,
+        0.425
+      ]
+    ],
+    "parts": [
+      {
+        "k": "e36",
+        "reading": "あれ、みっつめが、きこえない。",
+        "from": 0.151,
+        "to": 2.776,
+        "start": 0.006,
+        "finish": 2.6548,
+        "gain": [
+          [
+            0,
+            0
+          ],
+          [
+            0.54,
+            0
+          ],
+          [
+            0.92,
+            -0.632
+          ],
+          [
+            1,
+            -3.5
+          ]
+        ],
+        "playbackCurve": 0.991,
+        "role": "aoi",
+        "speaker": 1937616896,
+        "speed": 0.911,
+        "expression": 0.919,
+        "pace": 1
+      }
+    ]
+  },
+  {
+    "name": "window/air",
+    "sha256": "a7976ba921365f2e06fdef747976898fa424c76361ac0d65fd47c8a5deb4438a",
+    "seconds": 3.1957,
+    "role": "aoi",
+    "speaker": 1937616896,
+    "reading": "いきが、できる。バス？",
+    "speed": 0.887,
+    "expression": 0.865,
+    "pace": 0.87,
+    "filter": "highpass=f=70,equalizer=f=205:t=q:w=.8:g=1.4,equalizer=f=2600:t=q:w=1.15:g=-3.5,lowpass=f=8500,volume=-1.531dB,alimiter=limit=.793:attack=4:release=72:level=disabled:latency=1",
+    "air": [
+      [
+        0,
+        0.712
+      ],
+      [
+        0.558,
+        0.591
+      ],
+      [
+        1.12,
+        0.669
+      ],
+      [
+        1.758,
+        0.49
+      ],
+      [
+        2.616,
+        0.245
+      ],
+      [
+        3.347,
+        0.374
+      ]
+    ],
+    "parts": [
+      {
+        "k": "e3",
+        "reading": "あれ。いきが、できる。",
+        "from": 1.083,
+        "to": 2.729,
+        "start": 0.011,
+        "finish": 1.7418,
+        "gain": [
+          [
+            0,
+            0
+          ],
+          [
+            0.71,
+            0
+          ],
+          [
+            0.911,
+            -0.625
+          ],
+          [
+            1,
+            -3.9
+          ]
+        ],
+        "playbackCurve": 0.951,
+        "role": "aoi",
+        "speaker": 1937616896,
+        "speed": 0.887,
+        "expression": 0.865,
+        "pace": 0.87
+      },
+      {
+        "k": "t4b",
+        "reading": "バス。",
+        "from": 0.196,
+        "to": 0.976,
+        "start": 2.3668,
+        "finish": 3.1676,
+        "gain": [
+          [
+            0,
+            0
+          ],
+          [
+            0.71,
+            0
+          ],
+          [
+            0.911,
+            -0.625
+          ],
+          [
+            1,
+            -3.9
+          ]
+        ],
+        "playbackCurve": [
+          [
+            0,
+            1.027
+          ],
+          [
+            0.42,
+            0.98
+          ],
+          [
+            1,
+            0.928
+          ]
+        ],
+        "role": "aoi",
+        "speaker": 1937616896,
+        "speed": 0.867,
+        "expression": 0.911,
+        "pace": 1
+      }
+    ]
+  },
+  {
+    "name": "window/arrived",
+    "sha256": "1c2bb438faba5b3819dca3650579b565569d0734dbef7604d2faa77818e3bc27",
+    "seconds": 1.9148,
+    "role": "aoi",
+    "speaker": 1937616896,
+    "reading": "ひな。ほら、つい。",
+    "speed": 1.086,
+    "expression": 0.949,
+    "pace": 1,
+    "filter": "highpass=f=93,equalizer=f=240:t=q:w=1:g=1.75,equalizer=f=3280:t=q:w=1.24:g=-2,lowpass=f=10700,volume=-0.681dB,alimiter=limit=.793:attack=4:release=72:level=disabled:latency=1",
+    "air": [
+      [
+        0,
+        0.197
+      ],
+      [
+        0.79,
+        0.212
+      ],
+      [
+        1.117,
+        0.338
+      ],
+      [
+        1.755,
+        0.763
+      ]
+    ],
+    "parts": [
+      {
+        "k": "sd16",
+        "reading": "ひな。ほら、ついたよ。",
+        "from": 0.103,
+        "to": 0.781,
+        "start": 0.008,
+        "finish": 0.7041,
+        "gain": 0.1,
+        "playbackCurve": [
+          [
+            0,
+            1.027
+          ],
+          [
+            0.42,
+            0.98
+          ],
+          [
+            1,
+            0.928
+          ]
+        ],
+        "role": "aoi",
+        "speaker": 1937616896,
+        "speed": 1.086,
+        "expression": 0.949,
+        "pace": 1
+      },
+      {
+        "k": "sd16",
+        "reading": "ひな。ほら、ついたよ。",
+        "from": 1.054,
+        "to": 1.902,
+        "start": 1.0161,
+        "finish": 1.8867,
+        "gain": [
+          [
+            0,
+            -1
+          ],
+          [
+            0.5,
+            -0.361
+          ],
+          [
+            0.83,
+            -5
+          ],
+          [
+            1,
+            -29
+          ]
+        ],
+        "playbackCurve": [
+          [
+            0,
+            1.027
+          ],
+          [
+            0.42,
+            0.98
+          ],
+          [
+            1,
+            0.928
+          ]
+        ],
+        "role": "aoi",
+        "speaker": 1937616896,
+        "speed": 1.086,
+        "expression": 0.949,
+        "pace": 1
+      }
+    ]
+  },
+  {
+    "name": "window/driver",
+    "sha256": "93ae4ddd9ef06c1e6ebeeceedf711fdcf21652a67a5db7d5d902f9d3d7a55b65",
+    "seconds": 3.2191,
+    "role": "driver",
+    "speaker": 1310138977,
+    "reading": "つきましたよ。じゅうにじはん。おりられますか？",
+    "speed": 0.947,
+    "expression": 0.94,
+    "pace": 1,
+    "filter": "highpass=f=212,equalizer=f=1340:t=q:w=1.27:g=2.3,lowpass=f=3840,volume=-4.745dB,alimiter=limit=.793:attack=4:release=72:level=disabled:latency=1",
+    "parts": [
+      {
+        "k": "t4f",
+        "reading": "つきましたよ。じゅうにじはん。おりられますか？",
+        "from": 0.179,
+        "to": 3.316,
+        "start": 0.032,
+        "finish": 3.1911,
+        "gain": [
+          [
+            0,
+            0
+          ],
+          [
+            0.71,
+            0
+          ],
+          [
+            0.911,
+            -0.625
+          ],
+          [
+            1,
+            -3.9
+          ]
+        ],
+        "playbackCurve": 0.993,
+        "role": "driver",
+        "speaker": 1310138977,
+        "speed": 0.947,
+        "expression": 0.94,
+        "pace": 1
+      }
+    ]
+  },
+  {
+    "name": "window/alone",
+    "sha256": "322ac3a09bf862e7a217c0a55d43a0c8f139eb299e60bafa81fd897ab4a6ca8d",
+    "seconds": 5.6454,
+    "role": "aoi",
+    "speaker": 1937616896,
+    "reading": "はぐれたら、とけいだいのした。おれがいかなきゃ。",
+    "speed": 1.036,
+    "expression": 0.915,
+    "pace": 1,
+    "filter": "highpass=f=93,equalizer=f=240:t=q:w=1:g=1.75,equalizer=f=3280:t=q:w=1.24:g=-2,lowpass=f=10700,volume=-1.321dB,alimiter=limit=.793:attack=4:release=72:level=disabled:latency=1",
+    "air": [
+      [
+        0,
+        0.423
+      ],
+      [
+        1.337,
+        0.335
+      ],
+      [
+        2.153,
+        0.466
+      ],
+      [
+        3.378,
+        0.247
+      ],
+      [
+        4.593,
+        0.159
+      ],
+      [
+        5.63,
+        0.179
+      ]
+    ],
+    "parts": [
+      {
+        "k": "t4d",
+        "reading": "はぐれたら、とけいだいのした。",
+        "from": 0.079,
+        "to": 2.329,
+        "start": 0.027,
+        "finish": 2.3634,
+        "gain": [
+          [
+            0,
+            0
+          ],
+          [
+            0.71,
+            0
+          ],
+          [
+            0.911,
+            -0.625
+          ],
+          [
+            1,
+            -3.9
+          ]
+        ],
+        "playbackCurve": 0.963,
+        "role": "aoi",
+        "speaker": 1937616896,
+        "speed": 1.036,
+        "expression": 0.915,
+        "pace": 1
+      },
+      {
+        "k": "t4e",
+        "reading": "おれが、いかなきゃ。",
+        "from": 0.119,
+        "to": 1.987,
+        "start": 3.6994,
+        "finish": 5.6174,
+        "gain": [
+          [
+            0,
+            0
+          ],
+          [
+            0.71,
+            0
+          ],
+          [
+            0.911,
+            -0.625
+          ],
+          [
+            1,
+            -3.9
+          ]
+        ],
+        "playbackCurve": [
+          [
+            0,
+            1.027
+          ],
+          [
+            0.42,
+            0.98
+          ],
+          [
+            1,
+            0.928
+          ]
+        ],
+        "role": "aoi",
+        "speaker": 1937616896,
+        "speed": 1.01,
+        "expression": 1,
+        "pace": 1
+      }
+    ]
   }
 ]
