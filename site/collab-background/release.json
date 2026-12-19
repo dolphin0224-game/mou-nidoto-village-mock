@@ -1,14 +1,14 @@
 {
-  "id": "window-20261218",
-  "sourceRevision": "bf24f9ab14ae0eac7cf972e081723564e92ea063",
+  "id": "summer-20261220",
+  "sourceRevision": "83438f6fdd892201255af1ef3f11ca4ec2b92415",
   "sceneHash": "fd5ea9978bdfc54e3b1abfe7a15e53c2",
   "placements": 51764,
-  "game_url": "https://dolphin0224-game.github.io/mou-nidoto-village-mock/collab-background/?v=window-20261218",
+  "game_url": "https://dolphin0224-game.github.io/mou-nidoto-village-mock/collab-background/?v=summer-20261220",
   "changes": [
-    "夕食と廃村の「桔梗」を引き継ぎ、共同制作のUnity背景の配置を維持しています。"
+    "共同背景の配置とアセットは現状を維持し、共通の照明処理を含む背景確認ページも再ビルドしました。"
   ],
   "verification": [
-    "Unity背景の配置51,764件と、今回のボイス119本と音楽・効果音19本を含む配布用データを照合しました。"
+    "共同背景のUnity配置51,764件と既存アセットの一致を確認しました。"
   ],
   "unresolved": [
     "初回の読み込みと移動時の停止は引き続き改善対象です。"

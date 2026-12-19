@@ -1,23 +1,23 @@
 {
-  "id": "window-20261218",
+  "id": "summer-20261220",
   "deployment_status": "validated-for-publication",
-  "game_url": "https://dolphin0224-game.github.io/mou-nidoto-village-mock/?v=window-20261218",
-  "chapter_url": "https://dolphin0224-game.github.io/mou-nidoto-village-mock/?v=window-20261218&chapter=night-return",
-  "background_url": "https://dolphin0224-game.github.io/mou-nidoto-village-mock/collab-background/?v=window-20261218",
-  "source_commit": "bf24f9ab14ae0eac7cf972e081723564e92ea063",
+  "game_url": "https://dolphin0224-game.github.io/mou-nidoto-village-mock/?v=summer-20261220",
+  "chapter_url": "https://dolphin0224-game.github.io/mou-nidoto-village-mock/?v=summer-20261220&chapter=night-return",
+  "background_url": "https://dolphin0224-game.github.io/mou-nidoto-village-mock/collab-background/?v=summer-20261220",
+  "source_commit": "83438f6fdd892201255af1ef3f11ca4ec2b92415",
   "changes": [
-    "冒頭と二度目のバスを、窓側の席で手帳を叩く音と応える仕草でつなぎました。人物の演技、台詞、ボイス、音楽と字幕を更新しました。",
-    "五人の宿帳、三通りの寄り道、仲間が残した手帳の記録と時計台広場での再会をつなぎ、寄り道の古いセーブから再開するときの同行者を修正しました。",
-    "夕食と廃村の「桔梗」を引き継ぎ、共同制作のUnity背景の配置を維持しています。"
+    "最初のバスから初日のループ開始まで、夏の木立や肌、夕焼けと提灯、食卓の灯り、夜道の月明かり、崩壊後の赤い空を場面ごとに調整しました。白黒と花はUIに残しています。",
+    "二度目のバスも最初と同じ夏の日差しにそろえました。Unity Timelineで指定した光と色は探索時にも引き継げます。",
+    "共同背景の配置とアセットは現状を維持し、共通の照明処理を含む背景確認ページも再ビルドしました。"
   ],
   "verification": [
-    "PCの検証で、ゲームスタートから二度目の村で操作が戻るまでを陽菜の経路と蓮・栞の経路でそれぞれ記録。凌の寄り道は別に確認しました。",
-    "Unity Timeline 44場面を更新。56場面のシークと書き出し、ブラウザ版1227テストと本編・背景のビルドを確認しました。",
-    "Unity背景の配置51,764件と、今回のボイス119本と音楽・効果音19本を含む配布用データを照合しました。"
+    "Unity Timeline 56場面の85組と通常操作4地点をローカルで比較。最終版で陽菜と教室へ寄り、広場、夕食、祠、廃村の宿を経て二度目の降車後に歩けるところまでPCで確認しました。",
+    "Unityとブラウザの書き出しを照合し、1,232テストを通過。本編の再ビルドは確認済みの9ファイルと一致しました。",
+    "共同背景のUnity配置51,764件と既存アセットの一致を確認しました。"
   ],
   "unresolved": [
-    "今回の確認はPC向けです。スマートフォンは未検証です。",
-    "声は合成音声です。撮影写真の画像は同じタブ内の1枚で、撮影前のスキップなどで残らない場合があります。",
+    "PC向けの確認です。スマートフォンは今回の検証対象外です。",
+    "すべての選択肢の組み合わせを通した検証は行っていません。",
     "初回の読み込みと移動時の停止は引き続き改善対象です。"
   ],
   "notification": "not-sent"

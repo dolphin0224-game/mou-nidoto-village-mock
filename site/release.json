@@ -1,27 +1,27 @@
 {
-  "id": "window-20261218",
-  "builtAt": "2026-12-18T06:18:50.699Z",
+  "id": "summer-20261220",
+  "builtAt": "2026-12-19T16:57:18.122Z",
   "runtimeSchemaVersion": 2,
   "runtimeBundle": {
-    "file": "assets/index-BFJy-x23.js",
+    "file": "assets/index-Dq1u6N5G.js",
     "bytes": 21692,
-    "sha256": "9e5c5fab82682d5f303648b0caf8c8a2b18886bc9d3447ff2a2f504fe9cd5cd7"
+    "sha256": "5f5479640923a75cdfe8b91762077aae9594c9c681ac048b7c608db2a70fe096"
   },
   "runtimeBundles": [
     {
-      "file": "assets/index-BFJy-x23.js",
+      "file": "assets/index-Dq1u6N5G.js",
       "bytes": 21692,
-      "sha256": "9e5c5fab82682d5f303648b0caf8c8a2b18886bc9d3447ff2a2f504fe9cd5cd7"
+      "sha256": "5f5479640923a75cdfe8b91762077aae9594c9c681ac048b7c608db2a70fe096"
     },
     {
-      "file": "assets/main-OfOPid4u.js",
-      "bytes": 7120400,
-      "sha256": "07b6e7ae65e69f56116a72fdc97e08569927d9f88c5c4ed0fb3b5a0734ee6ef1"
+      "file": "assets/main-BFPjvSmB.js",
+      "bytes": 7140124,
+      "sha256": "599baaee220e327510466c0b643093fe12fbcc1a6084ba96c68a88f95649f5e0"
     },
     {
-      "file": "assets/preview-Dgop8A8w.js",
+      "file": "assets/preview-Bx0KULXJ.js",
       "bytes": 1119,
-      "sha256": "733e5fedce9b364d3fc57acf80f319d69ac9660d962f5c7813a993b04462178a"
+      "sha256": "76aabb74a294b6b6fa0b4cfb14168598ededd3cef1c9ff6d8bc0813d049733f7"
     },
     {
       "file": "assets/ridge-worker-BiGAw4zH.js",
@@ -29,21 +29,26 @@
       "sha256": "1a6f65d688f7c212da45edf7f943429c751bfd27ae36b2477628b0fd40520ed4"
     },
     {
-      "file": "collab-background/assets/index-9VxbUFiB.js",
-      "bytes": 3002253,
-      "sha256": "21dbfdc75ad5f077381e6635e49bb9f5cdf87022fefbe86dca7f6a64e83ec1b5"
+      "file": "collab-background/assets/index-u17vpFu0.js",
+      "bytes": 3002346,
+      "sha256": "123a3fd11442db969d420d0623e5d26c5ab30e51f9eb2857ab1cdd96b6719f1e"
     }
   ],
   "runtimeAssets": [
     {
-      "file": "assets/index-BFJy-x23.js",
-      "bytes": 21692,
-      "sha256": "9e5c5fab82682d5f303648b0caf8c8a2b18886bc9d3447ff2a2f504fe9cd5cd7"
-    },
-    {
       "file": "assets/index-BMxyf0vt.css",
       "bytes": 46698,
       "sha256": "c02b6c2820c120e71a99ab23bbee516ad95816923551365f1a324966f0ef11ac"
+    },
+    {
+      "file": "assets/index-Dq1u6N5G.js",
+      "bytes": 21692,
+      "sha256": "5f5479640923a75cdfe8b91762077aae9594c9c681ac048b7c608db2a70fe096"
+    },
+    {
+      "file": "assets/main-BFPjvSmB.js",
+      "bytes": 7140124,
+      "sha256": "599baaee220e327510466c0b643093fe12fbcc1a6084ba96c68a88f95649f5e0"
     },
     {
       "file": "assets/main-Bq6TqUOD.css",
@@ -51,14 +56,9 @@
       "sha256": "449f944d24a70a0994576448d58501aca278a869420fc5d4606eed3d806451ef"
     },
     {
-      "file": "assets/main-OfOPid4u.js",
-      "bytes": 7120400,
-      "sha256": "07b6e7ae65e69f56116a72fdc97e08569927d9f88c5c4ed0fb3b5a0734ee6ef1"
-    },
-    {
-      "file": "assets/preview-Dgop8A8w.js",
+      "file": "assets/preview-Bx0KULXJ.js",
       "bytes": 1119,
-      "sha256": "733e5fedce9b364d3fc57acf80f319d69ac9660d962f5c7813a993b04462178a"
+      "sha256": "76aabb74a294b6b6fa0b4cfb14168598ededd3cef1c9ff6d8bc0813d049733f7"
     },
     {
       "file": "assets/ridge-worker-BiGAw4zH.js",
@@ -66,20 +66,20 @@
       "sha256": "1a6f65d688f7c212da45edf7f943429c751bfd27ae36b2477628b0fd40520ed4"
     },
     {
-      "file": "collab-background/assets/index-9VxbUFiB.js",
-      "bytes": 3002253,
-      "sha256": "21dbfdc75ad5f077381e6635e49bb9f5cdf87022fefbe86dca7f6a64e83ec1b5"
-    },
-    {
       "file": "collab-background/assets/index-Be_hVYwk.css",
       "bytes": 1125,
       "sha256": "d12042617a88ecf1d838b377d371b55de88fdd9cebf4f5c40f1ccc55de1bbec4"
+    },
+    {
+      "file": "collab-background/assets/index-u17vpFu0.js",
+      "bytes": 3002346,
+      "sha256": "123a3fd11442db969d420d0623e5d26c5ab30e51f9eb2857ab1cdd96b6719f1e"
     }
   ],
   "runtimeEntryPoints": [
     {
       "kind": "script",
-      "file": "assets/index-BFJy-x23.js"
+      "file": "assets/index-Dq1u6N5G.js"
     },
     {
       "kind": "stylesheet",
@@ -88,7 +88,7 @@
   ],
   "comparison": "quality-review/",
   "platform": "PC keyboard and mouse",
-  "source": "Window seat. 44 of 56 Unity Timeline scenes updated, from the opening bus to the first loop. Shared Unity village preserved.",
+  "source": "First summer. Scene-specific colour from the opening bus to the first loop in all 56 timelines. Carry continuous lighting into exploration, retaining the shared Unity village.",
   "collaboratorBackground": {
     "sourceRevision": "bcd602c6",
     "assets": [
@@ -164,7 +164,7 @@
       }
     ]
   },
-  "sourceCommit": "bf24f9ab14ae0eac7cf972e081723564e92ea063",
+  "sourceCommit": "83438f6fdd892201255af1ef3f11ca4ec2b92415",
   "collaboratorAsset": {
     "file": "assets/collab-refresh-20261210/refresh.glb.gz",
     "bytes": 2107523,
@@ -172,19 +172,9 @@
   },
   "dayOneAssets": [
     {
-      "file": "CREDITS.md",
-      "bytes": 2490,
-      "sha256": "f64771c22be1423cc2f28991672ad77bafa44c49a6f6719628ee86b5152ef4bf"
-    },
-    {
       "file": "assets/audio/higurashi.ogg",
       "bytes": 274160,
       "sha256": "eef59a2d4149b6238caf8a1e6900813ff7ed2573faa6a61f13befe406623c9ab"
-    },
-    {
-      "file": "assets/day1-polish/SOURCES.md",
-      "bytes": 12371,
-      "sha256": "abad56ff05871a469ce3bf39b90fbd75dd91d971838573073ff91d6d383a74f5"
     },
     {
       "file": "assets/day1-polish/approach.jpg",
@@ -452,6 +442,11 @@
       "sha256": "b8be879e3dbefa5f6d9ae560523326446ac998600623f0cd2e82de27cffe3dde"
     },
     {
+      "file": "assets/day1-polish/SOURCES.md",
+      "bytes": 12371,
+      "sha256": "abad56ff05871a469ce3bf39b90fbd75dd91d971838573073ff91d6d383a74f5"
+    },
+    {
       "file": "assets/day1-polish/stone-rend.wav",
       "bytes": 230700,
       "sha256": "ee3f0a1d66945e2a43608eaeee99019bdcebe42bd7582a93cfe3c4454dc3ea29"
@@ -592,11 +587,6 @@
       "sha256": "696b416780da2376928281814e1c468697a4df85ea3536776005710c5dfbbc5f"
     },
     {
-      "file": "assets/day1-voices/CREDITS.md",
-      "bytes": 6744,
-      "sha256": "6ce576d3d7c73a53cf565e42fdadf2d7e7b3c70b7fd2f68368c22fc503f771af"
-    },
-    {
       "file": "assets/day1-voices/alone-name.m4a",
       "bytes": 27665,
       "sha256": "e5b305ddd9cef15a51bc169c55129a23ad6e25c415a0339e4a95bf06539adfc2"
@@ -730,6 +720,11 @@
       "file": "assets/day1-voices/count-self.m4a",
       "bytes": 32390,
       "sha256": "244127b3a91339c5b3f1a1edffa67776f5b6ec37173bd87509747a1d28ea1d2b"
+    },
+    {
+      "file": "assets/day1-voices/CREDITS.md",
+      "bytes": 6744,
+      "sha256": "6ce576d3d7c73a53cf565e42fdadf2d7e7b3c70b7fd2f68368c22fc503f771af"
     },
     {
       "file": "assets/day1-voices/did-you-hear.m4a",
@@ -2085,6 +2080,11 @@
       "file": "assets/day1-voices/you-lead.m4a",
       "bytes": 51819,
       "sha256": "a2b04e5d47a2246621e9a5e732af5361de1fc5b1046ece6b6efe51140b102750"
+    },
+    {
+      "file": "CREDITS.md",
+      "bytes": 2490,
+      "sha256": "f64771c22be1423cc2f28991672ad77bafa44c49a6f6719628ee86b5152ef4bf"
     }
   ],
   "lightTextureAssets": [
@@ -3423,16 +3423,6 @@
         "sha256": "8f551d77d03b200455125f0dc2763030edcaa13a4200657d17152b3bfac07dd2"
       },
       {
-        "file": "collab-background/data/MossBase.jpg",
-        "bytes": 42185,
-        "sha256": "886c4cc4248399fa13f9111a18d3b40dac1a60c14a528c17cb75ba7ab0913976"
-      },
-      {
-        "file": "collab-background/data/RiverRock.jpg",
-        "bytes": 170786,
-        "sha256": "e5e5229811d89a6aa8a00bcbc9b9eee8619f1bd4f0dbe02b8bebc91b568b5dbb"
-      },
-      {
         "file": "collab-background/data/look.png",
         "bytes": 3059,
         "sha256": "292e55569663e7c62d96885ba62c49f5d7462b6b2432b0e427af6d506e6458c5"
@@ -3491,6 +3481,16 @@
         "file": "collab-background/data/mesh-9.bin.gz",
         "bytes": 9796780,
         "sha256": "42054fb9dd2b49b2ab29aad26d3c9364c3619fac1ba1ede64d27e542061620f8"
+      },
+      {
+        "file": "collab-background/data/MossBase.jpg",
+        "bytes": 42185,
+        "sha256": "886c4cc4248399fa13f9111a18d3b40dac1a60c14a528c17cb75ba7ab0913976"
+      },
+      {
+        "file": "collab-background/data/RiverRock.jpg",
+        "bytes": 170786,
+        "sha256": "e5e5229811d89a6aa8a00bcbc9b9eee8619f1bd4f0dbe02b8bebc91b568b5dbb"
       },
       {
         "file": "collab-background/data/texture-0.png",
@@ -4300,9 +4300,9 @@
       {
         "file": "collab-background/index.html",
         "bytes": 1385,
-        "sha256": "d14cd465fe9a0b2b233d42f25e300fcb737f54ecdfc0efa540d0aecfaf784c6c"
+        "sha256": "7172f8f28c6ec199fdb9b358f3f6e9014ad33337f6221859d6a4a2ae82e426ef"
       }
     ]
   },
-  "verifiedCommit": "b6d41ee3ccebe432d9ecd64dff925942ad845981"
+  "verifiedCommit": "0f665e802bbb319a8c3ce5bffc3a968efd882c87"
 }
