@@ -1,16 +1,16 @@
 {
-  "id": "summer-20261220",
-  "sourceRevision": "83438f6fdd892201255af1ef3f11ca4ec2b92415",
+  "id": "first-voices-20261220",
+  "sourceRevision": "a1f07aaf96d7fff3ab135e85da370ffdc2d320e9",
   "sceneHash": "fd5ea9978bdfc54e3b1abfe7a15e53c2",
   "placements": 51764,
-  "game_url": "https://dolphin0224-game.github.io/mou-nidoto-village-mock/collab-background/?v=summer-20261220",
+  "game_url": "https://dolphin0224-game.github.io/mou-nidoto-village-mock/collab-background/?v=first-voices-20261220",
   "changes": [
-    "共同背景の配置とアセットは現状を維持し、共通の照明処理を含む背景確認ページも再ビルドしました。"
+    "共同の村と夏の光は前回公開版のままです。"
   ],
   "verification": [
-    "共同背景のUnity配置51,764件と既存アセットの一致を確認しました。"
+    "Unityの村の配置51,764件に変更はありません。共同背景の確認ページも再ビルドして従来の公開内容と照合しました。"
   ],
   "unresolved": [
-    "初回の読み込みと移動時の停止は引き続き改善対象です。"
+    "初回の読込時間は通信環境と端末によって変わります。"
   ]
 }

@@ -1,24 +1,24 @@
 {
-  "id": "summer-20261220",
+  "id": "first-voices-20261220",
   "deployment_status": "validated-for-publication",
-  "game_url": "https://dolphin0224-game.github.io/mou-nidoto-village-mock/?v=summer-20261220",
-  "chapter_url": "https://dolphin0224-game.github.io/mou-nidoto-village-mock/?v=summer-20261220&chapter=night-return",
-  "background_url": "https://dolphin0224-game.github.io/mou-nidoto-village-mock/collab-background/?v=summer-20261220",
-  "source_commit": "83438f6fdd892201255af1ef3f11ca4ec2b92415",
+  "game_url": "https://dolphin0224-game.github.io/mou-nidoto-village-mock/?v=first-voices-20261220",
+  "chapter_url": "https://dolphin0224-game.github.io/mou-nidoto-village-mock/?v=first-voices-20261220&chapter=night-return",
+  "background_url": "https://dolphin0224-game.github.io/mou-nidoto-village-mock/collab-background/?v=first-voices-20261220",
+  "source_commit": "a1f07aaf96d7fff3ab135e85da370ffdc2d320e9",
   "changes": [
-    "最初のバスから初日のループ開始まで、夏の木立や肌、夕焼けと提灯、食卓の灯り、夜道の月明かり、崩壊後の赤い空を場面ごとに調整しました。白黒と花はUIに残しています。",
-    "二度目のバスも最初と同じ夏の日差しにそろえました。Unity Timelineで指定した光と色は探索時にも引き継げます。",
-    "共同背景の配置とアセットは現状を維持し、共通の照明処理を含む背景確認ページも再ビルドしました。"
+    "冒頭のバスから最初のループまで、仲間同士の軽口、村で聴く歌、夕食の会話、廃村での呼びかけを見直しました。12役の合成音声を複数の候補から選び、字幕と口の動きを合わせました。",
+    "後付けの息の重なりと、畑の足跡を調べた時の台詞の途切れを修正しました。採集帳の画面と操作案内も今回の本編に合わせました。",
+    "共同の村と夏の光は前回公開版のままです。"
   ],
   "verification": [
-    "Unity Timeline 56場面の85組と通常操作4地点をローカルで比較。最終版で陽菜と教室へ寄り、広場、夕食、祠、廃村の宿を経て二度目の降車後に歩けるところまでPCで確認しました。",
-    "Unityとブラウザの書き出しを照合し、1,232テストを通過。本編の再ビルドは確認済みの9ファイルと一致しました。",
-    "共同背景のUnity配置51,764件と既存アセットの一致を確認しました。"
+    "PC版でゲームスタートから陽菜と学校に寄り、祭り、夕食、祠、廃村を経て二度目のバスから降りて歩けるところまで確認しました。畑で足跡を調べる箇所は修正後に3通り確認しました。",
+    "Unityの全56場面を照合し、ブラウザ上で204か所の採用版と別テイクの呼び出しを確認。ローカルの自動テスト1,254件が通過しました。",
+    "Unityの村の配置51,764件に変更はありません。共同背景の確認ページも再ビルドして従来の公開内容と照合しました。"
   ],
   "unresolved": [
-    "PC向けの確認です。スマートフォンは今回の検証対象外です。",
-    "すべての選択肢の組み合わせを通した検証は行っていません。",
-    "初回の読み込みと移動時の停止は引き続き改善対象です。"
+    "一部の緊迫した台詞に合成音声特有の抑揚が残ります。",
+    "すべての選択肢の組み合わせでの通しプレイとスマートフォンは今回の対象外です。",
+    "初回の読込時間は通信環境と端末によって変わります。"
   ],
   "notification": "not-sent"
 }

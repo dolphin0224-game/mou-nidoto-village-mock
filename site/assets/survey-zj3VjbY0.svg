@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 708 445" fill="none">
+ <defs>
+  <g id="cedar" stroke-linecap="round" stroke-linejoin="round" stroke="#445c62">
+   <path fill="#bcc6bb" d="M0-16l-4 8h2l-5 5h3l-5 5L0 0l8 2-4-4h3L2-8h2Z"/>
+   <path d="M0-10V5m0-9-3-2m3 5 3-3M-4 5h7"/>
+  </g>
+  <g id="wood"><use xlink:href="#cedar" x="4" y="-12"/><use xlink:href="#cedar" x="-8" y="-4"/><use xlink:href="#cedar" x="14" y="-3"/><use xlink:href="#cedar" x="2" y="6"/></g>
+  <path id="fold" d="M0 0h354v445H0Z"/>
+  <linearGradient id="paper"><stop stop-color="#3c4029" stop-opacity=".09"/><stop offset=".14" stop-color="#f2f5ee" stop-opacity=".05"/><stop offset=".89" stop-color="#ffffff" stop-opacity=".05"/><stop offset="1" stop-opacity=".07"/></linearGradient>
+  <pattern id="hatch" width="4" height="6" patternTransform="rotate(41)" patternUnits="userSpaceOnUse"><path d="M1 0v6" stroke="#1f4354" stroke-width=".6"/></pattern>
+  <path id="foothills" d="M-25 116Q5 93 23 101Q61 109 88 75C124 22 127 67 154 44S164 19 198-5"/>
+  <path id="eastern" d="M732 98Q690 95 664 130T634 188C628 231 575 227 583 264S543 280 559 323"/>
+  <path id="hill" d="M-32 8L-16-5l6 5L1-14L15 2l5-7 9 11M-24 8l17-7M-9 4L0-7 9 5M2-4l6 4M-4 1l4-7m1 4-2 4M15 5l5-8m1 2 3 5"/>
+  <path id="river" d="M-6 173Q32 191 82 180T172 187C213 214 247 187 294 202S369 221 434 197Q470 184 522 195Q580 213 601 171C616 123 585 80 559 58C537 39 576-4 590-10"/>
+ </defs>
+ <g fill="url(#paper)"><use xlink:href="#fold"/><use xlink:href="#fold" x="354"/></g>
+ <g stroke="#646f5e" opacity=".33">
+  <use xlink:href="#foothills"/><use xlink:href="#foothills" y="6"/><use xlink:href="#foothills" x="2" y="15"/><use xlink:href="#foothills" y="26"/><use xlink:href="#foothills" y="35"/><use xlink:href="#foothills" x="6" y="44"/>
+  <use xlink:href="#eastern"/><use xlink:href="#eastern" x="9"/><use xlink:href="#eastern" x="16"/><use xlink:href="#eastern" x="23" y="3"/><use xlink:href="#eastern" x="37" y="6"/><use xlink:href="#eastern" x="49" y="5"/>
+  <path d="M308 3q37 35 88 18T483-8M314-3q36 27 78 16T450-7M320-10q42 28 96-3M157 456q36-30 68-13T276 450M12 329q38-18 17-48T8 247M700 33q-67-9-85 36m100-25q-64-8-97 31m84-21q-54-3-80 26M667 450q-36-48 47-104M655 450q-41-55 52-120M642 450q-39-55 41-125"/>
+ </g>
+ <path d="M0 0h175q-10 23-34 30Q100 36 76 65T0 88ZM708 145q-56 34-55 69t-46 58l6 41 95-16z" opacity=".34" fill="url(#hatch)"/>
+ <g stroke="#55707a" stroke-width="1.1" opacity=".7">
+  <use xlink:href="#hill" x="122" y="94"/><use xlink:href="#hill" x="161" y="83"/><use xlink:href="#hill" x="145" y="112"/>
+  <use xlink:href="#hill" x="378" y="116"/><use xlink:href="#hill" x="412" y="125"/>
+  <use xlink:href="#hill" x="611" y="262"/><use xlink:href="#hill" x="645" y="277"/>
+  <use xlink:href="#hill" x="184" y="327"/>
+ </g>
+ <g opacity=".84">
+  <use xlink:href="#river" stroke="#496f81" stroke-width="11"/><use xlink:href="#river" stroke="#9cbcc6" stroke-width="9.5"/><use xlink:href="#river" stroke="#e3ede5" stroke-dasharray="3 5 27 8" stroke-width="1.3"/>
+ </g>
+ <g opacity=".63">
+  <use xlink:href="#wood" x="182" y="143"/><use xlink:href="#wood" x="73" y="136"/><use xlink:href="#wood" x="206" y="114"/>
+  <use xlink:href="#cedar" x="265" y="126"/><use xlink:href="#wood" x="374" y="168"/><use xlink:href="#wood" x="506" y="153"/><use xlink:href="#wood" x="564" y="134"/>
+  <use xlink:href="#wood" x="165" y="242"/><use xlink:href="#cedar" x="43" y="221"/><use xlink:href="#cedar" x="188" y="236"/>
+  <use xlink:href="#wood" x="234" y="344"/><use xlink:href="#cedar" x="122" y="345"/><use xlink:href="#wood" x="346" y="338"/>
+  <use xlink:href="#wood" x="539" y="293"/><use xlink:href="#wood" x="559" y="330"/><use xlink:href="#wood" x="637" y="323"/><use xlink:href="#cedar" x="586" y="338"/>
+  <use xlink:href="#cedar" x="208" y="420"/><use xlink:href="#cedar" x="183" y="429"/><use xlink:href="#wood" x="538" y="433"/>
+ </g>
+ <g transform="translate(651,66)" stroke="#263e48">
+  <circle r="21"/><circle r="25" stroke-dasharray="1 4"/><path d="M0-33l6 32-6 34-6-34ZM-31 0h62M0-33V32"/>
+  <path d="M0-33l6 32-6 3Z M0 33l-6-34 6 3Z" fill="#263e48"/>
+  <text stroke="none" y="-39" fill="#203947" font-family="serif" text-anchor="middle" font-size="15">北</text>
+ </g>
+ <path d="M4 4H704V441H4ZM8 8H700V437H8Z" opacity=".57" stroke="#667579" stroke-width=".75"/>
+</svg>
