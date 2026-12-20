@@ -1,27 +1,27 @@
 {
-  "id": "first-voices-20261220",
-  "builtAt": "2026-12-20T10:34:37.668Z",
+  "id": "first-voices-entry-20261220",
+  "builtAt": "2026-12-20T11:06:05.965Z",
   "runtimeSchemaVersion": 2,
   "runtimeBundle": {
-    "file": "assets/index-Vx2JjVGQ.js",
+    "file": "assets/index-lpPajfk3.js",
     "bytes": 26160,
-    "sha256": "bdcae4885960f7b747ec608ac0f0c2e876a98c141db94f6961ea080a0cb4b98e"
+    "sha256": "722f828b4fd35ea93e9c86c22b84261d77a4a291b9829d577938fda56e7c152d"
   },
   "runtimeBundles": [
     {
-      "file": "assets/index-Vx2JjVGQ.js",
+      "file": "assets/index-lpPajfk3.js",
       "bytes": 26160,
-      "sha256": "bdcae4885960f7b747ec608ac0f0c2e876a98c141db94f6961ea080a0cb4b98e"
+      "sha256": "722f828b4fd35ea93e9c86c22b84261d77a4a291b9829d577938fda56e7c152d"
     },
     {
-      "file": "assets/main-lxdlAYed.js",
-      "bytes": 7214930,
-      "sha256": "3f7cd2f8738f6a67c5202f52fb7acf7d8a92e7a728e9885bd9585c7e02e8d20e"
+      "file": "assets/main-CCsJNvpJ.js",
+      "bytes": 7215313,
+      "sha256": "57d31c1f9b7743c8b2a274134cc6f47aa7855d5d4469be281d4161d47b2545f9"
     },
     {
-      "file": "assets/preview-DYkZJgwB.js",
+      "file": "assets/preview-D-Rx25j2.js",
       "bytes": 1119,
-      "sha256": "4a3f374f49ed7bbbe0d8417d30565a1ae07ac7a3a16c3cc5b37ea3bb765f21f4"
+      "sha256": "4b5989f1a017dc30df21438a0449652294c835d04ac1d10e68a56200e4bbde29"
     },
     {
       "file": "assets/ridge-worker-BiGAw4zH.js",
@@ -41,9 +41,14 @@
       "sha256": "be3e2cd2cec3895af5787e98499784b76c811a8628a48834c3bdc032c517a48e"
     },
     {
-      "file": "assets/index-Vx2JjVGQ.js",
+      "file": "assets/index-lpPajfk3.js",
       "bytes": 26160,
-      "sha256": "bdcae4885960f7b747ec608ac0f0c2e876a98c141db94f6961ea080a0cb4b98e"
+      "sha256": "722f828b4fd35ea93e9c86c22b84261d77a4a291b9829d577938fda56e7c152d"
+    },
+    {
+      "file": "assets/main-CCsJNvpJ.js",
+      "bytes": 7215313,
+      "sha256": "57d31c1f9b7743c8b2a274134cc6f47aa7855d5d4469be281d4161d47b2545f9"
     },
     {
       "file": "assets/main-DVRGc739.css",
@@ -51,14 +56,9 @@
       "sha256": "6adc99a4391a8ee1eefdb15b42b68fc37c357b6dc671b5fc417ee1795af16e4f"
     },
     {
-      "file": "assets/main-lxdlAYed.js",
-      "bytes": 7214930,
-      "sha256": "3f7cd2f8738f6a67c5202f52fb7acf7d8a92e7a728e9885bd9585c7e02e8d20e"
-    },
-    {
-      "file": "assets/preview-DYkZJgwB.js",
+      "file": "assets/preview-D-Rx25j2.js",
       "bytes": 1119,
-      "sha256": "4a3f374f49ed7bbbe0d8417d30565a1ae07ac7a3a16c3cc5b37ea3bb765f21f4"
+      "sha256": "4b5989f1a017dc30df21438a0449652294c835d04ac1d10e68a56200e4bbde29"
     },
     {
       "file": "assets/ridge-worker-BiGAw4zH.js",
@@ -79,7 +79,7 @@
   "runtimeEntryPoints": [
     {
       "kind": "script",
-      "file": "assets/index-Vx2JjVGQ.js"
+      "file": "assets/index-lpPajfk3.js"
     },
     {
       "kind": "stylesheet",
@@ -88,7 +88,7 @@
   ],
   "comparison": "quality-review/",
   "platform": "PC keyboard and mouse",
-  "source": "First-day dialogue and voices. Timed alternate readings, caption and mouth sync and the field notebook UI. Retains the shared Unity village and summer lighting.",
+  "source": "First-day dialogue and voices. Timed alternate readings, caption and mouth sync and the field notebook UI. Ready the opening voice with the cast on a cold connection. Retains the shared Unity village and summer lighting.",
   "collaboratorBackground": {
     "sourceRevision": "bcd602c6",
     "assets": [
@@ -164,7 +164,7 @@
       }
     ]
   },
-  "sourceCommit": "a1f07aaf96d7fff3ab135e85da370ffdc2d320e9",
+  "sourceCommit": "21e0b25c62e6b8ba09b9cee61e37dcf903a101de",
   "collaboratorAsset": {
     "file": "assets/collab-refresh-20261210/refresh.glb.gz",
     "bytes": 2107523,
@@ -5139,5 +5139,5 @@
       }
     ]
   },
-  "verifiedCommit": "c703702ce6039150d153d5bbea11cebf0fef5d42"
+  "verifiedCommit": "a61e705cf2dad950bb6c2ab172226048ce207bf9"
 }

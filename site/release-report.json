@@ -1,18 +1,18 @@
 {
-  "id": "first-voices-20261220",
+  "id": "first-voices-entry-20261220",
   "deployment_status": "validated-for-publication",
-  "game_url": "https://dolphin0224-game.github.io/mou-nidoto-village-mock/?v=first-voices-20261220",
-  "chapter_url": "https://dolphin0224-game.github.io/mou-nidoto-village-mock/?v=first-voices-20261220&chapter=night-return",
-  "background_url": "https://dolphin0224-game.github.io/mou-nidoto-village-mock/collab-background/?v=first-voices-20261220",
-  "source_commit": "a1f07aaf96d7fff3ab135e85da370ffdc2d320e9",
+  "game_url": "https://dolphin0224-game.github.io/mou-nidoto-village-mock/?v=first-voices-entry-20261220",
+  "chapter_url": "https://dolphin0224-game.github.io/mou-nidoto-village-mock/?v=first-voices-entry-20261220&chapter=night-return",
+  "background_url": "https://dolphin0224-game.github.io/mou-nidoto-village-mock/collab-background/?v=first-voices-entry-20261220",
+  "source_commit": "21e0b25c62e6b8ba09b9cee61e37dcf903a101de",
   "changes": [
     "冒頭のバスから最初のループまで、仲間同士の軽口、村で聴く歌、夕食の会話、廃村での呼びかけを見直しました。12役の合成音声を複数の候補から選び、字幕と口の動きを合わせました。",
-    "後付けの息の重なりと、畑の足跡を調べた時の台詞の途切れを修正しました。採集帳の画面と操作案内も今回の本編に合わせました。",
+    "後付けの息の重なりと、畑の足跡を調べた時の台詞の途切れを修正しました。採集帳の画面と操作案内も今回の本編に合わせました。学校・広場・鳥居などで、初回読み込み中に台詞の冒頭が欠けてしまう問題にも対処しました。",
     "共同の村と夏の光は前回公開版のままです。"
   ],
   "verification": [
-    "PC版でゲームスタートから陽菜と学校に寄り、祭り、夕食、祠、廃村を経て二度目のバスから降りて歩けるところまで確認しました。畑で足跡を調べる箇所は修正後に3通り確認しました。",
-    "Unityの全56場面を照合し、ブラウザ上で204か所の採用版と別テイクの呼び出しを確認。ローカルの自動テスト1,254件が通過しました。",
+    "初回公開版では冒頭から陽菜と学校、祭り、夕食、祠、廃村を経て再度の降車まで確認。発話冒頭の改善版で音声配信を約0.44秒遅らせ、校庭、広場、鳥居で3つの台詞の最初の音を実録音で確認しました。",
+    "Unityの全56場面を照合し、ブラウザ上で204か所の採用版と別テイクの呼び出しを確認。ローカルの自動テスト1,259件が通過しました。",
     "Unityの村の配置51,764件に変更はありません。共同背景の確認ページも再ビルドして従来の公開内容と照合しました。"
   ],
   "unresolved": [
