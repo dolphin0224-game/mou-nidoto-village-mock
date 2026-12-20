@@ -164,7 +164,7 @@
       }
     ]
   },
-  "sourceCommit": "ddfaf24317b74e477833572488a7b44b81ad1166",
+  "sourceCommit": "5cf09a5bf3ed2e7d1f4e8b96dc09346586ad459c",
   "collaboratorAsset": {
     "file": "assets/collab-refresh-20261210/refresh.glb.gz",
     "bytes": 2107523,
@@ -5169,5 +5169,5 @@
       }
     ]
   },
-  "verifiedCommit": "db5f81d6111c30eb3464849c29239d2fb0dc9ad1"
+  "verifiedCommit": "2a4b8a2a5c3aff2c412706c36fcc2acc9b970001"
 }
