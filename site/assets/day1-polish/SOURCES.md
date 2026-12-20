@@ -99,3 +99,7 @@ chopstick、kitchen、lens、page、shard、sleeve、tatami、through-stone、we
 knock-1～3、ink、pen、slide、floorboard、mouth-of-tunnel、follow、bag には前掲の Kenney RPG Audio の bookPlace1、bookPlace3、metalClick、doorClose_2、doorClose_3、metalLatch、cloth2 の OGG、qubodup のバス、teadrinker の風、既存の rest-sticks、paper-rail、seat-creak、glass-rim、leaf-gust と独自の筆触・楽器音を使用。原音の出典と CC0 表記は上の一覧を参照してください。録音機からの歌声は [台詞の配役と加工](../day1-voices/CREDITS.md) に記載しています。
 
 原音は前掲の「桔梗」と同じフォルダーに置き、VillageWebMock で `node tools/render-window.mjs <原音フォルダー> <ffmpeg.exeのパス>` を使います。人影の切り絵、手帳のスケッチと録音機も本作のために制作しました。
+
+## 初日の同席者、近くの衣擦れ
+
+`../seatmates/` の `sleeve-pad.wav`、`sleeve-tip.wav`、`cuff.wav`、`stitch.wav`、`shoulder.wav`、`seat.wav` は、上記 [Kenney RPG Audio](https://kenney.nl/assets/rpg-audio) の `cloth3.ogg` と `dropLeather.ogg`（CC0 1.0）を元にした手元の `cloth-fold.wav` と `ground-impact.wav` の一部を加工し、布を擦る音と押した時の振動を合成したもの。音声は含まない。24 kHz モノラル PCM。再生成は `node tools/bake-seatmates.mjs`。左右の定位と距離、音量、発音位置は Unity Timeline の音響トラックで指定する。

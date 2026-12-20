@@ -1,22 +1,22 @@
 {
-  "id": "first-voices-entry-20261220",
+  "id": "sleeve-and-seat-20261221",
   "deployment_status": "validated-for-publication",
-  "game_url": "https://dolphin0224-game.github.io/mou-nidoto-village-mock/?v=first-voices-entry-20261220",
-  "chapter_url": "https://dolphin0224-game.github.io/mou-nidoto-village-mock/?v=first-voices-entry-20261220&chapter=night-return",
-  "background_url": "https://dolphin0224-game.github.io/mou-nidoto-village-mock/collab-background/?v=first-voices-entry-20261220",
-  "source_commit": "21e0b25c62e6b8ba09b9cee61e37dcf903a101de",
+  "game_url": "https://dolphin0224-game.github.io/mou-nidoto-village-mock/?v=sleeve-and-seat-20261221",
+  "chapter_url": "https://dolphin0224-game.github.io/mou-nidoto-village-mock/?v=sleeve-and-seat-20261221&chapter=night-return",
+  "background_url": "https://dolphin0224-game.github.io/mou-nidoto-village-mock/collab-background/?v=sleeve-and-seat-20261221",
+  "source_commit": "ddfaf24317b74e477833572488a7b44b81ad1166",
   "changes": [
-    "冒頭のバスから最初のループまで、仲間同士の軽口、村で聴く歌、夕食の会話、廃村での呼びかけを見直しました。12役の合成音声を複数の候補から選び、字幕と口の動きを合わせました。",
-    "後付けの息の重なりと、畑の足跡を調べた時の台詞の途切れを修正しました。採集帳の画面と操作案内も今回の本編に合わせました。学校・広場・鳥居などで、初回読み込み中に台詞の冒頭が欠けてしまう問題にも対処しました。",
-    "共同の村と夏の光は前回公開版のままです。"
+    "冒頭のバス、学校への寄り道、夕食と写真、廃村の宿、二度目のバスで、聞き手の視線と表情、手の動き、カメラと音を更新しました。校庭では陽菜に手を振り返せます。合図を見送っても進みます。",
+    "夕食で選んだ写真の記憶が廃村の客室で葵の仕草に残ります。衣擦れや座席の音を6種類追加し、宿の階段の上端で足が止まる問題も修正しました。",
+    "共同制作の背景、夏の光、台詞とボイスは前の版を維持しています。"
   ],
   "verification": [
-    "初回公開版では冒頭から陽菜と学校、祭り、夕食、祠、廃村を経て再度の降車まで確認。発話冒頭の改善版で音声配信を約0.44秒遅らせ、校庭、広場、鳥居で3つの台詞の最初の音を実録音で確認しました。",
-    "Unityの全56場面を照合し、ブラウザ上で204か所の採用版と別テイクの呼び出しを確認。ローカルの自動テスト1,259件が通過しました。",
+    "公開前にPCブラウザのキーとクリックを自動操作して、新規開始から陽菜と学校、夕食、祠、廃村、二度目のバスと降車後の探索まで確認。もう一方の写真も夕食前から別途確認しました。",
+    "Unity Timelineの6本の変更と残る50本の演出データを照合。校庭の返事の全4設定と入力を見送る場合を確認。ローカルの自動テスト1,280件が通過しました。",
     "Unityの村の配置51,764件に変更はありません。共同背景の確認ページも再ビルドして従来の公開内容と照合しました。"
   ],
   "unresolved": [
-    "一部の緊迫した台詞に合成音声特有の抑揚が残ります。",
+    "手と袖の接触は衣服の厚みをもとに近似しており、角度によって指が少し入り込む場合があります。校庭に入る方向によっては二人の間に遠くの生徒が映ります。",
     "すべての選択肢の組み合わせでの通しプレイとスマートフォンは今回の対象外です。",
     "初回の読込時間は通信環境と端末によって変わります。"
   ],

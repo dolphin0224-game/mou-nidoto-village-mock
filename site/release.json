@@ -1,27 +1,27 @@
 {
-  "id": "first-voices-entry-20261220",
-  "builtAt": "2026-12-20T11:06:05.965Z",
+  "id": "sleeve-and-seat-20261221",
+  "builtAt": "2026-12-20T23:38:36.326Z",
   "runtimeSchemaVersion": 2,
   "runtimeBundle": {
-    "file": "assets/index-lpPajfk3.js",
-    "bytes": 26160,
-    "sha256": "722f828b4fd35ea93e9c86c22b84261d77a4a291b9829d577938fda56e7c152d"
+    "file": "assets/index-BKrhBbG8.js",
+    "bytes": 26304,
+    "sha256": "d48fcb0b5ed516d539619597e314e8189484e531e10d14aafc9313d49c7ed2b7"
   },
   "runtimeBundles": [
     {
-      "file": "assets/index-lpPajfk3.js",
-      "bytes": 26160,
-      "sha256": "722f828b4fd35ea93e9c86c22b84261d77a4a291b9829d577938fda56e7c152d"
+      "file": "assets/index-BKrhBbG8.js",
+      "bytes": 26304,
+      "sha256": "d48fcb0b5ed516d539619597e314e8189484e531e10d14aafc9313d49c7ed2b7"
     },
     {
-      "file": "assets/main-CCsJNvpJ.js",
-      "bytes": 7215313,
-      "sha256": "57d31c1f9b7743c8b2a274134cc6f47aa7855d5d4469be281d4161d47b2545f9"
+      "file": "assets/main-DVTA3w6h.js",
+      "bytes": 7386379,
+      "sha256": "1ecc6568dc5da7bc71c44bacd65090c01bbb44ccef63e5cf79a8684101f030c4"
     },
     {
-      "file": "assets/preview-D-Rx25j2.js",
+      "file": "assets/preview-jFXXXARd.js",
       "bytes": 1119,
-      "sha256": "4b5989f1a017dc30df21438a0449652294c835d04ac1d10e68a56200e4bbde29"
+      "sha256": "2c8df87f25a1a35713958946e81610f36daf005815d89048dcc7bc3d3b028515"
     },
     {
       "file": "assets/ridge-worker-BiGAw4zH.js",
@@ -36,29 +36,29 @@
   ],
   "runtimeAssets": [
     {
+      "file": "assets/index-BKrhBbG8.js",
+      "bytes": 26304,
+      "sha256": "d48fcb0b5ed516d539619597e314e8189484e531e10d14aafc9313d49c7ed2b7"
+    },
+    {
       "file": "assets/index-CP7hGhh0.css",
       "bytes": 53839,
       "sha256": "be3e2cd2cec3895af5787e98499784b76c811a8628a48834c3bdc032c517a48e"
     },
     {
-      "file": "assets/index-lpPajfk3.js",
-      "bytes": 26160,
-      "sha256": "722f828b4fd35ea93e9c86c22b84261d77a4a291b9829d577938fda56e7c152d"
+      "file": "assets/main-C_adokXk.css",
+      "bytes": 130528,
+      "sha256": "f6110595eb0bf336597c03cdac85ac01a5f22bf659cac56c551070cc318a56f8"
     },
     {
-      "file": "assets/main-CCsJNvpJ.js",
-      "bytes": 7215313,
-      "sha256": "57d31c1f9b7743c8b2a274134cc6f47aa7855d5d4469be281d4161d47b2545f9"
+      "file": "assets/main-DVTA3w6h.js",
+      "bytes": 7386379,
+      "sha256": "1ecc6568dc5da7bc71c44bacd65090c01bbb44ccef63e5cf79a8684101f030c4"
     },
     {
-      "file": "assets/main-DVRGc739.css",
-      "bytes": 130035,
-      "sha256": "6adc99a4391a8ee1eefdb15b42b68fc37c357b6dc671b5fc417ee1795af16e4f"
-    },
-    {
-      "file": "assets/preview-D-Rx25j2.js",
+      "file": "assets/preview-jFXXXARd.js",
       "bytes": 1119,
-      "sha256": "4b5989f1a017dc30df21438a0449652294c835d04ac1d10e68a56200e4bbde29"
+      "sha256": "2c8df87f25a1a35713958946e81610f36daf005815d89048dcc7bc3d3b028515"
     },
     {
       "file": "assets/ridge-worker-BiGAw4zH.js",
@@ -79,7 +79,7 @@
   "runtimeEntryPoints": [
     {
       "kind": "script",
-      "file": "assets/index-lpPajfk3.js"
+      "file": "assets/index-BKrhBbG8.js"
     },
     {
       "kind": "stylesheet",
@@ -88,7 +88,7 @@
   ],
   "comparison": "quality-review/",
   "platform": "PC keyboard and mouse",
-  "source": "First-day dialogue and voices. Timed alternate readings, caption and mouth sync and the field notebook UI. Ready the opening voice with the cast on a cold connection. Retains the shared Unity village and summer lighting.",
+  "source": "Sleeve and empty seat. Listener performances and contact cues across the opening bus, school detour, dinner and group photograph, deserted inn, and return bus. Optional wave. Matches six Unity Timeline sequences. Keeps the shared Unity map, lighting and voices.",
   "collaboratorBackground": {
     "sourceRevision": "bcd602c6",
     "assets": [
@@ -164,7 +164,7 @@
       }
     ]
   },
-  "sourceCommit": "21e0b25c62e6b8ba09b9cee61e37dcf903a101de",
+  "sourceCommit": "ddfaf24317b74e477833572488a7b44b81ad1166",
   "collaboratorAsset": {
     "file": "assets/collab-refresh-20261210/refresh.glb.gz",
     "bytes": 2107523,
@@ -443,8 +443,8 @@
     },
     {
       "file": "assets/day1-polish/SOURCES.md",
-      "bytes": 12371,
-      "sha256": "abad56ff05871a469ce3bf39b90fbd75dd91d971838573073ff91d6d383a74f5"
+      "bytes": 13006,
+      "sha256": "11007da149697c7d322e248a57ccb4a49e90440e76d7d9d8d33318ea79313288"
     },
     {
       "file": "assets/day1-polish/stone-rend.wav",
@@ -2917,6 +2917,36 @@
       "sha256": "a2b04e5d47a2246621e9a5e732af5361de1fc5b1046ece6b6efe51140b102750"
     },
     {
+      "file": "assets/seatmates/cuff.wav",
+      "bytes": 26156,
+      "sha256": "b04fad80d81b9dc2cd5abdf0fbfbc4e4c7bbfdaab1ebc88b296b24a1ef6375bd"
+    },
+    {
+      "file": "assets/seatmates/seat.wav",
+      "bytes": 44588,
+      "sha256": "f449606a2f3855bae9fa0a2e2cbce5ac7c13e4bfd83df125e6e23fa4283cce4d"
+    },
+    {
+      "file": "assets/seatmates/shoulder.wav",
+      "bytes": 28364,
+      "sha256": "e484efaf6266eb62f99fbe7faab989255f30f3b9517429719fa9592fd1be3da4"
+    },
+    {
+      "file": "assets/seatmates/sleeve-pad.wav",
+      "bytes": 11852,
+      "sha256": "996973f77f8f5f50326bac7bece7136bcc99646f20ca5d899b3f0428ecff54e2"
+    },
+    {
+      "file": "assets/seatmates/sleeve-tip.wav",
+      "bytes": 12236,
+      "sha256": "2cbf8a50149d864a10a106eb3007ef2603c2b29683a9d79617f3c63e514c4fd8"
+    },
+    {
+      "file": "assets/seatmates/stitch.wav",
+      "bytes": 32636,
+      "sha256": "1a2ade2f7002d1561dcf591efc3cf7ac2ebc491a7d8697bdd2d3618c1cf8c1b5"
+    },
+    {
       "file": "CREDITS.md",
       "bytes": 2490,
       "sha256": "f64771c22be1423cc2f28991672ad77bafa44c49a6f6719628ee86b5152ef4bf"
@@ -5139,5 +5169,5 @@
       }
     ]
   },
-  "verifiedCommit": "a61e705cf2dad950bb6c2ab172226048ce207bf9"
+  "verifiedCommit": "db5f81d6111c30eb3464849c29239d2fb0dc9ad1"
 }

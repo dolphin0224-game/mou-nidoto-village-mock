@@ -1,11 +1,11 @@
 {
-  "id": "first-voices-entry-20261220",
-  "sourceRevision": "21e0b25c62e6b8ba09b9cee61e37dcf903a101de",
+  "id": "sleeve-and-seat-20261221",
+  "sourceRevision": "ddfaf24317b74e477833572488a7b44b81ad1166",
   "sceneHash": "fd5ea9978bdfc54e3b1abfe7a15e53c2",
   "placements": 51764,
-  "game_url": "https://dolphin0224-game.github.io/mou-nidoto-village-mock/collab-background/?v=first-voices-entry-20261220",
+  "game_url": "https://dolphin0224-game.github.io/mou-nidoto-village-mock/collab-background/?v=sleeve-and-seat-20261221",
   "changes": [
-    "共同の村と夏の光は前回公開版のままです。"
+    "共同制作の背景、夏の光、台詞とボイスは前の版を維持しています。"
   ],
   "verification": [
     "Unityの村の配置51,764件に変更はありません。共同背景の確認ページも再ビルドして従来の公開内容と照合しました。"
