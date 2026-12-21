@@ -103,3 +103,7 @@ knock-1～3、ink、pen、slide、floorboard、mouth-of-tunnel、follow、bag �
 ## 初日の同席者、近くの衣擦れ
 
 `../seatmates/` の `sleeve-pad.wav`、`sleeve-tip.wav`、`cuff.wav`、`stitch.wav`、`shoulder.wav`、`seat.wav` は、上記 [Kenney RPG Audio](https://kenney.nl/assets/rpg-audio) の `cloth3.ogg` と `dropLeather.ogg`（CC0 1.0）を元にした手元の `cloth-fold.wav` と `ground-impact.wav` の一部を加工し、布を擦る音と押した時の振動を合成したもの。音声は含まない。24 kHz モノラル PCM。再生成は `node tools/bake-seatmates.mjs`。左右の定位と距離、音量、発音位置は Unity Timeline の音響トラックで指定する。
+
+### 寄り道の録音機と拳
+
+同じ制作環境で `../seatmates/knuckles.wav` は革の短い接触に布の擦れと手の低い響きを重ねました。`latch-in.wav` と `latch-out.wav` は録音機の押し込みと戻りでばねの二段目の間隔を変えたものです。上記 Kenney の CC0 1.0 の録音を加工し、本作のために合成した音を使用。再生成は `node tools/bake-seatmates.mjs`。手帳の再生は Timeline にある蓮の音声を参照し、別テイクや後付けの声の加工はありません。

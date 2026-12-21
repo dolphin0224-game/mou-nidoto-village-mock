@@ -1,24 +1,23 @@
 {
-  "id": "sleeve-and-seat-20261221",
+  "id": "stone-and-tape-20261222",
   "deployment_status": "validated-for-publication",
-  "game_url": "https://dolphin0224-game.github.io/mou-nidoto-village-mock/?v=sleeve-and-seat-20261221",
-  "chapter_url": "https://dolphin0224-game.github.io/mou-nidoto-village-mock/?v=sleeve-and-seat-20261221&chapter=night-return",
-  "background_url": "https://dolphin0224-game.github.io/mou-nidoto-village-mock/collab-background/?v=sleeve-and-seat-20261221",
-  "source_commit": "5cf09a5bf3ed2e7d1f4e8b96dc09346586ad459c",
+  "game_url": "https://dolphin0224-game.github.io/mou-nidoto-village-mock/?v=stone-and-tape-20261222",
+  "chapter_url": "https://dolphin0224-game.github.io/mou-nidoto-village-mock/?v=stone-and-tape-20261222&chapter=night-return",
+  "background_url": "https://dolphin0224-game.github.io/mou-nidoto-village-mock/collab-background/?v=stone-and-tape-20261222",
+  "source_commit": "424d64e3ef78c28956562016137ffa9bfd2a3207",
   "changes": [
-    "冒頭のバス、学校への寄り道、夕食と写真、廃村の宿、二度目のバスで、聞き手の視線と表情、手の動き、カメラと音を更新しました。校庭では陽菜に手を振り返せます。合図を見送っても進みます。",
-    "夕食で選んだ写真の記憶が廃村の客室で葵の仕草に残ります。衣擦れや座席の音を6種類追加し、宿の階段の上端で足が止まる問題も修正しました。",
+    "宿の客室で凌を選ぶと、畦道で凌の拳に自分の拳を合わせられます。蓮と栞を選ぶと、録音を残し、手帳で蓮の声を聴き返せます。どちらも合図を見送って進めます。",
+    "台詞を聞く側の表情や目線、手元の仕草と効果音、広場でのやり取りを更新しました。宿の客室から歩き出すときの高さも調整しています。",
     "共同制作の背景、夏の光、台詞とボイスは前の版を維持しています。"
   ],
   "verification": [
-    "公開前にPCブラウザのキーとクリックを自動操作して、新規開始から陽菜と学校、夕食、祠、廃村、二度目のバスと降車後の探索まで確認。もう一方の写真も夕食前から別途確認しました。",
-    "Unity Timelineの6本の変更と残る50本の演出データを照合。校庭の返事の全4設定と入力を見送る場合を確認。ローカルの自動テスト1,280件が通過しました。",
-    "Unityの村の配置51,764件に変更はありません。共同背景の確認ページも再ビルドして従来の公開内容と照合しました。",
-    "共同ブランチから既存のヒグラシの録音と出典も取得できるようにしました。PC向け本編の配信物1,673点を照合し、1,669点が同一、4点は生成ファイルの参照名だけが異なることを確認。6種類の効果音を元の音から再生成して公開データと照合しました。"
+    "公開前にPC版Chromeで客室のセーブからキーとクリックを自動操作し、凌と蓮・栞の両ルートで広場の合流と屋台まで確認。手帳の再読と録音の再生、合図を見送る進め方も確認しました。",
+    "Unity Timelineの変更14本と既存42本を照合。ローカルの自動テスト1,289件が通過し、共同ブランチに渡すファイルからの再ビルドで効果音9点を再現しました。",
+    "Unityの村の配置51,764件に変更はありません。共同背景の確認ページも再ビルドして従来の公開内容と照合しました。"
   ],
   "unresolved": [
-    "手と袖の接触は衣服の厚みをもとに近似しており、角度によって指が少し入り込む場合があります。校庭に入る方向によっては二人の間に遠くの生徒が映ります。",
-    "すべての選択肢の組み合わせでの通しプレイとスマートフォンは今回の対象外です。",
+    "拳や録音機との接触は演技に合わせた近似です。全身の物理的な干渉の検証は含みません。",
+    "初日全体の通しプレイとスマートフォンでの確認は今回の範囲外です。",
     "初回の読込時間は通信環境と端末によって変わります。"
   ],
   "notification": "not-sent"

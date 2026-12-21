@@ -1,27 +1,27 @@
 {
-  "id": "sleeve-and-seat-20261221",
-  "builtAt": "2026-12-20T23:38:36.326Z",
+  "id": "stone-and-tape-20261222",
+  "builtAt": "2026-12-21T22:37:07.505Z",
   "runtimeSchemaVersion": 2,
   "runtimeBundle": {
-    "file": "assets/index-BKrhBbG8.js",
-    "bytes": 26304,
-    "sha256": "d48fcb0b5ed516d539619597e314e8189484e531e10d14aafc9313d49c7ed2b7"
+    "file": "assets/index-BW_QIZeH.js",
+    "bytes": 26622,
+    "sha256": "ad1b8674862893f18c99efccfbeb40645d5ed5aeffb1cf4a4104cb71e65db2a8"
   },
   "runtimeBundles": [
     {
-      "file": "assets/index-BKrhBbG8.js",
-      "bytes": 26304,
-      "sha256": "d48fcb0b5ed516d539619597e314e8189484e531e10d14aafc9313d49c7ed2b7"
+      "file": "assets/index-BW_QIZeH.js",
+      "bytes": 26622,
+      "sha256": "ad1b8674862893f18c99efccfbeb40645d5ed5aeffb1cf4a4104cb71e65db2a8"
     },
     {
-      "file": "assets/main-DVTA3w6h.js",
-      "bytes": 7386379,
-      "sha256": "1ecc6568dc5da7bc71c44bacd65090c01bbb44ccef63e5cf79a8684101f030c4"
+      "file": "assets/main-sWQFDSI3.js",
+      "bytes": 7616980,
+      "sha256": "06248311ab544218e27c101a840e7213842ee5130a8c161cbbe65602a8bc0509"
     },
     {
-      "file": "assets/preview-jFXXXARd.js",
+      "file": "assets/preview-DUCucwe5.js",
       "bytes": 1119,
-      "sha256": "2c8df87f25a1a35713958946e81610f36daf005815d89048dcc7bc3d3b028515"
+      "sha256": "b3e3cd90526fc5add230b4a939c6a33432a44d78b350bf2fb0165810a6c9f250"
     },
     {
       "file": "assets/ridge-worker-BiGAw4zH.js",
@@ -36,9 +36,9 @@
   ],
   "runtimeAssets": [
     {
-      "file": "assets/index-BKrhBbG8.js",
-      "bytes": 26304,
-      "sha256": "d48fcb0b5ed516d539619597e314e8189484e531e10d14aafc9313d49c7ed2b7"
+      "file": "assets/index-BW_QIZeH.js",
+      "bytes": 26622,
+      "sha256": "ad1b8674862893f18c99efccfbeb40645d5ed5aeffb1cf4a4104cb71e65db2a8"
     },
     {
       "file": "assets/index-CP7hGhh0.css",
@@ -51,14 +51,14 @@
       "sha256": "f6110595eb0bf336597c03cdac85ac01a5f22bf659cac56c551070cc318a56f8"
     },
     {
-      "file": "assets/main-DVTA3w6h.js",
-      "bytes": 7386379,
-      "sha256": "1ecc6568dc5da7bc71c44bacd65090c01bbb44ccef63e5cf79a8684101f030c4"
+      "file": "assets/main-sWQFDSI3.js",
+      "bytes": 7616980,
+      "sha256": "06248311ab544218e27c101a840e7213842ee5130a8c161cbbe65602a8bc0509"
     },
     {
-      "file": "assets/preview-jFXXXARd.js",
+      "file": "assets/preview-DUCucwe5.js",
       "bytes": 1119,
-      "sha256": "2c8df87f25a1a35713958946e81610f36daf005815d89048dcc7bc3d3b028515"
+      "sha256": "b3e3cd90526fc5add230b4a939c6a33432a44d78b350bf2fb0165810a6c9f250"
     },
     {
       "file": "assets/ridge-worker-BiGAw4zH.js",
@@ -79,7 +79,7 @@
   "runtimeEntryPoints": [
     {
       "kind": "script",
-      "file": "assets/index-BKrhBbG8.js"
+      "file": "assets/index-BW_QIZeH.js"
     },
     {
       "kind": "stylesheet",
@@ -88,7 +88,7 @@
   ],
   "comparison": "quality-review/",
   "platform": "PC keyboard and mouse",
-  "source": "Sleeve and empty seat. Listener performances and contact cues across the opening bus, school detour, dinner and group photograph, deserted inn, and return bus. Optional wave. Matches six Unity Timeline sequences. Keeps the shared Unity map, lighting and voices.",
+  "source": "Three stones and the first recording. Optional fist bump with Ryo and notebook playback of Ren with Shiori. Fourteen Unity Timeline sequences. Keeps the shared Unity map, lighting and voices.",
   "collaboratorBackground": {
     "sourceRevision": "bcd602c6",
     "assets": [
@@ -164,7 +164,7 @@
       }
     ]
   },
-  "sourceCommit": "5cf09a5bf3ed2e7d1f4e8b96dc09346586ad459c",
+  "sourceCommit": "424d64e3ef78c28956562016137ffa9bfd2a3207",
   "collaboratorAsset": {
     "file": "assets/collab-refresh-20261210/refresh.glb.gz",
     "bytes": 2107523,
@@ -443,8 +443,8 @@
     },
     {
       "file": "assets/day1-polish/SOURCES.md",
-      "bytes": 13006,
-      "sha256": "11007da149697c7d322e248a57ccb4a49e90440e76d7d9d8d33318ea79313288"
+      "bytes": 13563,
+      "sha256": "79fb7dc1fc72142a5743e83d8f0c7e47528de45eb9d9fca702825f7fb1ce069c"
     },
     {
       "file": "assets/day1-polish/stone-rend.wav",
@@ -2922,6 +2922,21 @@
       "sha256": "b04fad80d81b9dc2cd5abdf0fbfbc4e4c7bbfdaab1ebc88b296b24a1ef6375bd"
     },
     {
+      "file": "assets/seatmates/knuckles.wav",
+      "bytes": 14684,
+      "sha256": "750181fe7a3b90cbf58157c06ad72990f246da8ef196a617636838597859aaec"
+    },
+    {
+      "file": "assets/seatmates/latch-in.wav",
+      "bytes": 11324,
+      "sha256": "1a69bffd28d83826d3157bfb9fd553d038290f9be58060e21bf3edfd1b3410e4"
+    },
+    {
+      "file": "assets/seatmates/latch-out.wav",
+      "bytes": 11324,
+      "sha256": "828ab53f989dde0a383d169340d7eda7e96dcf516019446bf4c048d8c890811b"
+    },
+    {
       "file": "assets/seatmates/seat.wav",
       "bytes": 44588,
       "sha256": "f449606a2f3855bae9fa0a2e2cbce5ac7c13e4bfd83df125e6e23fa4283cce4d"
@@ -5169,5 +5184,5 @@
       }
     ]
   },
-  "verifiedCommit": "2a4b8a2a5c3aff2c412706c36fcc2acc9b970001"
+  "verifiedCommit": "202147cbd380b5b901ecb5802452d1b7a3aa3780"
 }
